@@ -1,15 +1,96 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-11-28 06:50 UTC",
+  "last_updated": "2026-11-29 06:13 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "wholetreeharvest"
+      ],
+      "modid": 13906,
+      "name": "Whole Tree Harvest",
+      "lastreleased": "2026-11-29 03:02:22",
+      "logo": "https://moddbcdn.vintagestory.at/pickall_9d0b10dce6649d4740d363834dfecea2.png"
+    },
+    {
+      "modidstrs": [
+        "phantompath"
+      ],
+      "modid": 13905,
+      "name": "Phantom Path",
+      "lastreleased": "2026-11-29 01:59:19",
+      "logo": "https://moddbcdn.vintagestory.at/Screenshot+2026-11-2_b51cace6457ffb1ac13435a9b0021b80.png"
+    },
+    {
+      "modidstrs": [
+        "tgaldisclasses"
+      ],
+      "modid": 13900,
+      "name": "TG Aldi's Classes Expansion",
+      "lastreleased": "2026-11-28 23:49:25",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "gondolafix"
+      ],
+      "modid": 13898,
+      "name": "GondolaFIX",
+      "lastreleased": "2026-11-28 23:41:31",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "invisiblebarrier"
+      ],
+      "modid": 13889,
+      "name": "Invisible Barrier",
+      "lastreleased": "2026-11-28 18:28:20",
+      "logo": "https://moddbcdn.vintagestory.at/ob-Z8Q0RmxHRDOz08r_497b295044d144c5e6c37255e2176190_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "shortstubs"
+      ],
+      "modid": 13885,
+      "name": "Short stubs",
+      "lastreleased": "2026-11-28 16:36:23",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "cinematicruins"
+      ],
+      "modid": 13879,
+      "name": "Cinematic Ruins (Preview) ",
+      "lastreleased": "2026-11-28 12:39:35",
+      "logo": "https://moddbcdn.vintagestory.at/89a297ab-45d6-4952-b_5d9137e41f42e1e367705ec2a68bc0ba.png"
+    },
+    {
+      "modidstrs": [
+        "matrixbridge"
+      ],
+      "modid": 13877,
+      "name": "Matrix Bridge",
+      "lastreleased": "2026-11-28 23:37:03",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "oaktruffles"
+      ],
+      "modid": 13874,
+      "name": "OAK TRUFFLES",
+      "lastreleased": "2026-11-28 17:37:33",
+      "logo": "https://moddbcdn.vintagestory.at/oaktruffles-logo-480_79fa3e892ce41be1f0d30e0a1c9e76cc.png"
+    },
     {
       "modidstrs": [
         "thekingdomstweaks"
       ],
       "modid": 13865,
       "name": "The Kingdoms Tweaks",
-      "lastreleased": "2026-11-27 22:33:47",
+      "lastreleased": "2026-11-28 17:47:06",
       "logo": null
     },
     {
@@ -72,7 +153,7 @@
       ],
       "modid": 13823,
       "name": "Shiver Fent Lean Mod",
-      "lastreleased": "2026-11-27 10:47:33",
+      "lastreleased": "2026-11-28 11:35:42",
       "logo": "https://moddbcdn.vintagestory.at/shiver-lean-logo-480_a8b0ecaeaa45e9fff5cd8e646d95a545.png"
     },
     {
@@ -135,7 +216,7 @@
       ],
       "modid": 13799,
       "name": "Steelworks",
-      "lastreleased": "2026-11-28 02:49:43",
+      "lastreleased": "2026-11-28 18:20:22",
       "logo": "https://moddbcdn.vintagestory.at/Steelworks__Forged_I_8b864d662c1648965cd6d6f8d4a1cd59.png"
     },
     {
@@ -198,7 +279,7 @@
       ],
       "modid": 13759,
       "name": "Forge and Feast",
-      "lastreleased": "2026-11-28 03:44:06",
+      "lastreleased": "2026-11-28 07:41:05",
       "logo": "https://moddbcdn.vintagestory.at/orange_480x320_1756274b0efc49ded8f8f6ec14d50c18.png"
     },
     {
@@ -225,7 +306,7 @@
       ],
       "modid": 13738,
       "name": "Lensless's Farming Recipes",
-      "lastreleased": "2026-11-23 17:15:07",
+      "lastreleased": "2026-11-28 16:17:30",
       "logo": "https://moddbcdn.vintagestory.at/dbicon_41a3853fb3c54629199a4a70f3b65732.png"
     },
     {
@@ -280,7 +361,7 @@
       ],
       "modid": 13699,
       "name": "Modern Arsenal",
-      "lastreleased": "2026-11-26 20:55:47",
+      "lastreleased": "2026-11-28 18:25:58",
       "logo": "https://moddbcdn.vintagestory.at/cover-480_be5fbb99296d14bb6e1fcb1a46e68aee.png"
     },
     {
@@ -308,7 +389,7 @@
       ],
       "modid": 13687,
       "name": "Extended Survival",
-      "lastreleased": "2026-11-28 04:01:00",
+      "lastreleased": "2026-11-29 02:40:21",
       "logo": null
     },
     {
@@ -362,7 +443,7 @@
       ],
       "modid": 13672,
       "name": "Livestock Tweaks for Mira Server",
-      "lastreleased": "2026-11-21 13:50:42",
+      "lastreleased": "2026-11-28 18:54:52",
       "logo": null
     },
     {
@@ -439,15 +520,6 @@
     },
     {
       "modidstrs": [
-        "betterruinslibary"
-      ],
-      "modid": 13652,
-      "name": "BetterRuinsLib",
-      "lastreleased": "2026-11-21 00:17:34",
-      "logo": null
-    },
-    {
-      "modidstrs": [
         "riders"
       ],
       "modid": 13648,
@@ -488,7 +560,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-11-27 22:07:29",
+      "lastreleased": "2026-11-29 01:54:47",
       "logo": null
     },
     {
@@ -515,7 +587,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-11-27 22:03:03",
+      "lastreleased": "2026-11-28 13:55:06",
       "logo": null
     },
     {
@@ -542,7 +614,7 @@
       ],
       "modid": 13634,
       "name": "Seraph Civilization Patches",
-      "lastreleased": "2026-11-23 09:47:00",
+      "lastreleased": "2026-11-28 17:10:59",
       "logo": null
     },
     {
@@ -596,7 +668,7 @@
       ],
       "modid": 13606,
       "name": "NQ People",
-      "lastreleased": "2026-11-26 19:14:24",
+      "lastreleased": "2026-11-29 04:37:07",
       "logo": "https://moddbcdn.vintagestory.at/nqpeople_logo_480_23e2a937abe27dee90178d7fa6b05743.jpg"
     },
     {
@@ -614,7 +686,7 @@
       ],
       "modid": 13602,
       "name": "NQ Lands",
-      "lastreleased": "2026-11-26 19:34:37",
+      "lastreleased": "2026-11-29 04:46:55",
       "logo": "https://moddbcdn.vintagestory.at/Gemini_Generated_Ima_1c1eab4853638e1463375dd4cbe28eff.jpg"
     },
     {
@@ -646,12 +718,12 @@
     },
     {
       "modidstrs": [
-        "steamboat"
+        "lilradio"
       ],
-      "modid": 13585,
-      "name": "Steamwright",
-      "lastreleased": "2026-11-26 05:09:07",
-      "logo": "https://moddbcdn.vintagestory.at/Steamwright+Steamboa_71c8f9829478509b897881e25a64af9d.png"
+      "modid": 13588,
+      "name": "Lil Radio",
+      "lastreleased": "2026-11-29 00:01:17",
+      "logo": "https://moddbcdn.vintagestory.at/radios_480x480_0c55583403b781e2f09bb11a1b741e9a.png"
     },
     {
       "modidstrs": [
@@ -659,8 +731,17 @@
       ],
       "modid": 13575,
       "name": "Teapot's Dwarven Arsenal",
-      "lastreleased": "2026-11-23 19:59:40",
+      "lastreleased": "2026-11-28 16:55:19",
       "logo": "https://moddbcdn.vintagestory.at/VS_ModDB_DwarvenArse_b88ba209f1c5b719494075189d3c1d02.png"
+    },
+    {
+      "modidstrs": [
+        "nqcurrency"
+      ],
+      "modid": 13570,
+      "name": "NQ Currency",
+      "lastreleased": "2026-11-29 05:43:10",
+      "logo": "https://moddbcdn.vintagestory.at/Gemini_Generated_Ima_4034c0a816c0212e950c158f7477175a.jpg"
     },
     {
       "modidstrs": [
@@ -691,11 +772,20 @@
     },
     {
       "modidstrs": [
+        "miraclockmaker"
+      ],
+      "modid": 13542,
+      "name": "Clockmaker Mira server tweak",
+      "lastreleased": "2026-11-28 13:57:01",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "villagealegacyquests"
       ],
       "modid": 13541,
       "name": "Alegacy quest for Mira Server",
-      "lastreleased": "2026-11-20 20:35:26",
+      "lastreleased": "2026-11-28 13:55:22",
       "logo": null
     },
     {
@@ -929,7 +1019,7 @@
       ],
       "modid": 12885,
       "name": "Advanced Research",
-      "lastreleased": "2026-11-21 23:12:47",
+      "lastreleased": "2026-11-29 01:30:13",
       "logo": "https://moddbcdn.vintagestory.at/advancedresearch_log_658ecd281d4aa1df6790d5feec02e294.png"
     },
     {
@@ -1015,6 +1105,15 @@
     },
     {
       "modidstrs": [
+        "ardynleveling"
+      ],
+      "modid": 12761,
+      "name": "Ardyn Leveling",
+      "lastreleased": "2026-11-28 23:13:37",
+      "logo": "https://moddbcdn.vintagestory.at/06_ArdynWorkshop_Log_7bcd0530aa969de08852ec98460220d6.png"
+    },
+    {
+      "modidstrs": [
         "pisciculture"
       ],
       "modid": 12744,
@@ -1055,7 +1154,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-11-27 16:50:39",
+      "lastreleased": "2026-11-28 17:23:11",
       "logo": null
     },
     {
@@ -1084,6 +1183,15 @@
       "name": "kris-bronze-additions",
       "lastreleased": "2026-11-20 06:39:36",
       "logo": "https://moddbcdn.vintagestory.at/Untitled2222_0d0e7debc4fe13e442c0e7b21e7769c2.png"
+    },
+    {
+      "modidstrs": [
+        "rookery"
+      ],
+      "modid": 12543,
+      "name": "The Rookery",
+      "lastreleased": "2026-11-29 00:24:36",
+      "logo": "https://moddbcdn.vintagestory.at/resized-Screenshot+2_d159f218e4861cb6551ada943de72495.jpg"
     },
     {
       "modidstrs": [
@@ -1172,7 +1280,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-11-27 22:13:20",
+      "lastreleased": "2026-11-28 18:31:54",
       "logo": null
     },
     {
@@ -1264,15 +1372,6 @@
       "name": "Cocktail Madness!",
       "lastreleased": "2026-11-22 00:00:17",
       "logo": "https://moddbcdn.vintagestory.at/mixerhold-480_1107a912b35a43c308a0beca0ae0d79d.png"
-    },
-    {
-      "modidstrs": [
-        "prosequor"
-      ],
-      "modid": 11674,
-      "name": "Prosequor - Skills, Levels, Trees and Stats",
-      "lastreleased": "2026-11-27 17:25:52",
-      "logo": "https://moddbcdn.vintagestory.at/prosequor-480_ba30219a1ad4c39ad976bf54d9d58f0b.png"
     },
     {
       "modidstrs": [
@@ -1388,7 +1487,7 @@
       ],
       "modid": 10780,
       "name": "Music Box Mod",
-      "lastreleased": "2026-11-24 02:50:42",
+      "lastreleased": "2026-11-28 15:51:24",
       "logo": "https://moddbcdn.vintagestory.at/modicon_b03ecdbaa59d3ef118c353a90107474a.png"
     },
     {
@@ -1415,7 +1514,7 @@
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-11-27 12:06:17",
+      "lastreleased": "2026-11-28 23:45:18",
       "logo": null
     },
     {
@@ -1485,11 +1584,20 @@
     },
     {
       "modidstrs": [
+        "morethundersounds"
+      ],
+      "modid": 10185,
+      "name": "More Thunder Sounds",
+      "lastreleased": "2026-11-28 20:16:21",
+      "logo": "https://moddbcdn.vintagestory.at/moddb_external_2816cf86339b162bef34106798bfffef.png"
+    },
+    {
+      "modidstrs": [
         "warpmodfork"
       ],
       "modid": 10142,
       "name": "WarpModFork",
-      "lastreleased": "2026-11-21 02:46:48",
+      "lastreleased": "2026-11-28 15:51:55",
       "logo": "https://moddbcdn.vintagestory.at/modicon_62d4b421f99907dc9e1a1153587461ae.png"
     },
     {
@@ -1743,7 +1851,7 @@
       ],
       "modid": 8240,
       "name": "Improved Handbook Recipe Helper",
-      "lastreleased": "2026-11-22 02:41:59",
+      "lastreleased": "2026-11-28 15:54:46",
       "logo": "https://moddbcdn.vintagestory.at/modicon_460396bf049defb6327b88b74effeede.png"
     },
     {
@@ -1806,7 +1914,7 @@
       ],
       "modid": 7933,
       "name": "AutoSmith",
-      "lastreleased": "2026-11-21 02:55:52",
+      "lastreleased": "2026-11-28 15:55:14",
       "logo": "https://moddbcdn.vintagestory.at/modicon_360df5611f4f39c2a6578f0f8804955d.png"
     },
     {
@@ -1842,7 +1950,7 @@
       ],
       "modid": 7736,
       "name": "Portcullis, Drawbridges and stuff",
-      "lastreleased": "2026-11-21 02:39:40",
+      "lastreleased": "2026-11-28 15:52:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_ca0f5f31b17c66c2121a240bc2df7922.png"
     },
     {
@@ -1860,7 +1968,7 @@
       ],
       "modid": 7449,
       "name": "Mad Crow Glider",
-      "lastreleased": "2026-11-21 02:25:26",
+      "lastreleased": "2026-11-28 15:52:50",
       "logo": "https://moddbcdn.vintagestory.at/modicon_751c6cf66f2726a59e150b2cdd191123.png"
     },
     {
@@ -1887,7 +1995,7 @@
       ],
       "modid": 7157,
       "name": "Hazmat Suit",
-      "lastreleased": "2026-11-21 02:12:23",
+      "lastreleased": "2026-11-28 15:53:18",
       "logo": "https://moddbcdn.vintagestory.at/modicon_59a15a422fbd3352f1db1d3251e51043.png"
     },
     {
@@ -1908,7 +2016,7 @@
       ],
       "modid": 7077,
       "name": "Torches Last for 999 hours",
-      "lastreleased": "2026-11-21 10:59:07",
+      "lastreleased": "2026-11-28 10:35:08",
       "logo": null
     },
     {
@@ -1989,7 +2097,7 @@
       ],
       "modid": 6190,
       "name": "topgsmod",
-      "lastreleased": "2026-11-26 09:08:01",
+      "lastreleased": "2026-11-28 18:29:02",
       "logo": "https://moddbcdn.vintagestory.at/topg_modpack_moddb_l_e46630be775ee925f255ab21764b57c1.png"
     },
     {
@@ -1998,7 +2106,7 @@
       ],
       "modid": 5976,
       "name": "Bark Canoe",
-      "lastreleased": "2026-11-20 22:02:04",
+      "lastreleased": "2026-11-28 15:53:41",
       "logo": "https://moddbcdn.vintagestory.at/barkcanoe_f83ab92a55f3891fcdf8d89ec5b335ff.png"
     },
     {
@@ -2088,7 +2196,7 @@
       ],
       "modid": 3966,
       "name": "Insanity Lib",
-      "lastreleased": "2026-11-28 00:01:25",
+      "lastreleased": "2026-11-28 09:44:52",
       "logo": "https://moddbcdn.vintagestory.at/modicon_76029d58fa7cd4a34f9206fee5f14e1b.png"
     },
     {
@@ -2126,6 +2234,15 @@
       "name": "Flee Exhaustion",
       "lastreleased": "2026-11-25 07:06:24",
       "logo": "https://moddbcdn.vintagestory.at/modicon_82522a2a54f87d75b4bd9092f7237ada_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "knifecrossguards"
+      ],
+      "modid": 3428,
+      "name": "Knife Crossguards",
+      "lastreleased": "2026-11-29 05:46:25",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_80ec8064d4023efb437555f1827c8e6b_480_320.png"
     },
     {
       "modidstrs": [
@@ -2197,7 +2314,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-11-28 02:15:27",
+      "lastreleased": "2026-11-29 05:08:03",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
