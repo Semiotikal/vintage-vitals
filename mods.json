@@ -1,8 +1,80 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-11-29 06:13 UTC",
+  "last_updated": "2026-11-30 06:53 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "tanningbarrel"
+      ],
+      "modid": 13945,
+      "name": "Tanning Barrel",
+      "lastreleased": "2026-11-30 00:39:40",
+      "logo": "https://moddbcdn.vintagestory.at/Tanning+Barrel+ModDB_ef486389c1cc1bba611f0438f51fde32_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "caniddairy"
+      ],
+      "modid": 13928,
+      "name": "Fox and Wolf Dairy",
+      "lastreleased": "2026-11-29 21:12:13",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "seraphsshuffle"
+      ],
+      "modid": 13925,
+      "name": "Seraph's Shuffle",
+      "lastreleased": "2026-11-29 17:59:06",
+      "logo": "https://moddbcdn.vintagestory.at/01-card-logo-480x320_aacadaf4dba91209ea3a09e88c353ce1.png"
+    },
+    {
+      "modidstrs": [
+        "lingamsfertilityflies"
+      ],
+      "modid": 13924,
+      "name": "Lingam's Fertility Flies",
+      "lastreleased": "2026-11-30 03:06:31",
+      "logo": "https://moddbcdn.vintagestory.at/Lingams_Fertility_Fl_86f9656d35a39c4500212561b6a47e15_480_320.jpg"
+    },
+    {
+      "modidstrs": [
+        "bladetang"
+      ],
+      "modid": 13923,
+      "name": "Blades have Tangs",
+      "lastreleased": "2026-11-29 15:39:35",
+      "logo": "https://moddbcdn.vintagestory.at/Blades+have+tangs+th_7cb73ff09419049bd7ba7a03a893c71e.png"
+    },
+    {
+      "modidstrs": [
+        "mapdistnerf"
+      ],
+      "modid": 13919,
+      "name": "MapDistNerf",
+      "lastreleased": "2026-11-29 13:08:40",
+      "logo": "https://moddbcdn.vintagestory.at/before_14c10c79fc6de7703916146f586d1739.png"
+    },
+    {
+      "modidstrs": [
+        "archeryrebalanced"
+      ],
+      "modid": 13916,
+      "name": "Archery Rebalanced",
+      "lastreleased": "2026-11-29 07:39:00",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_44dfe3d5abd3bb2312100ff205a1acb3.png"
+    },
+    {
+      "modidstrs": [
+        "shaderbridge"
+      ],
+      "modid": 13915,
+      "name": "Shader Bridge",
+      "lastreleased": "2026-11-29 17:36:48",
+      "logo": "https://moddbcdn.vintagestory.at/ModDB_9cee842ae3f9fb3091b2ca2ed27e57b1_480_320.png"
+    },
     {
       "modidstrs": [
         "wholetreeharvest"
@@ -144,7 +216,7 @@
       ],
       "modid": 13827,
       "name": "NQ Command",
-      "lastreleased": "2026-11-26 18:55:28",
+      "lastreleased": "2026-11-30 00:49:49",
       "logo": "https://moddbcdn.vintagestory.at/nqcommand_logo_480_8ff479adf0b21be96ec9bce07e45a98a.jpg"
     },
     {
@@ -198,7 +270,7 @@
       ],
       "modid": 13806,
       "name": "Fops and Frocks",
-      "lastreleased": "2026-11-27 17:49:50",
+      "lastreleased": "2026-11-29 15:26:11",
       "logo": "https://moddbcdn.vintagestory.at/modicon_9e6c38723ad5407619f6fcc4ab6399c0.png"
     },
     {
@@ -209,15 +281,6 @@
       "name": "GlooMeServerTweaks",
       "lastreleased": "2026-11-25 20:04:02",
       "logo": null
-    },
-    {
-      "modidstrs": [
-        "steelworks"
-      ],
-      "modid": 13799,
-      "name": "Steelworks",
-      "lastreleased": "2026-11-28 18:20:22",
-      "logo": "https://moddbcdn.vintagestory.at/Steelworks__Forged_I_8b864d662c1648965cd6d6f8d4a1cd59.png"
     },
     {
       "modidstrs": [
@@ -288,7 +351,7 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-11-25 03:47:13",
+      "lastreleased": "2026-11-29 06:59:42",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_64aa8c6868651ce60b631f3d816d780a.png"
     },
     {
@@ -308,6 +371,15 @@
       "name": "Lensless's Farming Recipes",
       "lastreleased": "2026-11-28 16:17:30",
       "logo": "https://moddbcdn.vintagestory.at/dbicon_41a3853fb3c54629199a4a70f3b65732.png"
+    },
+    {
+      "modidstrs": [
+        "peepsfixes"
+      ],
+      "modid": 13734,
+      "name": "Peeps Fixes",
+      "lastreleased": "2026-11-29 08:09:38",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -389,7 +461,7 @@
       ],
       "modid": 13687,
       "name": "Extended Survival",
-      "lastreleased": "2026-11-29 02:40:21",
+      "lastreleased": "2026-11-30 00:46:49",
       "logo": null
     },
     {
@@ -479,7 +551,7 @@
       ],
       "modid": 13663,
       "name": "Creature Map Markers",
-      "lastreleased": "2026-11-21 06:48:51",
+      "lastreleased": "2026-11-29 07:04:45",
       "logo": "https://moddbcdn.vintagestory.at/creaturemarkers_logo_efd9ca4722b96f6cec1494191f13d95d.png"
     },
     {
@@ -560,7 +632,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-11-29 01:54:47",
+      "lastreleased": "2026-11-29 22:11:14",
       "logo": null
     },
     {
@@ -664,21 +736,21 @@
     },
     {
       "modidstrs": [
+        "nqcolony"
+      ],
+      "modid": 13607,
+      "name": "NQ Colony",
+      "lastreleased": "2026-11-30 00:41:41",
+      "logo": "https://moddbcdn.vintagestory.at/nqcolony_logo_480_7717a248c07489d1043c96ce12bb136d.jpg"
+    },
+    {
+      "modidstrs": [
         "nqpeople"
       ],
       "modid": 13606,
       "name": "NQ People",
-      "lastreleased": "2026-11-29 04:37:07",
+      "lastreleased": "2026-11-30 03:14:46",
       "logo": "https://moddbcdn.vintagestory.at/nqpeople_logo_480_23e2a937abe27dee90178d7fa6b05743.jpg"
-    },
-    {
-      "modidstrs": [
-        "mc"
-      ],
-      "modid": 13604,
-      "name": "Metal Cookware",
-      "lastreleased": "2026-11-28 03:01:15",
-      "logo": "https://moddbcdn.vintagestory.at/MetalCookware_ModDB__06be1d074fa43bcc87895f20ffc82cb7.png"
     },
     {
       "modidstrs": [
@@ -686,7 +758,7 @@
       ],
       "modid": 13602,
       "name": "NQ Lands",
-      "lastreleased": "2026-11-29 04:46:55",
+      "lastreleased": "2026-11-29 23:52:02",
       "logo": "https://moddbcdn.vintagestory.at/Gemini_Generated_Ima_1c1eab4853638e1463375dd4cbe28eff.jpg"
     },
     {
@@ -733,6 +805,15 @@
       "name": "Teapot's Dwarven Arsenal",
       "lastreleased": "2026-11-28 16:55:19",
       "logo": "https://moddbcdn.vintagestory.at/VS_ModDB_DwarvenArse_b88ba209f1c5b719494075189d3c1d02.png"
+    },
+    {
+      "modidstrs": [
+        "voxelprints"
+      ],
+      "modid": 13572,
+      "name": "Voxelprints",
+      "lastreleased": "2026-11-30 01:04:13",
+      "logo": "https://moddbcdn.vintagestory.at/00-logo-480x320_480772d524182029507971d4f66b7b3c.png"
     },
     {
       "modidstrs": [
@@ -857,7 +938,7 @@
       ],
       "modid": 13404,
       "name": "Mobs Radar Redux",
-      "lastreleased": "2026-11-26 18:02:16",
+      "lastreleased": "2026-11-29 23:37:19",
       "logo": "https://moddbcdn.vintagestory.at/mobsradar-480x480-ti_b8f442b325559400e0e611f72899915f.png"
     },
     {
@@ -929,7 +1010,7 @@
       ],
       "modid": 13031,
       "name": "Lingam's Panning Tweak",
-      "lastreleased": "2026-11-26 20:41:53",
+      "lastreleased": "2026-11-30 01:38:06",
       "logo": "https://moddbcdn.vintagestory.at/Lingams_Panning_Twea_8f7df0a2d7d6ef64a79df12cc5b97dee_480_320.png"
     },
     {
@@ -992,7 +1073,7 @@
       ],
       "modid": 12925,
       "name": "After Dusk",
-      "lastreleased": "2026-11-26 17:14:16",
+      "lastreleased": "2026-11-29 10:35:44",
       "logo": "https://moddbcdn.vintagestory.at/AfterDusk480_c9f82434dcfd0119f14b868eeee14819.png"
     },
     {
@@ -1028,7 +1109,7 @@
       ],
       "modid": 12884,
       "name": "Mine Carts",
-      "lastreleased": "2026-11-21 23:38:05",
+      "lastreleased": "2026-11-30 01:06:22",
       "logo": "https://moddbcdn.vintagestory.at/minecarts_logo_480x4_285abdd52eb03abac9194e822a3c191e.png"
     },
     {
@@ -1141,6 +1222,15 @@
     },
     {
       "modidstrs": [
+        "seraphsfrontier"
+      ],
+      "modid": 12688,
+      "name": "Seraph's Frontier",
+      "lastreleased": "2026-11-29 16:59:59",
+      "logo": "https://moddbcdn.vintagestory.at/download_518bb84b85bd32b26f10a4dbebc28fb5.png"
+    },
+    {
+      "modidstrs": [
         "wilderlandswinter"
       ],
       "modid": 12678,
@@ -1154,7 +1244,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-11-28 17:23:11",
+      "lastreleased": "2026-11-29 18:14:20",
       "logo": null
     },
     {
@@ -1177,6 +1267,15 @@
     },
     {
       "modidstrs": [
+        "seraphsfortune"
+      ],
+      "modid": 12592,
+      "name": "Seraph's Fortune",
+      "lastreleased": "2026-11-29 18:00:03",
+      "logo": "https://moddbcdn.vintagestory.at/download_f4995a0470b194d3832483e513babaaa.png"
+    },
+    {
+      "modidstrs": [
         "krisbronzeadditions"
       ],
       "modid": 12577,
@@ -1190,7 +1289,7 @@
       ],
       "modid": 12543,
       "name": "The Rookery",
-      "lastreleased": "2026-11-29 00:24:36",
+      "lastreleased": "2026-11-29 21:49:24",
       "logo": "https://moddbcdn.vintagestory.at/resized-Screenshot+2_d159f218e4861cb6551ada943de72495.jpg"
     },
     {
@@ -1262,7 +1361,7 @@
       ],
       "modid": 12150,
       "name": "Thermal HUD",
-      "lastreleased": "2026-11-19 18:57:19",
+      "lastreleased": "2026-11-29 08:12:45",
       "logo": "https://moddbcdn.vintagestory.at/moddb-logo-image_6ba797fde4fe879141f7189952ff1f0b.png"
     },
     {
@@ -1280,7 +1379,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-11-28 18:31:54",
+      "lastreleased": "2026-11-29 22:15:55",
       "logo": null
     },
     {
@@ -1384,6 +1483,15 @@
     },
     {
       "modidstrs": [
+        "rfmechanics"
+      ],
+      "modid": 11578,
+      "name": "RFMechanics",
+      "lastreleased": "2026-11-30 05:48:47",
+      "logo": "https://moddbcdn.vintagestory.at/Why-Cant-I-Hold-All-_5e9c71b671773d76654738850bf0e822.png"
+    },
+    {
+      "modidstrs": [
         "configkit"
       ],
       "modid": 11506,
@@ -1424,7 +1532,7 @@
       ],
       "modid": 11383,
       "name": "Floral Zones: Circumboreal Region",
-      "lastreleased": "2026-11-21 03:41:59",
+      "lastreleased": "2026-11-29 20:17:17",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0d1c17171801817ee3fd9b9fec7afda7_480_320.png"
     },
     {
@@ -1496,7 +1604,7 @@
       ],
       "modid": 10677,
       "name": "The Revived Lands [PATCHES]",
-      "lastreleased": "2026-11-28 01:58:40",
+      "lastreleased": "2026-11-29 13:08:29",
       "logo": "https://moddbcdn.vintagestory.at/ModLogo_c2c9edb9e0dbec9b55153f7b2388f8d3.png"
     },
     {
@@ -1602,6 +1710,15 @@
     },
     {
       "modidstrs": [
+        "vscnlangpackupdater"
+      ],
+      "modid": 10107,
+      "name": "VSCN Language Pack Updater",
+      "lastreleased": "2026-11-30 05:15:35",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "leaflitter"
       ],
       "modid": 9984,
@@ -1662,7 +1779,7 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-11-26 14:43:44",
+      "lastreleased": "2026-11-30 05:15:13",
       "logo": null
     },
     {
@@ -1727,6 +1844,15 @@
       "name": "VSA_API",
       "lastreleased": "2026-11-22 09:58:03",
       "logo": "https://moddbcdn.vintagestory.at/API_Connect_VSA_mods_5c6aa29b4b4e6a25b6abebf7389dfc8f.png"
+    },
+    {
+      "modidstrs": [
+        "simplewatertweaks"
+      ],
+      "modid": 9126,
+      "name": "Simple water tweaks",
+      "lastreleased": "2026-11-29 21:08:00",
+      "logo": "https://moddbcdn.vintagestory.at/ModDBlogo_fead98660a48f9a72d2c8084aeff04f7.png"
     },
     {
       "modidstrs": [
@@ -1878,7 +2004,7 @@
       ],
       "modid": 8098,
       "name": "Auto Walk Extended",
-      "lastreleased": "2026-11-19 19:07:08",
+      "lastreleased": "2026-11-29 08:12:51",
       "logo": "https://moddbcdn.vintagestory.at/autowalkextended_d924656aa33bc451a6cc1962144e8f4c.jpg"
     },
     {
@@ -1952,6 +2078,15 @@
       "name": "Portcullis, Drawbridges and stuff",
       "lastreleased": "2026-11-28 15:52:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_ca0f5f31b17c66c2121a240bc2df7922.png"
+    },
+    {
+      "modidstrs": [
+        "nocavemusic"
+      ],
+      "modid": 7628,
+      "name": "No Cave Music",
+      "lastreleased": "2026-11-29 18:15:51",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_922c5a23b21e4e0db298f626e6ed9fff.jpg"
     },
     {
       "modidstrs": [
@@ -2106,7 +2241,7 @@
       ],
       "modid": 5976,
       "name": "Bark Canoe",
-      "lastreleased": "2026-11-28 15:53:41",
+      "lastreleased": "2026-11-29 07:56:26",
       "logo": "https://moddbcdn.vintagestory.at/barkcanoe_f83ab92a55f3891fcdf8d89ec5b335ff.png"
     },
     {
@@ -2126,6 +2261,15 @@
       "name": "Footprints",
       "lastreleased": "2026-11-19 19:38:23",
       "logo": "https://moddbcdn.vintagestory.at/logo_ba9cbccc93d23188249318ec58688fb1.png"
+    },
+    {
+      "modidstrs": [
+        "wolfeyes"
+      ],
+      "modid": 5624,
+      "name": "Classic wolf eyes",
+      "lastreleased": "2026-11-29 20:25:18",
+      "logo": "https://moddbcdn.vintagestory.at/Thumbnail+classic+wo_8ceb1f20608a6bf7aca46e1157a933ad.png"
     },
     {
       "modidstrs": [
@@ -2169,7 +2313,7 @@
       ],
       "modid": 4539,
       "name": "Age of Seraphs Tweaks",
-      "lastreleased": "2026-11-25 04:49:11",
+      "lastreleased": "2026-11-29 21:41:02",
       "logo": null
     },
     {
@@ -2187,7 +2331,7 @@
       ],
       "modid": 4006,
       "name": "Diverse Diets",
-      "lastreleased": "2026-11-20 01:46:32",
+      "lastreleased": "2026-11-29 20:19:36",
       "logo": "https://moddbcdn.vintagestory.at/modicon_41e5899490829ba9b265887e4d258ad3.png"
     },
     {
@@ -2223,7 +2367,7 @@
       ],
       "modid": 3792,
       "name": "Floral Zones: Cosmopolitan Region",
-      "lastreleased": "2026-11-21 03:41:06",
+      "lastreleased": "2026-11-29 20:16:38",
       "logo": "https://moddbcdn.vintagestory.at/modicon_3640ab29c66907818eb28207a7684a22.png"
     },
     {
@@ -2296,7 +2440,7 @@
       ],
       "modid": 2779,
       "name": "Floral Zones: Mediterranean Region",
-      "lastreleased": "2026-11-21 03:40:23",
+      "lastreleased": "2026-11-29 20:16:01",
       "logo": "https://moddbcdn.vintagestory.at/modicon_083567ad1be4f5f14ee0e3710c4af114.png"
     },
     {
@@ -2310,11 +2454,29 @@
     },
     {
       "modidstrs": [
+        "betterentityinteraction"
+      ],
+      "modid": 2570,
+      "name": "BetterEntityInteraction",
+      "lastreleased": "2026-11-29 12:56:20",
+      "logo": "https://moddbcdn.vintagestory.at/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE_2024100_50b45f0cbbe5338e11ab255becefd3ad.png"
+    },
+    {
+      "modidstrs": [
+        "precisepickedup"
+      ],
+      "modid": 2569,
+      "name": "PrecisePickedUp",
+      "lastreleased": "2026-11-30 04:59:54",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "ESP"
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-11-29 05:08:03",
+      "lastreleased": "2026-11-30 03:38:27",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
@@ -2332,7 +2494,7 @@
       ],
       "modid": 2180,
       "name": "Floral Zones: Neozeylandic Region",
-      "lastreleased": "2026-11-21 03:39:42",
+      "lastreleased": "2026-11-29 20:15:28",
       "logo": "https://moddbcdn.vintagestory.at/modicon_6e05457c6d55f830b2b7a5c1e12ed670.png"
     },
     {
@@ -2341,7 +2503,7 @@
       ],
       "modid": 2081,
       "name": "Floral Zones: East Asiatic Region",
-      "lastreleased": "2026-11-21 03:39:07",
+      "lastreleased": "2026-11-29 20:14:46",
       "logo": "https://moddbcdn.vintagestory.at/modicon_994df69ce4467bfecdd746734e6e8259.png"
     },
     {
@@ -2359,7 +2521,7 @@
       ],
       "modid": 1989,
       "name": "Floral Zones: Central Australian Region",
-      "lastreleased": "2026-11-21 03:38:31",
+      "lastreleased": "2026-11-29 20:14:14",
       "logo": "https://moddbcdn.vintagestory.at/modicon_1de985e683812cc8f0c237d2bdd4c6fa.png"
     },
     {
@@ -2377,7 +2539,7 @@
       ],
       "modid": 1666,
       "name": "Floral Zones: Caribbean Region",
-      "lastreleased": "2026-11-21 03:37:50",
+      "lastreleased": "2026-11-29 20:13:35",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0eb91c9e87b8167deabd9ea5cd91944c.png"
     },
     {
@@ -2386,7 +2548,7 @@
       ],
       "modid": 1570,
       "name": "Floral Zones: Cape Region",
-      "lastreleased": "2026-11-21 03:37:12",
+      "lastreleased": "2026-11-29 20:12:55",
       "logo": "https://moddbcdn.vintagestory.at/modicon_5b82642c23999989eb8bb8a2a96bdb31.png"
     },
     {
@@ -2406,8 +2568,8 @@
       ],
       "modid": 1150,
       "name": "Fields and Plateaus",
-      "lastreleased": "2026-11-19 20:22:16",
-      "logo": "https://moddbcdn.vintagestory.at/modicon_27bc761a33a18487296a07044bdf7e13.png"
+      "lastreleased": "2026-11-29 20:19:51",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_d7e639dd3e181a2c564bb31b96be2097.png"
     },
     {
       "modidstrs": [
@@ -2462,8 +2624,8 @@
       ],
       "modid": 903,
       "name": "Plains and Valleys",
-      "lastreleased": "2026-11-19 20:22:02",
-      "logo": "https://moddbcdn.vintagestory.at/modicon2_e1b82cc942a6796e9bbd5cd8ea47d631.png"
+      "lastreleased": "2026-11-29 20:20:07",
+      "logo": "https://moddbcdn.vintagestory.at/modicon2_e6cec0af9a0765a3c510eeaed4696b98.png"
     },
     {
       "modidstrs": [
@@ -2473,6 +2635,15 @@
       "name": "Th3ServerStats",
       "lastreleased": "2026-11-25 13:37:36",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "coinage"
+      ],
+      "modid": 641,
+      "name": "Coinage",
+      "lastreleased": "2026-11-29 16:21:57",
+      "logo": "https://moddbcdn.vintagestory.at/titlecard5-01-01_41bffdc802c7287045bafd7ad3d358c7.png"
     },
     {
       "modidstrs": [
