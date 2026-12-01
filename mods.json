@@ -1,16 +1,70 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-11-30 06:53 UTC",
+  "last_updated": "2026-12-01 14:55 UTC",
   "mods": [
     {
       "modidstrs": [
-        "tanningbarrel"
+        "autoforge"
       ],
-      "modid": 13945,
-      "name": "Tanning Barrel",
-      "lastreleased": "2026-11-30 00:39:40",
-      "logo": "https://moddbcdn.vintagestory.at/Tanning+Barrel+ModDB_ef486389c1cc1bba611f0438f51fde32_480_320.png"
+      "modid": 13981,
+      "name": "AutoForge",
+      "lastreleased": "2026-12-01 13:42:49",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "caeloriahub"
+      ],
+      "modid": 13976,
+      "name": "Caeloria Hub",
+      "lastreleased": "2026-12-01 10:36:13",
+      "logo": "https://moddbcdn.vintagestory.at/Caeloria+Content_480_af8916335276bcd78c80defe95645b16.png"
+    },
+    {
+      "modidstrs": [
+        "seraphstiki"
+      ],
+      "modid": 13971,
+      "name": "Seraph's Tiki Glasses",
+      "lastreleased": "2026-12-01 05:22:05",
+      "logo": "https://moddbcdn.vintagestory.at/download_9580b84c7574b51476aa7268be30f4b0.png"
+    },
+    {
+      "modidstrs": [
+        "taborentities"
+      ],
+      "modid": 13964,
+      "name": "TaborAddon",
+      "lastreleased": "2026-12-01 00:41:36",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "stonepilesnesa00"
+      ],
+      "modid": 13956,
+      "name": "Stone Piles",
+      "lastreleased": "2026-11-30 17:00:44",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_5abae75fd182531e0b07d63eb8701f4b.png"
+    },
+    {
+      "modidstrs": [
+        "drehmeissel"
+      ],
+      "modid": 13952,
+      "name": "Chisel Tools: Rotate, Paint & Bark",
+      "lastreleased": "2026-11-30 09:11:53",
+      "logo": "https://moddbcdn.vintagestory.at/logo-480x320_76a759a994d0cd9f54590e287cc2526e.png"
+    },
+    {
+      "modidstrs": [
+        "mapdistbuff"
+      ],
+      "modid": 13951,
+      "name": "MapDistBuff",
+      "lastreleased": "2026-11-30 09:53:02",
+      "logo": "https://moddbcdn.vintagestory.at/before_aaef159b1667c04bd5421f6b6721c902.png"
     },
     {
       "modidstrs": [
@@ -27,7 +81,7 @@
       ],
       "modid": 13925,
       "name": "Seraph's Shuffle",
-      "lastreleased": "2026-11-29 17:59:06",
+      "lastreleased": "2026-12-01 01:36:27",
       "logo": "https://moddbcdn.vintagestory.at/01-card-logo-480x320_aacadaf4dba91209ea3a09e88c353ce1.png"
     },
     {
@@ -72,7 +126,7 @@
       ],
       "modid": 13915,
       "name": "Shader Bridge",
-      "lastreleased": "2026-11-29 17:36:48",
+      "lastreleased": "2026-11-30 19:16:19",
       "logo": "https://moddbcdn.vintagestory.at/ModDB_9cee842ae3f9fb3091b2ca2ed27e57b1_480_320.png"
     },
     {
@@ -101,6 +155,15 @@
       "name": "TG Aldi's Classes Expansion",
       "lastreleased": "2026-11-28 23:49:25",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "nichtsverloren"
+      ],
+      "modid": 13899,
+      "name": "Nothing Is Lost: Smithing & Recycling",
+      "lastreleased": "2026-12-01 06:46:05",
+      "logo": "https://moddbcdn.vintagestory.at/logo-480x320_817ad74d1aad4f004ebd4f149e38327f.png"
     },
     {
       "modidstrs": [
@@ -144,7 +207,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-11-28 23:37:03",
+      "lastreleased": "2026-12-01 12:54:33",
       "logo": null
     },
     {
@@ -433,7 +496,7 @@
       ],
       "modid": 13699,
       "name": "Modern Arsenal",
-      "lastreleased": "2026-11-28 18:25:58",
+      "lastreleased": "2026-12-01 06:46:47",
       "logo": "https://moddbcdn.vintagestory.at/cover-480_be5fbb99296d14bb6e1fcb1a46e68aee.png"
     },
     {
@@ -605,7 +668,7 @@
       ],
       "modid": 13644,
       "name": "Cook UI",
-      "lastreleased": "2026-11-28 03:09:43",
+      "lastreleased": "2026-12-01 04:51:14",
       "logo": "https://moddbcdn.vintagestory.at/cook-ui_a7c25235eca871082e741fca3bc6344f.png"
     },
     {
@@ -632,7 +695,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-11-29 22:11:14",
+      "lastreleased": "2026-11-30 20:36:10",
       "logo": null
     },
     {
@@ -749,7 +812,7 @@
       ],
       "modid": 13606,
       "name": "NQ People",
-      "lastreleased": "2026-11-30 03:14:46",
+      "lastreleased": "2026-11-30 12:14:30",
       "logo": "https://moddbcdn.vintagestory.at/nqpeople_logo_480_23e2a937abe27dee90178d7fa6b05743.jpg"
     },
     {
@@ -838,9 +901,9 @@
         "skillcapes"
       ],
       "modid": 13568,
-      "name": "Skillscapes.BETA 5.7.0 (levels)",
-      "lastreleased": "2026-11-26 02:55:29",
-      "logo": "https://moddbcdn.vintagestory.at/scene_480x480_d0d306f27999435105968e86d1ebae45.png"
+      "name": "Skillscapes.BETA 6.0.2 (levels)",
+      "lastreleased": "2026-11-30 07:24:53",
+      "logo": "https://moddbcdn.vintagestory.at/skillcapes_showcase__fe80b80069e59f31d52c0f9cc3d48da9.png"
     },
     {
       "modidstrs": [
@@ -965,7 +1028,7 @@
       ],
       "modid": 13246,
       "name": "Landships: Type95 & Grosstraktor",
-      "lastreleased": "2026-11-22 15:23:42",
+      "lastreleased": "2026-11-30 22:29:09",
       "logo": "https://moddbcdn.vintagestory.at/modiconbig_7cfeafd6126bc524f56c569f83a264c5.png"
     },
     {
@@ -974,7 +1037,7 @@
       ],
       "modid": 13245,
       "name": "Hamlet (Villagers & Villages)",
-      "lastreleased": "2026-11-24 01:41:58",
+      "lastreleased": "2026-12-01 03:21:46",
       "logo": "https://moddbcdn.vintagestory.at/2026-11-06_21-12-16_be6adb447fb138dc4a9066cfb7126b5a.png"
     },
     {
@@ -1118,7 +1181,7 @@
       ],
       "modid": 12883,
       "name": "Geologic Coal Seams",
-      "lastreleased": "2026-11-21 23:37:23",
+      "lastreleased": "2026-12-01 00:03:49",
       "logo": "https://moddbcdn.vintagestory.at/coalseams_logo_480x4_4aee37ba3d02aa52b728cf847c270eee.png"
     },
     {
@@ -1199,8 +1262,8 @@
       ],
       "modid": 12744,
       "name": "Pisciculture",
-      "lastreleased": "2026-11-27 14:08:45",
-      "logo": "https://moddbcdn.vintagestory.at/ModDB-Logo_4fcbfbfc4366de6bd7eca1d40ebdb1a7.jpg"
+      "lastreleased": "2026-11-30 21:54:24",
+      "logo": "https://moddbcdn.vintagestory.at/ModDB-Logo_57d2cc35a2be4eb5d373383b44364334.jpg"
     },
     {
       "modidstrs": [
@@ -1235,7 +1298,7 @@
       ],
       "modid": 12678,
       "name": "Wilderlands Winter",
-      "lastreleased": "2026-11-24 15:13:32",
+      "lastreleased": "2026-12-01 08:57:12",
       "logo": "https://moddbcdn.vintagestory.at/ezgif-5700d579970a00_3dfb9002b51c1e7ce9ee193a16f99dfc.gif"
     },
     {
@@ -1244,7 +1307,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-11-29 18:14:20",
+      "lastreleased": "2026-12-01 14:33:39",
       "logo": null
     },
     {
@@ -1330,6 +1393,15 @@
     },
     {
       "modidstrs": [
+        "syrupandco2"
+      ],
+      "modid": 12284,
+      "name": "Syrup and CO2",
+      "lastreleased": "2026-11-30 18:11:34",
+      "logo": "https://moddbcdn.vintagestory.at/Recording+2026-10-10_40660fa4889a257954ddb9afe6c1cb41_480_320.gif"
+    },
+    {
+      "modidstrs": [
         "transparentchisel"
       ],
       "modid": 12226,
@@ -1343,7 +1415,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-11-27 06:33:52",
+      "lastreleased": "2026-12-01 06:51:48",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -1379,7 +1451,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-11-29 22:15:55",
+      "lastreleased": "2026-11-30 20:36:57",
       "logo": null
     },
     {
@@ -1469,7 +1541,7 @@
       ],
       "modid": 11680,
       "name": "Cocktail Madness!",
-      "lastreleased": "2026-11-22 00:00:17",
+      "lastreleased": "2026-11-30 18:08:43",
       "logo": "https://moddbcdn.vintagestory.at/mixerhold-480_1107a912b35a43c308a0beca0ae0d79d.png"
     },
     {
@@ -1573,6 +1645,15 @@
     },
     {
       "modidstrs": [
+        "betterhusbandry"
+      ],
+      "modid": 11009,
+      "name": "Better Husbandry",
+      "lastreleased": "2026-11-30 18:05:26",
+      "logo": "https://moddbcdn.vintagestory.at/BetterHusbandry480_e197fd9ef16dff0a31a4ce78fa96c9d2.png"
+    },
+    {
+      "modidstrs": [
         "traitforgerestrictions"
       ],
       "modid": 10823,
@@ -1604,7 +1685,7 @@
       ],
       "modid": 10677,
       "name": "The Revived Lands [PATCHES]",
-      "lastreleased": "2026-11-29 13:08:29",
+      "lastreleased": "2026-11-30 07:51:28",
       "logo": "https://moddbcdn.vintagestory.at/ModLogo_c2c9edb9e0dbec9b55153f7b2388f8d3.png"
     },
     {
@@ -1622,7 +1703,7 @@
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-11-28 23:45:18",
+      "lastreleased": "2026-11-30 20:53:17",
       "logo": null
     },
     {
@@ -1687,7 +1768,7 @@
       ],
       "modid": 10228,
       "name": "Better Pyrolysis",
-      "lastreleased": "2026-11-21 22:11:15",
+      "lastreleased": "2026-12-01 07:18:06",
       "logo": "https://moddbcdn.vintagestory.at/coke-480x480_871ed093d129ea6116f8210574e74ade_480_320.png"
     },
     {
@@ -1713,9 +1794,9 @@
         "vscnlangpackupdater"
       ],
       "modid": 10107,
-      "name": "VSCN Language Pack Updater",
-      "lastreleased": "2026-11-30 05:15:35",
-      "logo": null
+      "name": "VS Chinese Language Pack Updater",
+      "lastreleased": "2026-12-01 10:26:12",
+      "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_624ce3f43f3332e0fe002b87bc633f76.png"
     },
     {
       "modidstrs": [
@@ -1723,7 +1804,7 @@
       ],
       "modid": 9984,
       "name": "Leaf Litter",
-      "lastreleased": "2026-11-24 00:35:43",
+      "lastreleased": "2026-12-01 02:25:48",
       "logo": "https://moddbcdn.vintagestory.at/Logo_a2211ae5c443f1caf889bc0be9e49c11_480_320.gif"
     },
     {
@@ -1779,8 +1860,8 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-11-30 05:15:13",
-      "logo": null
+      "lastreleased": "2026-12-01 10:25:37",
+      "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_f023fe92b0497f723e65076e0f52e850.png"
     },
     {
       "modidstrs": [
@@ -1973,6 +2054,15 @@
     },
     {
       "modidstrs": [
+        "caeloria"
+      ],
+      "modid": 8328,
+      "name": "Caeloria Factions",
+      "lastreleased": "2026-12-01 10:35:15",
+      "logo": "https://moddbcdn.vintagestory.at/Caeloria_Factions_c9a29ba5b23bd3cca67d8110b7b99f1e.png"
+    },
+    {
+      "modidstrs": [
         "improvedhandbookrecipesfork"
       ],
       "modid": 8240,
@@ -2058,7 +2148,7 @@
       ],
       "modid": 7776,
       "name": "CollapseStory",
-      "lastreleased": "2026-11-24 15:49:59",
+      "lastreleased": "2026-12-01 09:49:46",
       "logo": "https://moddbcdn.vintagestory.at/adadad_4a08aa022af6e8600e223fdc16097482.gif"
     },
     {
@@ -2228,12 +2318,30 @@
     },
     {
       "modidstrs": [
+        "theremnantsreborn"
+      ],
+      "modid": 6243,
+      "name": "The Remnants Reborn",
+      "lastreleased": "2026-12-01 03:45:06",
+      "logo": "https://moddbcdn.vintagestory.at/modicon480_4cc00ced77a5f3d5fee03d0d7c6af858.png"
+    },
+    {
+      "modidstrs": [
         "topgsmod"
       ],
       "modid": 6190,
       "name": "topgsmod",
-      "lastreleased": "2026-11-28 18:29:02",
+      "lastreleased": "2026-12-01 11:24:01",
       "logo": "https://moddbcdn.vintagestory.at/topg_modpack_moddb_l_e46630be775ee925f255ab21764b57c1.png"
+    },
+    {
+      "modidstrs": [
+        "cuteclothingfixed"
+      ],
+      "modid": 6096,
+      "name": "[1.2x] Eldritch's Cute Clothing - UNOFFICIAL",
+      "lastreleased": "2026-12-01 02:04:30",
+      "logo": "https://moddbcdn.vintagestory.at/Screenshot_20261130__088e60b20656f3bc4e0112653bf33729.png"
     },
     {
       "modidstrs": [
@@ -2259,7 +2367,7 @@
       ],
       "modid": 5625,
       "name": "Footprints",
-      "lastreleased": "2026-11-19 19:38:23",
+      "lastreleased": "2026-11-30 14:27:12",
       "logo": "https://moddbcdn.vintagestory.at/logo_ba9cbccc93d23188249318ec58688fb1.png"
     },
     {
@@ -2277,7 +2385,7 @@
       ],
       "modid": 5069,
       "name": "Blood Trail",
-      "lastreleased": "2026-11-19 18:51:07",
+      "lastreleased": "2026-11-30 14:28:14",
       "logo": "https://moddbcdn.vintagestory.at/logo_08505386f5244ab1d26bd89c5c7f95d9.png"
     },
     {
@@ -2286,7 +2394,7 @@
       ],
       "modid": 4916,
       "name": "BetterEr Prospecting",
-      "lastreleased": "2026-11-22 19:02:12",
+      "lastreleased": "2026-11-30 21:57:52",
       "logo": "https://moddbcdn.vintagestory.at/modicon_db9278f27244b0f0c6d45abab8a94e07.png"
     },
     {
@@ -2324,6 +2432,15 @@
       "name": "A Miner's Craft",
       "lastreleased": "2026-11-20 18:38:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_e13737f4f8b0d59904f111d1ddf1c4da.png"
+    },
+    {
+      "modidstrs": [
+        "recyclingtools"
+      ],
+      "modid": 4041,
+      "name": "RecyclingTools",
+      "lastreleased": "2026-11-30 23:43:50",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_0502db1c2e4a24e988b8cf3c5d86d0bd.png"
     },
     {
       "modidstrs": [
@@ -2476,7 +2593,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-11-30 03:38:27",
+      "lastreleased": "2026-12-01 06:21:00",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
@@ -2647,6 +2764,15 @@
     },
     {
       "modidstrs": [
+        "limestonespeles"
+      ],
+      "modid": 474,
+      "name": "Limestone Speleothems v1.1.0",
+      "lastreleased": "2026-11-30 22:38:44",
+      "logo": "https://moddbcdn.vintagestory.at/VSLimestoneSpeleothe_19a82ef6907801350a27e54272f42e23.png"
+    },
+    {
+      "modidstrs": [
         "Th3Essentials"
       ],
       "modid": 334,
@@ -2660,7 +2786,7 @@
       ],
       "modid": 175,
       "name": "Alchemy",
-      "lastreleased": "2026-11-27 15:01:40",
+      "lastreleased": "2026-11-30 07:08:20",
       "logo": "https://moddbcdn.vintagestory.at/The_Alchemy_mod_logo_2873c5c666ad117a13ef58a1d15433f2.png"
     },
     {
