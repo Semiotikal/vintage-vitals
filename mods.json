@@ -1,8 +1,118 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-01 14:55 UTC",
+  "last_updated": "2026-12-02 20:38 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "hedgerow"
+      ],
+      "modid": 14012,
+      "name": "Hedgerow",
+      "lastreleased": "2026-12-02 20:25:22",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_480_7096898c3852288a55ee953cb9cee5eb.png"
+    },
+    {
+      "modidstrs": [
+        "cachefarenheit"
+      ],
+      "modid": 14007,
+      "name": "CacheFarenheit",
+      "lastreleased": "2026-12-02 09:37:31",
+      "logo": "https://moddbcdn.vintagestory.at/firefox_OUzD7ftRnP_7861e874ed0754b1c049c8e22159c363.png"
+    },
+    {
+      "modidstrs": [
+        "seraphsstabilizer"
+      ],
+      "modid": 14006,
+      "name": "Seraph's Stabilizer",
+      "lastreleased": "2026-12-02 19:25:18",
+      "logo": "https://moddbcdn.vintagestory.at/download_9d8b0f5f544d35ccb24dc80e7a7c6e12.png"
+    },
+    {
+      "modidstrs": [
+        "musclememory"
+      ],
+      "modid": 14003,
+      "name": "Muscle Memory",
+      "lastreleased": "2026-12-02 04:06:31",
+      "logo": "https://moddbcdn.vintagestory.at/musclememory-480x480_587fff9353c502a6e155f56453910ef6.png"
+    },
+    {
+      "modidstrs": [
+        "seraphswindgauge"
+      ],
+      "modid": 14002,
+      "name": "Seraph's Wind Gauge",
+      "lastreleased": "2026-12-02 04:02:11",
+      "logo": "https://moddbcdn.vintagestory.at/download_c04b1c9f7cb7889f429b73f6cc74e278.png"
+    },
+    {
+      "modidstrs": [
+        "thekingdomspatches"
+      ],
+      "modid": 14001,
+      "name": "TheKingdoms: Patches",
+      "lastreleased": "2026-12-02 03:16:43",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_f3d16eb19adf116c87f1946bc0674483.png"
+    },
+    {
+      "modidstrs": [
+        "tildestorchtime"
+      ],
+      "modid": 14000,
+      "name": "Tilde’s Torch Time",
+      "lastreleased": "2026-12-02 10:49:29",
+      "logo": "https://moddbcdn.vintagestory.at/torchtime-480x480_59d7de7cee26e272b5a81148181a73c3.png"
+    },
+    {
+      "modidstrs": [
+        "suikyhbicctfaf"
+      ],
+      "modid": 13999,
+      "name": "Shut Up, I Know You’re Hungry But I Can’t Cook This Fish Any Faster!",
+      "lastreleased": "2026-12-02 02:11:04",
+      "logo": "https://moddbcdn.vintagestory.at/firepit-480x320_097633bb8802cad675d7d6a3eacb390b.png"
+    },
+    {
+      "modidstrs": [
+        "nailsmatter"
+      ],
+      "modid": 13996,
+      "name": "Nails Matter",
+      "lastreleased": "2026-12-01 23:09:56",
+      "logo": "https://moddbcdn.vintagestory.at/nailsmatter-logo-480_752057c3211c0f60131d4e14ece11653.png"
+    },
+    {
+      "modidstrs": [
+        "xellsguns"
+      ],
+      "modid": 13990,
+      "name": "[Alpha] XellsGuns",
+      "lastreleased": "2026-12-01 19:33:53",
+      "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
+    },
+    {
+      "modidstrs": [
+        "miralumos",
+        "miralumosdoors",
+        "miraserverblocklight"
+      ],
+      "modid": 13986,
+      "name": "Blocklight test for Mira's Server",
+      "lastreleased": "2026-12-01 18:06:53",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "freeplace"
+      ],
+      "modid": 13983,
+      "name": " Free Place",
+      "lastreleased": "2026-12-01 19:15:52",
+      "logo": "https://moddbcdn.vintagestory.at/freeplace-cover-480x_da5913564155170090f4d984d6d3a204.png"
+    },
     {
       "modidstrs": [
         "autoforge"
@@ -11,6 +121,15 @@
       "name": "AutoForge",
       "lastreleased": "2026-12-01 13:42:49",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "logicalnerfs"
+      ],
+      "modid": 13980,
+      "name": "LogicalNerfs",
+      "lastreleased": "2026-12-01 19:15:29",
+      "logo": "https://moddbcdn.vintagestory.at/logicalnerfs_f1ca80515a3a8bcc120c4a3247d06fac.png"
     },
     {
       "modidstrs": [
@@ -23,11 +142,20 @@
     },
     {
       "modidstrs": [
+        "lazycharcoal"
+      ],
+      "modid": 13972,
+      "name": "Lazy Charcoal Kiln",
+      "lastreleased": "2026-12-01 21:39:15",
+      "logo": "https://moddbcdn.vintagestory.at/logo_5fbccbd5d22fe57a56243e9fb7fb500f.png"
+    },
+    {
+      "modidstrs": [
         "seraphstiki"
       ],
       "modid": 13971,
       "name": "Seraph's Tiki Glasses",
-      "lastreleased": "2026-12-01 05:22:05",
+      "lastreleased": "2026-12-02 06:31:46",
       "logo": "https://moddbcdn.vintagestory.at/download_9580b84c7574b51476aa7268be30f4b0.png"
     },
     {
@@ -36,7 +164,7 @@
       ],
       "modid": 13964,
       "name": "TaborAddon",
-      "lastreleased": "2026-12-01 00:41:36",
+      "lastreleased": "2026-12-02 18:07:08",
       "logo": null
     },
     {
@@ -54,7 +182,7 @@
       ],
       "modid": 13952,
       "name": "Chisel Tools: Rotate, Paint & Bark",
-      "lastreleased": "2026-11-30 09:11:53",
+      "lastreleased": "2026-12-01 15:57:04",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_76a759a994d0cd9f54590e287cc2526e.png"
     },
     {
@@ -113,6 +241,15 @@
     },
     {
       "modidstrs": [
+        "inventoryorganizer"
+      ],
+      "modid": 13918,
+      "name": "Inventory Organizer",
+      "lastreleased": "2026-12-02 08:25:39",
+      "logo": "https://moddbcdn.vintagestory.at/logo_hotbar_480x480_25e9844d96fb1c046bba886a41b246e8.png"
+    },
+    {
+      "modidstrs": [
         "archeryrebalanced"
       ],
       "modid": 13916,
@@ -162,7 +299,7 @@
       ],
       "modid": 13899,
       "name": "Nothing Is Lost: Smithing & Recycling",
-      "lastreleased": "2026-12-01 06:46:05",
+      "lastreleased": "2026-12-02 17:48:42",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_817ad74d1aad4f004ebd4f149e38327f.png"
     },
     {
@@ -207,7 +344,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-01 12:54:33",
+      "lastreleased": "2026-12-02 16:31:06",
       "logo": null
     },
     {
@@ -275,15 +412,6 @@
     },
     {
       "modidstrs": [
-        "nqcommand"
-      ],
-      "modid": 13827,
-      "name": "NQ Command",
-      "lastreleased": "2026-11-30 00:49:49",
-      "logo": "https://moddbcdn.vintagestory.at/nqcommand_logo_480_8ff479adf0b21be96ec9bce07e45a98a.jpg"
-    },
-    {
-      "modidstrs": [
         "shiverfentlean"
       ],
       "modid": 13823,
@@ -342,7 +470,7 @@
       ],
       "modid": 13801,
       "name": "GlooMeServerTweaks",
-      "lastreleased": "2026-11-25 20:04:02",
+      "lastreleased": "2026-12-01 16:48:49",
       "logo": null
     },
     {
@@ -362,6 +490,15 @@
       "name": "Inventory Particles",
       "lastreleased": "2026-11-25 18:09:57",
       "logo": "https://moddbcdn.vintagestory.at/logo_f5ee430cffc92c3fc7d8cf43f62d8d78.png"
+    },
+    {
+      "modidstrs": [
+        "easyvtmleditor"
+      ],
+      "modid": 13791,
+      "name": "Easy VTML Editor",
+      "lastreleased": "2026-12-02 08:37:44",
+      "logo": "https://moddbcdn.vintagestory.at/logo_namedash_480x48_4f8d8c8369338b2e4df2a5b261128fa1.png"
     },
     {
       "modidstrs": [
@@ -468,7 +605,7 @@
       ],
       "modid": 13707,
       "name": "Night Vision to Glasses",
-      "lastreleased": "2026-11-22 18:24:31",
+      "lastreleased": "2026-12-02 05:57:40",
       "logo": "https://moddbcdn.vintagestory.at/nightvisiontoglasses_1c089ff01298e9ec68b1f746b37459aa.png"
     },
     {
@@ -655,6 +792,15 @@
     },
     {
       "modidstrs": [
+        "auctiontools"
+      ],
+      "modid": 13649,
+      "name": "Auction Tools",
+      "lastreleased": "2026-12-02 08:31:31",
+      "logo": "https://moddbcdn.vintagestory.at/logo_480x480_corners_a6b20cd974d9015a3a926f14954143cc.png"
+    },
+    {
+      "modidstrs": [
         "riders"
       ],
       "modid": 13648,
@@ -722,7 +868,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-11-28 13:55:06",
+      "lastreleased": "2026-12-02 18:59:44",
       "logo": null
     },
     {
@@ -749,7 +895,7 @@
       ],
       "modid": 13634,
       "name": "Seraph Civilization Patches",
-      "lastreleased": "2026-11-28 17:10:59",
+      "lastreleased": "2026-12-02 11:26:09",
       "logo": null
     },
     {
@@ -793,36 +939,9 @@
         "bossarena"
       ],
       "modid": 13616,
-      "name": "SkillBosses . BETA 2.5",
-      "lastreleased": "2026-11-26 02:59:14",
-      "logo": "https://moddbcdn.vintagestory.at/frontpage_480x480_dd7873ea8dfd137fc67d084b7e505c2c.png"
-    },
-    {
-      "modidstrs": [
-        "nqcolony"
-      ],
-      "modid": 13607,
-      "name": "NQ Colony",
-      "lastreleased": "2026-11-30 00:41:41",
-      "logo": "https://moddbcdn.vintagestory.at/nqcolony_logo_480_7717a248c07489d1043c96ce12bb136d.jpg"
-    },
-    {
-      "modidstrs": [
-        "nqpeople"
-      ],
-      "modid": 13606,
-      "name": "NQ People",
-      "lastreleased": "2026-11-30 12:14:30",
-      "logo": "https://moddbcdn.vintagestory.at/nqpeople_logo_480_23e2a937abe27dee90178d7fa6b05743.jpg"
-    },
-    {
-      "modidstrs": [
-        "nqlands"
-      ],
-      "modid": 13602,
-      "name": "NQ Lands",
-      "lastreleased": "2026-11-29 23:52:02",
-      "logo": "https://moddbcdn.vintagestory.at/Gemini_Generated_Ima_1c1eab4853638e1463375dd4cbe28eff.jpg"
+      "name": "SkillBosses . BETA 3",
+      "lastreleased": "2026-12-02 06:38:16",
+      "logo": "https://moddbcdn.vintagestory.at/venenatis_arena_480x_3bd729be7a15036719d195ad79f2d9ee.jpg"
     },
     {
       "modidstrs": [
@@ -880,15 +999,6 @@
     },
     {
       "modidstrs": [
-        "nqcurrency"
-      ],
-      "modid": 13570,
-      "name": "NQ Currency",
-      "lastreleased": "2026-11-29 05:43:10",
-      "logo": "https://moddbcdn.vintagestory.at/Gemini_Generated_Ima_4034c0a816c0212e950c158f7477175a.jpg"
-    },
-    {
-      "modidstrs": [
         "earthtillpanning"
       ],
       "modid": 13569,
@@ -901,8 +1011,8 @@
         "skillcapes"
       ],
       "modid": 13568,
-      "name": "Skillscapes.BETA 6.0.2 (levels)",
-      "lastreleased": "2026-11-30 07:24:53",
+      "name": "Skillscapes.BETA 6.1.5 (levels)",
+      "lastreleased": "2026-12-02 02:09:04",
       "logo": "https://moddbcdn.vintagestory.at/skillcapes_showcase__fe80b80069e59f31d52c0f9cc3d48da9.png"
     },
     {
@@ -911,7 +1021,7 @@
       ],
       "modid": 13555,
       "name": "Mollusc Weaponry",
-      "lastreleased": "2026-11-22 06:32:43",
+      "lastreleased": "2026-12-02 06:44:11",
       "logo": "https://moddbcdn.vintagestory.at/MM480x480_2734423d71aa4901471f87c44a622485.png"
     },
     {
@@ -983,17 +1093,8 @@
       ],
       "modid": 13440,
       "name": "Teapot's Giant Scorpion",
-      "lastreleased": "2026-11-25 07:02:11",
+      "lastreleased": "2026-12-02 11:43:48",
       "logo": "https://moddbcdn.vintagestory.at/GiantScorpion_ModPag_a23e035fc8866a707529e75d49a85a41.png"
-    },
-    {
-      "modidstrs": [
-        "alegacysteamworks"
-      ],
-      "modid": 13423,
-      "name": "Alegacy SteamWorks",
-      "lastreleased": "2026-11-24 16:11:25",
-      "logo": "https://moddbcdn.vintagestory.at/00-logo-480_59e91114ca5b101554712fa97ee2903a.gif"
     },
     {
       "modidstrs": [
@@ -1028,7 +1129,7 @@
       ],
       "modid": 13246,
       "name": "Landships: Type95 & Grosstraktor",
-      "lastreleased": "2026-11-30 22:29:09",
+      "lastreleased": "2026-12-02 05:06:51",
       "logo": "https://moddbcdn.vintagestory.at/modiconbig_7cfeafd6126bc524f56c569f83a264c5.png"
     },
     {
@@ -1120,15 +1221,6 @@
       "name": "Sea",
       "lastreleased": "2026-11-20 22:11:48",
       "logo": "https://moddbcdn.vintagestory.at/sea-logo-moddb-480_a090d7bbf494f7736df0f64ddab33219.png"
-    },
-    {
-      "modidstrs": [
-        "sheatheordrop"
-      ],
-      "modid": 12948,
-      "name": "SheatheOrDrop",
-      "lastreleased": "2026-11-21 19:27:55",
-      "logo": null
     },
     {
       "modidstrs": [
@@ -1298,7 +1390,7 @@
       ],
       "modid": 12678,
       "name": "Wilderlands Winter",
-      "lastreleased": "2026-12-01 08:57:12",
+      "lastreleased": "2026-12-01 21:14:33",
       "logo": "https://moddbcdn.vintagestory.at/ezgif-5700d579970a00_3dfb9002b51c1e7ce9ee193a16f99dfc.gif"
     },
     {
@@ -1307,7 +1399,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-01 14:33:39",
+      "lastreleased": "2026-12-02 16:58:15",
       "logo": null
     },
     {
@@ -1327,6 +1419,15 @@
       "name": "ProjectL Ice World",
       "lastreleased": "2026-11-24 20:49:36",
       "logo": "https://moddbcdn.vintagestory.at/modiconpage_823e4c6b5ec498942cf2e13e6e95ac65.png"
+    },
+    {
+      "modidstrs": [
+        "wrenchablesfirefalcon"
+      ],
+      "modid": 12611,
+      "name": "Wrenchables",
+      "lastreleased": "2026-12-02 02:07:31",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_scaled_ef3d2a4fada15add9223bb9c4ed7f415.png"
     },
     {
       "modidstrs": [
@@ -1361,7 +1462,7 @@
       ],
       "modid": 12452,
       "name": "Backrooms: Survival Story",
-      "lastreleased": "2026-11-26 20:57:50",
+      "lastreleased": "2026-12-02 04:26:38",
       "logo": "https://moddbcdn.vintagestory.at/cover-480_8db80414bc183415a110a384f41e4265.png"
     },
     {
@@ -1415,7 +1516,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-01 06:51:48",
+      "lastreleased": "2026-12-02 05:02:06",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -1451,7 +1552,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-11-30 20:36:57",
+      "lastreleased": "2026-12-02 18:59:19",
       "logo": null
     },
     {
@@ -1532,7 +1633,7 @@
       ],
       "modid": 11715,
       "name": "Effectlib",
-      "lastreleased": "2026-11-27 15:03:04",
+      "lastreleased": "2026-12-02 15:00:35",
       "logo": "https://moddbcdn.vintagestory.at/modicon_39880c52ef1d7873240c3eb56f71e2dc.png"
     },
     {
@@ -1550,7 +1651,7 @@
       ],
       "modid": 11633,
       "name": "Advanced Tool Parts",
-      "lastreleased": "2026-11-26 22:46:28",
+      "lastreleased": "2026-12-01 21:02:48",
       "logo": "https://moddbcdn.vintagestory.at/Advanced+Tool+Parts+_7e319b57ef94352030650e6e6ef492b1.png"
     },
     {
@@ -1609,11 +1710,20 @@
     },
     {
       "modidstrs": [
+        "jointurbo"
+      ],
+      "modid": 11337,
+      "name": "TURBOJOIN",
+      "lastreleased": "2026-12-02 05:16:55",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "arcanumlib"
       ],
       "modid": 11325,
       "name": "Arcanum Lib",
-      "lastreleased": "2026-11-19 23:07:16",
+      "lastreleased": "2026-12-01 16:45:38",
       "logo": "https://moddbcdn.vintagestory.at/00-logo-480_429bcccb8b033ec6ef54e038535969bb.png"
     },
     {
@@ -1681,11 +1791,20 @@
     },
     {
       "modidstrs": [
+        "solariatweaks"
+      ],
+      "modid": 10706,
+      "name": "Solaria's Solace Server Tweaks",
+      "lastreleased": "2026-12-02 05:26:03",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "therevivedpatches"
       ],
       "modid": 10677,
       "name": "The Revived Lands [PATCHES]",
-      "lastreleased": "2026-11-30 07:51:28",
+      "lastreleased": "2026-12-02 12:05:35",
       "logo": "https://moddbcdn.vintagestory.at/ModLogo_c2c9edb9e0dbec9b55153f7b2388f8d3.png"
     },
     {
@@ -1703,7 +1822,7 @@
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-11-30 20:53:17",
+      "lastreleased": "2026-12-02 18:07:35",
       "logo": null
     },
     {
@@ -1779,6 +1898,15 @@
       "name": "More Thunder Sounds",
       "lastreleased": "2026-11-28 20:16:21",
       "logo": "https://moddbcdn.vintagestory.at/moddb_external_2816cf86339b162bef34106798bfffef.png"
+    },
+    {
+      "modidstrs": [
+        "racialnpcs"
+      ],
+      "modid": 10160,
+      "name": "racialnpcs",
+      "lastreleased": "2026-12-02 05:28:21",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -1997,6 +2125,15 @@
       "name": "Shadehouse",
       "lastreleased": "2026-11-27 14:39:08",
       "logo": "https://moddbcdn.vintagestory.at/modpreview_fe3af02ffe413975de98f9cff1095315.png"
+    },
+    {
+      "modidstrs": [
+        "notenoughinvertebrate"
+      ],
+      "modid": 8678,
+      "name": "Not enough invertebrate",
+      "lastreleased": "2026-12-01 15:56:13",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_a2f9f87f6264566da4fcbc8a565b7f5e.png"
     },
     {
       "modidstrs": [
@@ -2236,6 +2373,16 @@
     },
     {
       "modidstrs": [
+        "functionalilluminatedaccesories",
+        "functionalminerbeltandlantern"
+      ],
+      "modid": 7081,
+      "name": "Functional Illuminated Accesories",
+      "lastreleased": "2026-12-01 19:09:10",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_6ff6a6f56681be1f79b28208fe97bde4.png"
+    },
+    {
+      "modidstrs": [
         "tlf999",
         "tlf999h"
       ],
@@ -2286,7 +2433,7 @@
       ],
       "modid": 6609,
       "name": "Alegacy Quest Framework",
-      "lastreleased": "2026-11-19 23:08:42",
+      "lastreleased": "2026-12-01 16:47:57",
       "logo": "https://moddbcdn.vintagestory.at/00-logo-480_04e95fcc20ea4ed66bdc48be892692ad.png"
     },
     {
@@ -2475,7 +2622,7 @@
       ],
       "modid": 3910,
       "name": "Player Model lib",
-      "lastreleased": "2026-11-23 18:52:06",
+      "lastreleased": "2026-12-01 19:27:58",
       "logo": "https://moddbcdn.vintagestory.at/moddb-thumbnail_f2f0bdb496df5dec07d70e497e500e0a.png"
     },
     {
@@ -2593,7 +2740,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-12-01 06:21:00",
+      "lastreleased": "2026-12-02 09:00:29",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
@@ -2755,15 +2902,6 @@
     },
     {
       "modidstrs": [
-        "coinage"
-      ],
-      "modid": 641,
-      "name": "Coinage",
-      "lastreleased": "2026-11-29 16:21:57",
-      "logo": "https://moddbcdn.vintagestory.at/titlecard5-01-01_41bffdc802c7287045bafd7ad3d358c7.png"
-    },
-    {
-      "modidstrs": [
         "limestonespeles"
       ],
       "modid": 474,
@@ -2786,7 +2924,7 @@
       ],
       "modid": 175,
       "name": "Alchemy",
-      "lastreleased": "2026-11-30 07:08:20",
+      "lastreleased": "2026-12-02 15:01:56",
       "logo": "https://moddbcdn.vintagestory.at/The_Alchemy_mod_logo_2873c5c666ad117a13ef58a1d15433f2.png"
     },
     {
