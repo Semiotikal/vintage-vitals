@@ -1,25 +1,97 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-02 20:38 UTC",
+  "last_updated": "2026-12-04 00:13 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "soilsalvage"
+      ],
+      "modid": 14030,
+      "name": "Soil Salvage",
+      "lastreleased": "2026-12-03 11:08:53",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "stewablebushmeat"
+      ],
+      "modid": 14029,
+      "name": "Bushmeat Stew",
+      "lastreleased": "2026-12-03 11:10:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "shiftcraftfix"
+      ],
+      "modid": 14027,
+      "name": "ShiftCraftFix",
+      "lastreleased": "2026-12-03 10:39:11",
+      "logo": "https://moddbcdn.vintagestory.at/moddb_external_4de77d827d17c9a71d97d4208d9a598f.png"
+    },
+    {
+      "modidstrs": [
+        "clothingstandfix"
+      ],
+      "modid": 14026,
+      "name": "VinconomyClothingStandFix",
+      "lastreleased": "2026-12-03 09:46:27",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "cataclysm"
+      ],
+      "modid": 14025,
+      "name": "Cataclysm",
+      "lastreleased": "2026-12-03 08:52:42",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "teepee"
+      ],
+      "modid": 14023,
+      "name": "Ambien's Teepees",
+      "lastreleased": "2026-12-03 07:10:57",
+      "logo": "https://moddbcdn.vintagestory.at/Teepees_57967d907cb3be51c0ffb78a69a081a3_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "cachefahrenheit"
+      ],
+      "modid": 14018,
+      "name": "CacheFahrenheit",
+      "lastreleased": "2026-12-03 02:38:03",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_77c64363519ef573c6089b9669f60095.png"
+    },
+    {
+      "modidstrs": [
+        "noshivers"
+      ],
+      "modid": 14016,
+      "name": "no shivers",
+      "lastreleased": "2026-12-03 01:34:19",
+      "logo": "https://moddbcdn.vintagestory.at/main_7c3bbce97804e9191bab41eea34279bf.png"
+    },
+    {
+      "modidstrs": [
+        "enhancedmap"
+      ],
+      "modid": 14014,
+      "name": "Enhanced Map",
+      "lastreleased": "2026-12-02 23:52:44",
+      "logo": "https://moddbcdn.vintagestory.at/logo-480_c27026fe698702d2936312db34a24be4.png"
+    },
     {
       "modidstrs": [
         "hedgerow"
       ],
       "modid": 14012,
       "name": "Hedgerow",
-      "lastreleased": "2026-12-02 20:25:22",
+      "lastreleased": "2026-12-03 21:00:14",
       "logo": "https://moddbcdn.vintagestory.at/modicon_480_7096898c3852288a55ee953cb9cee5eb.png"
-    },
-    {
-      "modidstrs": [
-        "cachefarenheit"
-      ],
-      "modid": 14007,
-      "name": "CacheFarenheit",
-      "lastreleased": "2026-12-02 09:37:31",
-      "logo": "https://moddbcdn.vintagestory.at/firefox_OUzD7ftRnP_7861e874ed0754b1c049c8e22159c363.png"
     },
     {
       "modidstrs": [
@@ -81,7 +153,7 @@
       ],
       "modid": 13996,
       "name": "Nails Matter",
-      "lastreleased": "2026-12-01 23:09:56",
+      "lastreleased": "2026-12-03 21:49:49",
       "logo": "https://moddbcdn.vintagestory.at/nailsmatter-logo-480_752057c3211c0f60131d4e14ece11653.png"
     },
     {
@@ -90,7 +162,7 @@
       ],
       "modid": 13990,
       "name": "[Alpha] XellsGuns",
-      "lastreleased": "2026-12-01 19:33:53",
+      "lastreleased": "2026-12-04 00:04:59",
       "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
     },
     {
@@ -155,7 +227,7 @@
       ],
       "modid": 13971,
       "name": "Seraph's Tiki Glasses",
-      "lastreleased": "2026-12-02 06:31:46",
+      "lastreleased": "2026-12-02 23:18:12",
       "logo": "https://moddbcdn.vintagestory.at/download_9580b84c7574b51476aa7268be30f4b0.png"
     },
     {
@@ -164,7 +236,7 @@
       ],
       "modid": 13964,
       "name": "TaborAddon",
-      "lastreleased": "2026-12-02 18:07:08",
+      "lastreleased": "2026-12-02 22:18:14",
       "logo": null
     },
     {
@@ -245,8 +317,8 @@
       ],
       "modid": 13918,
       "name": "Inventory Organizer",
-      "lastreleased": "2026-12-02 08:25:39",
-      "logo": "https://moddbcdn.vintagestory.at/logo_hotbar_480x480_25e9844d96fb1c046bba886a41b246e8.png"
+      "lastreleased": "2026-12-03 11:22:44",
+      "logo": "https://moddbcdn.vintagestory.at/io2_logo_480x480_785613e6c3c12f5f00f0c65882c52446.png"
     },
     {
       "modidstrs": [
@@ -335,7 +407,7 @@
       ],
       "modid": 13879,
       "name": "Cinematic Ruins (Preview) ",
-      "lastreleased": "2026-11-28 12:39:35",
+      "lastreleased": "2026-12-02 21:32:35",
       "logo": "https://moddbcdn.vintagestory.at/89a297ab-45d6-4952-b_5d9137e41f42e1e367705ec2a68bc0ba.png"
     },
     {
@@ -344,7 +416,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-02 16:31:06",
+      "lastreleased": "2026-12-03 22:07:16",
       "logo": null
     },
     {
@@ -364,6 +436,15 @@
       "name": "The Kingdoms Tweaks",
       "lastreleased": "2026-11-28 17:47:06",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "ltobankplus"
+      ],
+      "modid": 13861,
+      "name": "LTO Bank Plus",
+      "lastreleased": "2026-12-03 03:41:04",
+      "logo": "https://moddbcdn.vintagestory.at/LTO_Bank_Plus_b7952910f232255c5024b44618771a09.jpg"
     },
     {
       "modidstrs": [
@@ -409,6 +490,15 @@
       "name": "Helve Hammer Stencils",
       "lastreleased": "2026-11-26 21:58:17",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "tempstormhud"
+      ],
+      "modid": 13826,
+      "name": "Weather & Temporal Storm Forecast",
+      "lastreleased": "2026-12-03 19:35:46",
+      "logo": "https://moddbcdn.vintagestory.at/card_b961ca61295dd2bdd8aef42897f7ddbd.png"
     },
     {
       "modidstrs": [
@@ -551,7 +641,7 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-11-29 06:59:42",
+      "lastreleased": "2026-12-03 12:41:24",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_64aa8c6868651ce60b631f3d816d780a.png"
     },
     {
@@ -841,7 +931,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-11-30 20:36:10",
+      "lastreleased": "2026-12-03 17:16:04",
       "logo": null
     },
     {
@@ -859,7 +949,7 @@
       ],
       "modid": 13638,
       "name": "Fotsa taxidermy remover for Mira server",
-      "lastreleased": "2026-11-20 13:06:24",
+      "lastreleased": "2026-12-03 19:14:58",
       "logo": null
     },
     {
@@ -868,7 +958,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-12-02 18:59:44",
+      "lastreleased": "2026-12-03 20:43:00",
       "logo": null
     },
     {
@@ -1011,8 +1101,8 @@
         "skillcapes"
       ],
       "modid": 13568,
-      "name": "Skillscapes.BETA 6.1.5 (levels)",
-      "lastreleased": "2026-12-02 02:09:04",
+      "name": "Skillscapes.BETA 6.2.0 (levels)",
+      "lastreleased": "2026-12-03 02:05:26",
       "logo": "https://moddbcdn.vintagestory.at/skillcapes_showcase__fe80b80069e59f31d52c0f9cc3d48da9.png"
     },
     {
@@ -1336,8 +1426,8 @@
       ],
       "modid": 12762,
       "name": "Crow Bros",
-      "lastreleased": "2026-11-22 14:16:49",
-      "logo": "https://moddbcdn.vintagestory.at/CrBr_99177f831aa76ab9f40e7bc215ae5895.png"
+      "lastreleased": "2026-12-03 20:01:19",
+      "logo": "https://moddbcdn.vintagestory.at/CrBrxmas_0c9126983744dcacd582059a110c85b8.png"
     },
     {
       "modidstrs": [
@@ -1413,6 +1503,15 @@
     },
     {
       "modidstrs": [
+        "evocation"
+      ],
+      "modid": 12641,
+      "name": "Evocation",
+      "lastreleased": "2026-12-03 00:08:03",
+      "logo": "https://moddbcdn.vintagestory.at/ssicon_1bae01aadb4f667682ee76b2fbab424a_480_320.png"
+    },
+    {
+      "modidstrs": [
         "liceworld"
       ],
       "modid": 12617,
@@ -1455,6 +1554,24 @@
       "name": "The Rookery",
       "lastreleased": "2026-11-29 21:49:24",
       "logo": "https://moddbcdn.vintagestory.at/resized-Screenshot+2_d159f218e4861cb6551ada943de72495.jpg"
+    },
+    {
+      "modidstrs": [
+        "ropearrow"
+      ],
+      "modid": 12473,
+      "name": "Rope Arrow",
+      "lastreleased": "2026-12-02 22:00:03",
+      "logo": "https://moddbcdn.vintagestory.at/Rope+Arrow+Image_923cd8149fba102da803536e5c693448.png"
+    },
+    {
+      "modidstrs": [
+        "immersivewakes"
+      ],
+      "modid": 12471,
+      "name": "Immersive Wakes",
+      "lastreleased": "2026-12-03 12:33:44",
+      "logo": "https://moddbcdn.vintagestory.at/IWS_480-320_854a15e60804ad22986745e7ecde8510.png"
     },
     {
       "modidstrs": [
@@ -1552,7 +1669,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-02 18:59:19",
+      "lastreleased": "2026-12-03 20:49:47",
       "logo": null
     },
     {
@@ -1660,7 +1777,7 @@
       ],
       "modid": 11578,
       "name": "RFMechanics",
-      "lastreleased": "2026-11-30 05:48:47",
+      "lastreleased": "2026-12-02 23:59:12",
       "logo": "https://moddbcdn.vintagestory.at/Why-Cant-I-Hold-All-_5e9c71b671773d76654738850bf0e822.png"
     },
     {
@@ -1795,7 +1912,7 @@
       ],
       "modid": 10706,
       "name": "Solaria's Solace Server Tweaks",
-      "lastreleased": "2026-12-02 05:26:03",
+      "lastreleased": "2026-12-03 10:49:04",
       "logo": null
     },
     {
@@ -1818,11 +1935,29 @@
     },
     {
       "modidstrs": [
+        "bowpatch"
+      ],
+      "modid": 10613,
+      "name": "Bow Patch",
+      "lastreleased": "2026-12-03 17:05:35",
+      "logo": "https://moddbcdn.vintagestory.at/BowFix_6e8192f1832baec44ef130afdb005ae7.png"
+    },
+    {
+      "modidstrs": [
+        "scribe"
+      ],
+      "modid": 10607,
+      "name": "Scribe: Notes & Tasks",
+      "lastreleased": "2026-12-03 08:41:54",
+      "logo": "https://moddbcdn.vintagestory.at/NewHero_9a98c1aa499d9ba4d00053b09393fd27.png"
+    },
+    {
+      "modidstrs": [
         "taborservers"
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-12-02 18:07:35",
+      "lastreleased": "2026-12-02 22:54:17",
       "logo": null
     },
     {
@@ -1878,7 +2013,7 @@
       ],
       "modid": 10240,
       "name": "Hexxed Client",
-      "lastreleased": "2026-11-26 00:54:08",
+      "lastreleased": "2026-12-03 19:33:50",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -1887,7 +2022,7 @@
       ],
       "modid": 10228,
       "name": "Better Pyrolysis",
-      "lastreleased": "2026-12-01 07:18:06",
+      "lastreleased": "2026-12-03 07:01:18",
       "logo": "https://moddbcdn.vintagestory.at/coke-480x480_871ed093d129ea6116f8210574e74ade_480_320.png"
     },
     {
@@ -1974,6 +2109,16 @@
     },
     {
       "modidstrs": [
+        "safefluidcooking",
+        "securecookingpots"
+      ],
+      "modid": 9942,
+      "name": "Secure Cooking Pots",
+      "lastreleased": "2026-12-03 16:50:33",
+      "logo": "https://moddbcdn.vintagestory.at/frame-7-480x320_6c58cd086a68cdd1b742e9248e3924d4.png"
+    },
+    {
+      "modidstrs": [
         "logicalchiselnerf",
         "logicalnerfschisel"
       ],
@@ -1981,6 +2126,15 @@
       "name": "LogicalNerfsChisel",
       "lastreleased": "2026-11-24 12:34:13",
       "logo": "https://moddbcdn.vintagestory.at/logicalchiselnerf_538e3387709b4f73b559ef9689b079d6.png"
+    },
+    {
+      "modidstrs": [
+        "boatspeedtweaks"
+      ],
+      "modid": 9766,
+      "name": "Boat Speed Tweaks",
+      "lastreleased": "2026-12-03 15:56:27",
+      "logo": "https://moddbcdn.vintagestory.at/1_3048e0ac4170e5f10e7ed8da9e4af78e.png"
     },
     {
       "modidstrs": [
@@ -2137,6 +2291,15 @@
     },
     {
       "modidstrs": [
+        "deniedfix"
+      ],
+      "modid": 8611,
+      "name": "Denied - fix",
+      "lastreleased": "2026-12-03 16:46:33",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "playerstatusstrip"
       ],
       "modid": 8554,
@@ -2285,7 +2448,7 @@
       ],
       "modid": 7776,
       "name": "CollapseStory",
-      "lastreleased": "2026-12-01 09:49:46",
+      "lastreleased": "2026-12-03 17:22:19",
       "logo": "https://moddbcdn.vintagestory.at/adadad_4a08aa022af6e8600e223fdc16097482.gif"
     },
     {
@@ -2305,6 +2468,24 @@
       "name": "Portcullis, Drawbridges and stuff",
       "lastreleased": "2026-11-28 15:52:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_ca0f5f31b17c66c2121a240bc2df7922.png"
+    },
+    {
+      "modidstrs": [
+        "wootinganalogvs"
+      ],
+      "modid": 7685,
+      "name": "WootingAnalogVS",
+      "lastreleased": "2026-12-03 02:22:01",
+      "logo": "https://moddbcdn.vintagestory.at/wootinganalogvssmall_fc35c66ced4786e15311229958b755f5.png"
+    },
+    {
+      "modidstrs": [
+        "analogmovementvs"
+      ],
+      "modid": 7662,
+      "name": "AnalogMovementVS",
+      "lastreleased": "2026-12-03 02:23:03",
+      "logo": "https://moddbcdn.vintagestory.at/analogmovementvssmal_5a1ed5db8f61957581c62d90b4dd7389.png"
     },
     {
       "modidstrs": [
@@ -2433,7 +2614,7 @@
       ],
       "modid": 6609,
       "name": "Alegacy Quest Framework",
-      "lastreleased": "2026-12-01 16:47:57",
+      "lastreleased": "2026-12-03 18:53:42",
       "logo": "https://moddbcdn.vintagestory.at/00-logo-480_04e95fcc20ea4ed66bdc48be892692ad.png"
     },
     {
@@ -2480,6 +2661,15 @@
       "name": "topgsmod",
       "lastreleased": "2026-12-01 11:24:01",
       "logo": "https://moddbcdn.vintagestory.at/topg_modpack_moddb_l_e46630be775ee925f255ab21764b57c1.png"
+    },
+    {
+      "modidstrs": [
+        "stickstofirewood"
+      ],
+      "modid": 6099,
+      "name": "Sticks to Firewood",
+      "lastreleased": "2026-12-02 21:01:46",
+      "logo": "https://moddbcdn.vintagestory.at/Screenshot_20251123__cbf12df7ad38c38d71235de6559cd2ce.png"
     },
     {
       "modidstrs": [
@@ -2586,7 +2776,7 @@
       ],
       "modid": 4041,
       "name": "RecyclingTools",
-      "lastreleased": "2026-11-30 23:43:50",
+      "lastreleased": "2026-12-02 21:55:17",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0502db1c2e4a24e988b8cf3c5d86d0bd.png"
     },
     {
@@ -2659,7 +2849,7 @@
       ],
       "modid": 3290,
       "name": "Easy Building",
-      "lastreleased": "2026-11-26 21:34:33",
+      "lastreleased": "2026-12-02 21:48:32",
       "logo": "https://moddbcdn.vintagestory.at/thumbnail+3_6aafe57597d384fd39201553c54ff51d.jpg"
     },
     {
@@ -2668,7 +2858,7 @@
       ],
       "modid": 3193,
       "name": "Advanced Backpack Construction System REDUX [Now With Lantern Bags!]",
-      "lastreleased": "2026-11-27 03:38:25",
+      "lastreleased": "2026-12-03 03:02:16",
       "logo": "https://moddbcdn.vintagestory.at/ABCSReduxPic_6416ad0876a7c504bf3829f126433828_480_320.png"
     },
     {
