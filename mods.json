@@ -1,8 +1,35 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-04 00:13 UTC",
+  "last_updated": "2026-12-05 06:37 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "piefruittoppings"
+      ],
+      "modid": 14055,
+      "name": "Pie Topping Patch",
+      "lastreleased": "2026-12-04 21:58:48",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "dynamicseasonalrainfall"
+      ],
+      "modid": 14049,
+      "name": "Dynamic Seasonal Rainfall",
+      "lastreleased": "2026-12-04 13:41:50",
+      "logo": "https://moddbcdn.vintagestory.at/moddb_logo_b3bce1dcae7806975ed2b428090e7e60.png"
+    },
+    {
+      "modidstrs": [
+        "seraphscalendar"
+      ],
+      "modid": 14041,
+      "name": "Seraph's Calendar",
+      "lastreleased": "2026-12-05 06:10:24",
+      "logo": "https://moddbcdn.vintagestory.at/download_af083bc49081f4caac579e8a2ca03737.png"
+    },
     {
       "modidstrs": [
         "soilsalvage"
@@ -81,7 +108,7 @@
       ],
       "modid": 14014,
       "name": "Enhanced Map",
-      "lastreleased": "2026-12-02 23:52:44",
+      "lastreleased": "2026-12-04 19:32:58",
       "logo": "https://moddbcdn.vintagestory.at/logo-480_c27026fe698702d2936312db34a24be4.png"
     },
     {
@@ -108,7 +135,7 @@
       ],
       "modid": 14003,
       "name": "Muscle Memory",
-      "lastreleased": "2026-12-02 04:06:31",
+      "lastreleased": "2026-12-04 02:30:53",
       "logo": "https://moddbcdn.vintagestory.at/musclememory-480x480_587fff9353c502a6e155f56453910ef6.png"
     },
     {
@@ -162,7 +189,7 @@
       ],
       "modid": 13990,
       "name": "[Alpha] XellsGuns",
-      "lastreleased": "2026-12-04 00:04:59",
+      "lastreleased": "2026-12-04 14:41:32",
       "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
     },
     {
@@ -200,7 +227,7 @@
       ],
       "modid": 13980,
       "name": "LogicalNerfs",
-      "lastreleased": "2026-12-01 19:15:29",
+      "lastreleased": "2026-12-04 23:51:30",
       "logo": "https://moddbcdn.vintagestory.at/logicalnerfs_f1ca80515a3a8bcc120c4a3247d06fac.png"
     },
     {
@@ -317,8 +344,8 @@
       ],
       "modid": 13918,
       "name": "Inventory Organizer",
-      "lastreleased": "2026-12-03 11:22:44",
-      "logo": "https://moddbcdn.vintagestory.at/io2_logo_480x480_785613e6c3c12f5f00f0c65882c52446.png"
+      "lastreleased": "2026-12-04 20:42:48",
+      "logo": "https://moddbcdn.vintagestory.at/io2_logo_distinct_93580aade3bd7c2f8026eb52841a4912.png"
     },
     {
       "modidstrs": [
@@ -371,7 +398,7 @@
       ],
       "modid": 13899,
       "name": "Nothing Is Lost: Smithing & Recycling",
-      "lastreleased": "2026-12-02 17:48:42",
+      "lastreleased": "2026-12-05 01:23:14",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_817ad74d1aad4f004ebd4f149e38327f.png"
     },
     {
@@ -632,7 +659,7 @@
       ],
       "modid": 13759,
       "name": "Forge and Feast",
-      "lastreleased": "2026-11-28 07:41:05",
+      "lastreleased": "2026-12-05 04:41:08",
       "logo": "https://moddbcdn.vintagestory.at/orange_480x320_1756274b0efc49ded8f8f6ec14d50c18.png"
     },
     {
@@ -641,7 +668,7 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-12-03 12:41:24",
+      "lastreleased": "2026-12-04 20:00:12",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_64aa8c6868651ce60b631f3d816d780a.png"
     },
     {
@@ -652,6 +679,15 @@
       "name": "BucketSpillFix",
       "lastreleased": "2026-11-24 17:53:37",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "moarblocks"
+      ],
+      "modid": 13750,
+      "name": "Moar Blocks",
+      "lastreleased": "2026-12-05 01:47:43",
+      "logo": "https://moddbcdn.vintagestory.at/98765_91f4edd0c49f06feef743e059e83ebf2.png"
     },
     {
       "modidstrs": [
@@ -716,15 +752,6 @@
       "name": "Hot Spring Comfort Fork (no hardcore winter) ",
       "lastreleased": "2026-11-22 15:14:29",
       "logo": "https://moddbcdn.vintagestory.at/homeworkdirartifacts_8d0ac4bdfe59052f49df8b192445ea75.png"
-    },
-    {
-      "modidstrs": [
-        "modernarsenal"
-      ],
-      "modid": 13699,
-      "name": "Modern Arsenal",
-      "lastreleased": "2026-12-01 06:46:47",
-      "logo": "https://moddbcdn.vintagestory.at/cover-480_be5fbb99296d14bb6e1fcb1a46e68aee.png"
     },
     {
       "modidstrs": [
@@ -850,8 +877,8 @@
       ],
       "modid": 13657,
       "name": "Traders Overhaul",
-      "lastreleased": "2026-11-24 19:12:46",
-      "logo": "https://moddbcdn.vintagestory.at/external-logo_fc2de0b43f75518b4e618bee8d302a56.jpg"
+      "lastreleased": "2026-12-04 22:23:23",
+      "logo": "https://moddbcdn.vintagestory.at/external-logo_b07bb7a3df7f474649b2c9f7f64b9957.jpg"
     },
     {
       "modidstrs": [
@@ -859,8 +886,8 @@
       ],
       "modid": 13656,
       "name": "Seraph QoL",
-      "lastreleased": "2026-11-24 19:40:30",
-      "logo": "https://moddbcdn.vintagestory.at/external-logo_7eacf751828d7f5e076f00307db3caca.jpg"
+      "lastreleased": "2026-12-04 22:10:55",
+      "logo": "https://moddbcdn.vintagestory.at/external-logo_84f3f7e541b61546d4b23760d7973abd.jpg"
     },
     {
       "modidstrs": [
@@ -870,15 +897,6 @@
       "name": "VS Director Fork",
       "lastreleased": "2026-11-21 18:50:31",
       "logo": "https://moddbcdn.vintagestory.at/logo_480x480_plain_6f129a4f7fedfa5484135632f50b8e2e.png"
-    },
-    {
-      "modidstrs": [
-        "seraphui"
-      ],
-      "modid": 13653,
-      "name": "Seraph UI",
-      "lastreleased": "2026-11-22 18:00:56",
-      "logo": "https://moddbcdn.vintagestory.at/external-logo_9da76547a0dd83468977a25f05c289bf.jpg"
     },
     {
       "modidstrs": [
@@ -931,7 +949,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-03 17:16:04",
+      "lastreleased": "2026-12-04 13:49:03",
       "logo": null
     },
     {
@@ -958,7 +976,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-12-03 20:43:00",
+      "lastreleased": "2026-12-04 13:14:49",
       "logo": null
     },
     {
@@ -1102,7 +1120,7 @@
       ],
       "modid": 13568,
       "name": "Skillscapes.BETA 6.2.0 (levels)",
-      "lastreleased": "2026-12-03 02:05:26",
+      "lastreleased": "2026-12-04 06:59:05",
       "logo": "https://moddbcdn.vintagestory.at/skillcapes_showcase__fe80b80069e59f31d52c0f9cc3d48da9.png"
     },
     {
@@ -1194,6 +1212,15 @@
       "name": "Mobs Radar Redux",
       "lastreleased": "2026-11-29 23:37:19",
       "logo": "https://moddbcdn.vintagestory.at/mobsradar-480x480-ti_b8f442b325559400e0e611f72899915f.png"
+    },
+    {
+      "modidstrs": [
+        "soaplyeandbloomfix"
+      ],
+      "modid": 13328,
+      "name": "Soap and Lye: Bloom and Lather Patches",
+      "lastreleased": "2026-12-05 03:27:33",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -1372,7 +1399,7 @@
       ],
       "modid": 12882,
       "name": "Mining Expanded",
-      "lastreleased": "2026-11-21 23:41:56",
+      "lastreleased": "2026-12-04 01:32:28",
       "logo": "https://moddbcdn.vintagestory.at/miningexpanded_logo__ca01b175bb6bb489c6999f382476ad81.png"
     },
     {
@@ -1408,7 +1435,7 @@
       ],
       "modid": 12768,
       "name": "BuildWright Server",
-      "lastreleased": "2026-11-21 15:48:24",
+      "lastreleased": "2026-12-04 05:27:40",
       "logo": null
     },
     {
@@ -1417,7 +1444,7 @@
       ],
       "modid": 12767,
       "name": "BuildWright",
-      "lastreleased": "2026-11-21 14:57:00",
+      "lastreleased": "2026-12-04 05:27:12",
       "logo": "https://moddbcdn.vintagestory.at/Snipaste_2026-10-30__bb37ae4d0b7f453bb7bf35ec9d4baad2.png"
     },
     {
@@ -1435,7 +1462,7 @@
       ],
       "modid": 12761,
       "name": "Ardyn Leveling",
-      "lastreleased": "2026-11-28 23:13:37",
+      "lastreleased": "2026-12-04 08:24:55",
       "logo": "https://moddbcdn.vintagestory.at/06_ArdynWorkshop_Log_7bcd0530aa969de08852ec98460220d6.png"
     },
     {
@@ -1489,7 +1516,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-02 16:58:15",
+      "lastreleased": "2026-12-04 18:35:07",
       "logo": null
     },
     {
@@ -1509,6 +1536,15 @@
       "name": "Evocation",
       "lastreleased": "2026-12-03 00:08:03",
       "logo": "https://moddbcdn.vintagestory.at/ssicon_1bae01aadb4f667682ee76b2fbab424a_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "handbookopt"
+      ],
+      "modid": 12626,
+      "name": "Handbook & Craft Optimizer.",
+      "lastreleased": "2026-12-05 03:09:51",
+      "logo": "https://moddbcdn.vintagestory.at/10+sin+t%C3%ADtulo_20261_ee24dac1620ea000a899a9c3d7098fb3.png"
     },
     {
       "modidstrs": [
@@ -1575,15 +1611,6 @@
     },
     {
       "modidstrs": [
-        "backroomsss"
-      ],
-      "modid": 12452,
-      "name": "Backrooms: Survival Story",
-      "lastreleased": "2026-12-02 04:26:38",
-      "logo": "https://moddbcdn.vintagestory.at/cover-480_8db80414bc183415a110a384f41e4265.png"
-    },
-    {
-      "modidstrs": [
         "vintagefantasytweaks"
       ],
       "modid": 12418,
@@ -1633,7 +1660,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-02 05:02:06",
+      "lastreleased": "2026-12-04 04:28:03",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -1669,7 +1696,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-03 20:49:47",
+      "lastreleased": "2026-12-04 13:49:17",
       "logo": null
     },
     {
@@ -1737,6 +1764,15 @@
     },
     {
       "modidstrs": [
+        "hearthanddraught"
+      ],
+      "modid": 11803,
+      "name": "Hearth & Draught [Public Beta]",
+      "lastreleased": "2026-12-04 08:51:41",
+      "logo": "https://moddbcdn.vintagestory.at/logo-vsmoddb-size_5ccc77ccfdfd7e551210290ebed4b401.png"
+    },
+    {
+      "modidstrs": [
         "effectlibexample"
       ],
       "modid": 11717,
@@ -1768,7 +1804,7 @@
       ],
       "modid": 11633,
       "name": "Advanced Tool Parts",
-      "lastreleased": "2026-12-01 21:02:48",
+      "lastreleased": "2026-12-04 22:46:34",
       "logo": "https://moddbcdn.vintagestory.at/Advanced+Tool+Parts+_7e319b57ef94352030650e6e6ef492b1.png"
     },
     {
@@ -1908,6 +1944,15 @@
     },
     {
       "modidstrs": [
+        "betterfruitpress"
+      ],
+      "modid": 10776,
+      "name": "Better Fruit Press",
+      "lastreleased": "2026-12-05 05:05:34",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "solariatweaks"
       ],
       "modid": 10706,
@@ -1989,6 +2034,15 @@
     },
     {
       "modidstrs": [
+        "frontierlootboxes"
+      ],
+      "modid": 10369,
+      "name": "Frontiers Lootboxes",
+      "lastreleased": "2026-12-05 01:57:25",
+      "logo": "https://moddbcdn.vintagestory.at/Frontiers+Lootboxes+_ff8bbe3ef7065bbe14a1b50594594ba6.png"
+    },
+    {
+      "modidstrs": [
         "boatautopilot"
       ],
       "modid": 10304,
@@ -2024,6 +2078,15 @@
       "name": "Better Pyrolysis",
       "lastreleased": "2026-12-03 07:01:18",
       "logo": "https://moddbcdn.vintagestory.at/coke-480x480_871ed093d129ea6116f8210574e74ade_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "playeragemod"
+      ],
+      "modid": 10206,
+      "name": "Vintage Aging",
+      "lastreleased": "2026-12-05 03:40:22",
+      "logo": "https://moddbcdn.vintagestory.at/aging-title-seraph_60a136eb71e76d784011ec7b7bf866a9.png"
     },
     {
       "modidstrs": [
@@ -2135,6 +2198,15 @@
       "name": "Boat Speed Tweaks",
       "lastreleased": "2026-12-03 15:56:27",
       "logo": "https://moddbcdn.vintagestory.at/1_3048e0ac4170e5f10e7ed8da9e4af78e.png"
+    },
+    {
+      "modidstrs": [
+        "weaponout"
+      ],
+      "modid": 9710,
+      "name": "Weapon Out",
+      "lastreleased": "2026-12-04 16:08:57",
+      "logo": "https://moddbcdn.vintagestory.at/Weapon+out_b3c2291e5d71e40395f59668b9ff2f11.png"
     },
     {
       "modidstrs": [
@@ -2408,6 +2480,15 @@
     },
     {
       "modidstrs": [
+        "foodpreferences"
+      ],
+      "modid": 8038,
+      "name": "Food Preferences",
+      "lastreleased": "2026-12-04 15:26:16",
+      "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
+    },
+    {
+      "modidstrs": [
         "gothicmusic2"
       ],
       "modid": 7988,
@@ -2498,6 +2579,15 @@
     },
     {
       "modidstrs": [
+        "ignisclothing"
+      ],
+      "modid": 7614,
+      "name": "Ignis Clothing",
+      "lastreleased": "2026-12-05 02:40:56",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "crlib"
       ],
       "modid": 7509,
@@ -2559,7 +2649,7 @@
       ],
       "modid": 7081,
       "name": "Functional Illuminated Accesories",
-      "lastreleased": "2026-12-01 19:09:10",
+      "lastreleased": "2026-12-04 17:26:16",
       "logo": "https://moddbcdn.vintagestory.at/modicon_6ff6a6f56681be1f79b28208fe97bde4.png"
     },
     {
@@ -2857,8 +2947,8 @@
         "abcsredux"
       ],
       "modid": 3193,
-      "name": "Advanced Backpack Construction System REDUX [Now With Lantern Bags!]",
-      "lastreleased": "2026-12-03 03:02:16",
+      "name": "ABCS REDUX [Now With Lantern and Dyed Bags!]",
+      "lastreleased": "2026-12-04 19:30:15",
       "logo": "https://moddbcdn.vintagestory.at/ABCSReduxPic_6416ad0876a7c504bf3829f126433828_480_320.png"
     },
     {
@@ -2867,7 +2957,7 @@
       ],
       "modid": 2920,
       "name": "Spec's Specialized Bags Revived",
-      "lastreleased": "2026-11-23 00:07:52",
+      "lastreleased": "2026-12-04 20:46:03",
       "logo": "https://moddbcdn.vintagestory.at/Modicon_10333561747e8789b74d8b48fd15ec18.png"
     },
     {
@@ -2930,7 +3020,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-12-02 09:00:29",
+      "lastreleased": "2026-12-05 02:06:35",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
