@@ -1,8 +1,80 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-05 06:37 UTC",
+  "last_updated": "2026-12-06 06:24 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "balancedrmeat"
+      ],
+      "modid": 14094,
+      "name": "Balaced r.meat",
+      "lastreleased": "2026-12-05 23:22:30",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "rewardingrust"
+      ],
+      "modid": 14093,
+      "name": "Rewarding Rust",
+      "lastreleased": "2026-12-05 21:34:42",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "livemapportraits"
+      ],
+      "modid": 14086,
+      "name": "LF Portraits",
+      "lastreleased": "2026-12-05 21:09:02",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "craftieslittlegreenbook"
+      ],
+      "modid": 14085,
+      "name": "crafties Little Green Book",
+      "lastreleased": "2026-12-05 18:23:12",
+      "logo": "https://moddbcdn.vintagestory.at/moddb-thumbnail-480_fd70c8cf48c4c3bcb7d002e66a897b06.png"
+    },
+    {
+      "modidstrs": [
+        "cmsantadrifter"
+      ],
+      "modid": 14084,
+      "name": "Santa Drifter",
+      "lastreleased": "2026-12-05 17:48:13",
+      "logo": "https://moddbcdn.vintagestory.at/SantADrifterMod_a930ad4902c16272afc4b1315ab1af4b.png"
+    },
+    {
+      "modidstrs": [
+        "picksprospecttoo"
+      ],
+      "modid": 14068,
+      "name": "picks_prospect_too",
+      "lastreleased": "2026-12-05 22:34:50",
+      "logo": "https://moddbcdn.vintagestory.at/ppt_8eb60db483b16b4a8506ac1e4e709291.png"
+    },
+    {
+      "modidstrs": [
+        "tailorstrade"
+      ],
+      "modid": 14061,
+      "name": "The Tailor's Trade",
+      "lastreleased": "2026-12-05 18:32:36",
+      "logo": "https://moddbcdn.vintagestory.at/tailortradeicon_1a51561b7c760ac0bbd144f49db9ef19.png"
+    },
+    {
+      "modidstrs": [
+        "smeltingtimeconfigurator"
+      ],
+      "modid": 14056,
+      "name": "Smelting Time Configurator",
+      "lastreleased": "2026-12-06 01:02:52",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_570eb75c6fca33da32bfcd0342221589_480_320.png"
+    },
     {
       "modidstrs": [
         "piefruittoppings"
@@ -117,7 +189,7 @@
       ],
       "modid": 14012,
       "name": "Hedgerow",
-      "lastreleased": "2026-12-03 21:00:14",
+      "lastreleased": "2026-12-05 15:12:11",
       "logo": "https://moddbcdn.vintagestory.at/modicon_480_7096898c3852288a55ee953cb9cee5eb.png"
     },
     {
@@ -189,7 +261,7 @@
       ],
       "modid": 13990,
       "name": "[Alpha] XellsGuns",
-      "lastreleased": "2026-12-04 14:41:32",
+      "lastreleased": "2026-12-05 22:32:58",
       "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
     },
     {
@@ -277,11 +349,20 @@
     },
     {
       "modidstrs": [
+        "mathmonniereventtrade"
+      ],
+      "modid": 13954,
+      "name": "MathmonnierEvent Trade",
+      "lastreleased": "2026-12-05 23:11:51",
+      "logo": "https://moddbcdn.vintagestory.at/Trade_243c05c7614a143977bb4edb745d2c03.png"
+    },
+    {
+      "modidstrs": [
         "drehmeissel"
       ],
       "modid": 13952,
       "name": "Chisel Tools: Rotate, Paint & Bark",
-      "lastreleased": "2026-12-01 15:57:04",
+      "lastreleased": "2026-12-05 19:52:44",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_76a759a994d0cd9f54590e287cc2526e.png"
     },
     {
@@ -292,6 +373,42 @@
       "name": "MapDistBuff",
       "lastreleased": "2026-11-30 09:53:02",
       "logo": "https://moddbcdn.vintagestory.at/before_aaef159b1667c04bd5421f6b6721c902.png"
+    },
+    {
+      "modidstrs": [
+        "mathmonniereventcreatures"
+      ],
+      "modid": 13937,
+      "name": "MathmonnierEvent Creatures",
+      "lastreleased": "2026-12-05 13:27:01",
+      "logo": "https://moddbcdn.vintagestory.at/Creatures_62ac005634f0c5a4d743c5408e85df2d.png"
+    },
+    {
+      "modidstrs": [
+        "mathmonniereventblocks"
+      ],
+      "modid": 13936,
+      "name": "MathmonnierEvent Blocks",
+      "lastreleased": "2026-12-05 13:27:15",
+      "logo": "https://moddbcdn.vintagestory.at/Blocks_e295d9453b099a3477e696009aef5494.png"
+    },
+    {
+      "modidstrs": [
+        "mathmonniereventadventure"
+      ],
+      "modid": 13935,
+      "name": "MathmonnierEvent Adventure",
+      "lastreleased": "2026-12-05 23:12:40",
+      "logo": "https://moddbcdn.vintagestory.at/Adventure_58efb58e36f9b0f2be55faf2ed2783b3.png"
+    },
+    {
+      "modidstrs": [
+        "mathmonniereventlib"
+      ],
+      "modid": 13934,
+      "name": "MathmonnierEvent Lib",
+      "lastreleased": "2026-12-05 13:27:49",
+      "logo": "https://moddbcdn.vintagestory.at/Lib_993bb5286d26445892ce2821b456f1af.png"
     },
     {
       "modidstrs": [
@@ -344,7 +461,7 @@
       ],
       "modid": 13918,
       "name": "Inventory Organizer",
-      "lastreleased": "2026-12-04 20:42:48",
+      "lastreleased": "2026-12-05 20:09:32",
       "logo": "https://moddbcdn.vintagestory.at/io2_logo_distinct_93580aade3bd7c2f8026eb52841a4912.png"
     },
     {
@@ -443,8 +560,8 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-03 22:07:16",
-      "logo": null
+      "lastreleased": "2026-12-05 18:49:12",
+      "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
       "modidstrs": [
@@ -463,15 +580,6 @@
       "name": "The Kingdoms Tweaks",
       "lastreleased": "2026-11-28 17:47:06",
       "logo": null
-    },
-    {
-      "modidstrs": [
-        "ltobankplus"
-      ],
-      "modid": 13861,
-      "name": "LTO Bank Plus",
-      "lastreleased": "2026-12-03 03:41:04",
-      "logo": "https://moddbcdn.vintagestory.at/LTO_Bank_Plus_b7952910f232255c5024b44618771a09.jpg"
     },
     {
       "modidstrs": [
@@ -841,7 +949,7 @@
       ],
       "modid": 13671,
       "name": "Earth Marshlands for Miraserver",
-      "lastreleased": "2026-11-27 21:18:10",
+      "lastreleased": "2026-12-05 18:47:49",
       "logo": null
     },
     {
@@ -886,7 +994,7 @@
       ],
       "modid": 13656,
       "name": "Seraph QoL",
-      "lastreleased": "2026-12-04 22:10:55",
+      "lastreleased": "2026-12-06 04:16:12",
       "logo": "https://moddbcdn.vintagestory.at/external-logo_84f3f7e541b61546d4b23760d7973abd.jpg"
     },
     {
@@ -922,7 +1030,7 @@
       ],
       "modid": 13644,
       "name": "Cook UI",
-      "lastreleased": "2026-12-01 04:51:14",
+      "lastreleased": "2026-12-05 16:46:28",
       "logo": "https://moddbcdn.vintagestory.at/cook-ui_a7c25235eca871082e741fca3bc6344f.png"
     },
     {
@@ -949,7 +1057,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-04 13:49:03",
+      "lastreleased": "2026-12-05 19:57:52",
       "logo": null
     },
     {
@@ -976,7 +1084,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-12-04 13:14:49",
+      "lastreleased": "2026-12-05 22:25:33",
       "logo": null
     },
     {
@@ -1516,7 +1624,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-04 18:35:07",
+      "lastreleased": "2026-12-05 18:04:07",
       "logo": null
     },
     {
@@ -1696,7 +1804,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-04 13:49:17",
+      "lastreleased": "2026-12-05 22:21:27",
       "logo": null
     },
     {
@@ -1705,7 +1813,7 @@
       ],
       "modid": 12113,
       "name": "GhostChunks",
-      "lastreleased": "2026-11-22 18:17:59",
+      "lastreleased": "2026-12-05 19:52:05",
       "logo": "https://moddbcdn.vintagestory.at/ExternalPreview_46ff573fb97a2084874d4ad02259beeb.png"
     },
     {
@@ -1741,7 +1849,7 @@
       ],
       "modid": 11969,
       "name": "Sirayne's Fantasy Structures",
-      "lastreleased": "2026-11-27 20:10:44",
+      "lastreleased": "2026-12-05 07:31:37",
       "logo": "https://moddbcdn.vintagestory.at/header_df163ec69afc9202583a531590298bd1.gif"
     },
     {
@@ -1761,6 +1869,15 @@
       "name": "Dynamic Seasonal Temperature",
       "lastreleased": "2026-11-25 23:00:55",
       "logo": "https://moddbcdn.vintagestory.at/moddb_logo_480x480_b5a90bd3a261272468840e76431d398e.png"
+    },
+    {
+      "modidstrs": [
+        "cmdyedsails"
+      ],
+      "modid": 11852,
+      "name": "Dyed Sails",
+      "lastreleased": "2026-12-05 17:03:41",
+      "logo": "https://moddbcdn.vintagestory.at/DyedSails3_0f89c6317a808d837862728a667ba0f0.webp"
     },
     {
       "modidstrs": [
@@ -1917,6 +2034,15 @@
     },
     {
       "modidstrs": [
+        "moreblood"
+      ],
+      "modid": 10959,
+      "name": "More Blood Thingies!",
+      "lastreleased": "2026-12-05 23:19:39",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "traitforgerestrictions"
       ],
       "modid": 10823,
@@ -1948,7 +2074,7 @@
       ],
       "modid": 10776,
       "name": "Better Fruit Press",
-      "lastreleased": "2026-12-05 05:05:34",
+      "lastreleased": "2026-12-05 23:08:06",
       "logo": null
     },
     {
@@ -1957,7 +2083,7 @@
       ],
       "modid": 10706,
       "name": "Solaria's Solace Server Tweaks",
-      "lastreleased": "2026-12-03 10:49:04",
+      "lastreleased": "2026-12-05 09:33:27",
       "logo": null
     },
     {
@@ -1966,7 +2092,7 @@
       ],
       "modid": 10677,
       "name": "The Revived Lands [PATCHES]",
-      "lastreleased": "2026-12-02 12:05:35",
+      "lastreleased": "2026-12-05 15:51:09",
       "logo": "https://moddbcdn.vintagestory.at/ModLogo_c2c9edb9e0dbec9b55153f7b2388f8d3.png"
     },
     {
@@ -2002,7 +2128,7 @@
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-12-02 22:54:17",
+      "lastreleased": "2026-12-05 21:11:43",
       "logo": null
     },
     {
@@ -2038,7 +2164,7 @@
       ],
       "modid": 10369,
       "name": "Frontiers Lootboxes",
-      "lastreleased": "2026-12-05 01:57:25",
+      "lastreleased": "2026-12-05 12:47:49",
       "logo": "https://moddbcdn.vintagestory.at/Frontiers+Lootboxes+_ff8bbe3ef7065bbe14a1b50594594ba6.png"
     },
     {
@@ -2214,7 +2340,7 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-12-01 10:25:37",
+      "lastreleased": "2026-12-05 14:52:42",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_f023fe92b0497f723e65076e0f52e850.png"
     },
     {
@@ -2241,7 +2367,7 @@
       ],
       "modid": 9406,
       "name": "Vintage Canvas",
-      "lastreleased": "2026-11-22 20:52:34",
+      "lastreleased": "2026-12-05 09:31:44",
       "logo": "https://moddbcdn.vintagestory.at/Thumbnail_v2_b2b62d603f5e8d5ccd5db78912e93350.png"
     },
     {
@@ -2462,6 +2588,15 @@
     },
     {
       "modidstrs": [
+        "cz4tech"
+      ],
+      "modid": 8141,
+      "name": "CZ4-Tech server patches",
+      "lastreleased": "2026-12-05 17:49:27",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "autowalkextended"
       ],
       "modid": 8098,
@@ -2624,6 +2759,15 @@
     },
     {
       "modidstrs": [
+        "nprpeditor"
+      ],
+      "modid": 7199,
+      "name": "Roleplay NPCs (We're So Back!)",
+      "lastreleased": "2026-12-05 18:38:18",
+      "logo": "https://moddbcdn.vintagestory.at/RPNPCExtrn122_5fa57a461579b743833793f6ce51b9a9.png"
+    },
+    {
+      "modidstrs": [
         "hazmatsuit"
       ],
       "modid": 7157,
@@ -2704,7 +2848,7 @@
       ],
       "modid": 6609,
       "name": "Alegacy Quest Framework",
-      "lastreleased": "2026-12-03 18:53:42",
+      "lastreleased": "2026-12-05 08:22:01",
       "logo": "https://moddbcdn.vintagestory.at/00-logo-480_04e95fcc20ea4ed66bdc48be892692ad.png"
     },
     {
@@ -2844,6 +2988,15 @@
     },
     {
       "modidstrs": [
+        "mightandmagic"
+      ],
+      "modid": 4676,
+      "name": "Might&magic Fantasy server patches",
+      "lastreleased": "2026-12-05 17:50:52",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "aosservertweaks"
       ],
       "modid": 4539,
@@ -2962,6 +3115,15 @@
     },
     {
       "modidstrs": [
+        "skyone"
+      ],
+      "modid": 2831,
+      "name": "Mod for Skyblock server",
+      "lastreleased": "2026-12-05 17:33:20",
+      "logo": "https://moddbcdn.vintagestory.at/Sky_big_logo-480x320_9b6bf1144044ea25a406c87a8234175e.png"
+    },
+    {
+      "modidstrs": [
         "czechpatch"
       ],
       "modid": 2800,
@@ -2989,11 +3151,21 @@
     },
     {
       "modidstrs": [
+        "c4b_traducciones-es_juego",
+        "c4btraduccionesjuego"
+      ],
+      "modid": 2738,
+      "name": "C4B Traducciones-ES ► JUEGO",
+      "lastreleased": "2026-12-05 19:57:59",
+      "logo": "https://moddbcdn.vintagestory.at/C4B+Traducciones-ES+_ccb5e237b5f66d4c410d9225ddb3f2a7.png"
+    },
+    {
+      "modidstrs": [
         "Pirate"
       ],
       "modid": 2599,
       "name": "Pirate",
-      "lastreleased": "2026-11-22 11:23:40",
+      "lastreleased": "2026-12-05 17:50:19",
       "logo": "https://moddbcdn.vintagestory.at/Pirate_server_480x32_9ddcba810e0c21a51c1dc5c39ff9afc2.jpg"
     },
     {
@@ -3020,7 +3192,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-12-05 02:06:35",
+      "lastreleased": "2026-12-06 01:42:43",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
