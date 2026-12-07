@@ -1,8 +1,143 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-06 06:24 UTC",
+  "last_updated": "2026-12-07 06:53 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "requirementlib"
+      ],
+      "modid": 14135,
+      "name": "RequirementLib",
+      "lastreleased": "2026-12-07 03:52:05",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "claimmanagement"
+      ],
+      "modid": 14134,
+      "name": "VSFCivics",
+      "lastreleased": "2026-12-07 03:34:49",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "phasebridge"
+      ],
+      "modid": 14133,
+      "name": "VSFAdditions",
+      "lastreleased": "2026-12-07 03:33:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "vsftweaks"
+      ],
+      "modid": 14132,
+      "name": "VSFTweaks",
+      "lastreleased": "2026-12-07 03:32:25",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "vsflibrary"
+      ],
+      "modid": 14131,
+      "name": "VSFLibrary",
+      "lastreleased": "2026-12-07 03:31:13",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "vscompanion"
+      ],
+      "modid": 14124,
+      "name": "VS companion",
+      "lastreleased": "2026-12-07 05:01:54",
+      "logo": "https://moddbcdn.vintagestory.at/VSCompanion-cover-48_485463f853a3d36c65e50484ccd957c4.jpg"
+    },
+    {
+      "modidstrs": [
+        "noticeboardhideauthors"
+      ],
+      "modid": 14118,
+      "name": "Noticeboard Hide Authors",
+      "lastreleased": "2026-12-06 21:06:32",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "backpackradial"
+      ],
+      "modid": 14113,
+      "name": "TwinRouge's Radial Backpacks",
+      "lastreleased": "2026-12-06 18:54:57",
+      "logo": "https://moddbcdn.vintagestory.at/backpackradial-logo-_87c543da53811c3fe014743d5263c14a.png"
+    },
+    {
+      "modidstrs": [
+        "clientsoriginalname"
+      ],
+      "modid": 14109,
+      "name": "ClientsOriginalName",
+      "lastreleased": "2026-12-06 14:21:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "cz5civ"
+      ],
+      "modid": 14108,
+      "name": "CZ5-Civ server patches",
+      "lastreleased": "2026-12-06 21:03:55",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "morecreatures"
+      ],
+      "modid": 14107,
+      "name": "Morecreatures",
+      "lastreleased": "2026-12-06 14:37:53",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "leafsfall"
+      ],
+      "modid": 14106,
+      "name": "Leafs Fall",
+      "lastreleased": "2026-12-06 12:26:03",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "civcstranslation"
+      ],
+      "modid": 14103,
+      "name": "CZ5 Translation cz/sk",
+      "lastreleased": "2026-12-06 12:23:33",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "nightmarestormsjson"
+      ],
+      "modid": 14098,
+      "name": "Storms Awaken",
+      "lastreleased": "2026-12-06 09:46:44",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "realisticgreenhouse"
+      ],
+      "modid": 14097,
+      "name": "Realistic greenhouse",
+      "lastreleased": "2026-12-06 13:44:11",
+      "logo": "https://moddbcdn.vintagestory.at/Screenshot+2026-12-0_fb32a0a8743a0ab54632ef87b2575e35.png"
+    },
     {
       "modidstrs": [
         "balancedrmeat"
@@ -36,7 +171,7 @@
       ],
       "modid": 14085,
       "name": "crafties Little Green Book",
-      "lastreleased": "2026-12-05 18:23:12",
+      "lastreleased": "2026-12-06 18:32:05",
       "logo": "https://moddbcdn.vintagestory.at/moddb-thumbnail-480_fd70c8cf48c4c3bcb7d002e66a897b06.png"
     },
     {
@@ -65,15 +200,6 @@
       "name": "The Tailor's Trade",
       "lastreleased": "2026-12-05 18:32:36",
       "logo": "https://moddbcdn.vintagestory.at/tailortradeicon_1a51561b7c760ac0bbd144f49db9ef19.png"
-    },
-    {
-      "modidstrs": [
-        "smeltingtimeconfigurator"
-      ],
-      "modid": 14056,
-      "name": "Smelting Time Configurator",
-      "lastreleased": "2026-12-06 01:02:52",
-      "logo": "https://moddbcdn.vintagestory.at/modicon_570eb75c6fca33da32bfcd0342221589_480_320.png"
     },
     {
       "modidstrs": [
@@ -152,9 +278,9 @@
         "teepee"
       ],
       "modid": 14023,
-      "name": "Ambien's Teepees",
-      "lastreleased": "2026-12-03 07:10:57",
-      "logo": "https://moddbcdn.vintagestory.at/Teepees_57967d907cb3be51c0ffb78a69a081a3_480_320.png"
+      "name": "Ambien's Teepees and Tents",
+      "lastreleased": "2026-12-06 22:58:06",
+      "logo": "https://moddbcdn.vintagestory.at/Teepees_1969fd481570f1113cd603483975f53b.png"
     },
     {
       "modidstrs": [
@@ -281,7 +407,7 @@
       ],
       "modid": 13983,
       "name": " Free Place",
-      "lastreleased": "2026-12-01 19:15:52",
+      "lastreleased": "2026-12-06 19:11:10",
       "logo": "https://moddbcdn.vintagestory.at/freeplace-cover-480x_da5913564155170090f4d984d6d3a204.png"
     },
     {
@@ -373,6 +499,15 @@
       "name": "MapDistBuff",
       "lastreleased": "2026-11-30 09:53:02",
       "logo": "https://moddbcdn.vintagestory.at/before_aaef159b1667c04bd5421f6b6721c902.png"
+    },
+    {
+      "modidstrs": [
+        "rookerysync"
+      ],
+      "modid": 13939,
+      "name": "Bird Sync for Mira's Server",
+      "lastreleased": "2026-12-06 11:07:40",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -479,7 +614,7 @@
       ],
       "modid": 13915,
       "name": "Shader Bridge",
-      "lastreleased": "2026-11-30 19:16:19",
+      "lastreleased": "2026-12-06 06:55:33",
       "logo": "https://moddbcdn.vintagestory.at/ModDB_9cee842ae3f9fb3091b2ca2ed27e57b1_480_320.png"
     },
     {
@@ -515,7 +650,7 @@
       ],
       "modid": 13899,
       "name": "Nothing Is Lost: Smithing & Recycling",
-      "lastreleased": "2026-12-05 01:23:14",
+      "lastreleased": "2026-12-06 16:34:09",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_817ad74d1aad4f004ebd4f149e38327f.png"
     },
     {
@@ -533,7 +668,7 @@
       ],
       "modid": 13889,
       "name": "Invisible Barrier",
-      "lastreleased": "2026-11-28 18:28:20",
+      "lastreleased": "2026-12-06 11:54:13",
       "logo": "https://moddbcdn.vintagestory.at/ob-Z8Q0RmxHRDOz08r_497b295044d144c5e6c37255e2176190_480_320.png"
     },
     {
@@ -560,7 +695,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-05 18:49:12",
+      "lastreleased": "2026-12-06 19:27:14",
       "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
@@ -895,7 +1030,7 @@
       ],
       "modid": 13686,
       "name": "Rustfall",
-      "lastreleased": "2026-11-27 01:10:31",
+      "lastreleased": "2026-12-06 10:22:28",
       "logo": null
     },
     {
@@ -931,7 +1066,7 @@
       ],
       "modid": 13675,
       "name": "Content Tester for Mira Server",
-      "lastreleased": "2026-11-24 19:35:22",
+      "lastreleased": "2026-12-06 22:09:03",
       "logo": null
     },
     {
@@ -1057,7 +1192,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-05 19:57:52",
+      "lastreleased": "2026-12-06 11:06:10",
       "logo": null
     },
     {
@@ -1066,7 +1201,7 @@
       ],
       "modid": 13639,
       "name": "Earth Rustbound compat for mira's server",
-      "lastreleased": "2026-11-22 15:21:49",
+      "lastreleased": "2026-12-06 22:08:18",
       "logo": null
     },
     {
@@ -1075,7 +1210,7 @@
       ],
       "modid": 13638,
       "name": "Fotsa taxidermy remover for Mira server",
-      "lastreleased": "2026-12-03 19:14:58",
+      "lastreleased": "2026-12-06 22:06:36",
       "logo": null
     },
     {
@@ -1084,7 +1219,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-12-05 22:25:33",
+      "lastreleased": "2026-12-06 15:40:55",
       "logo": null
     },
     {
@@ -1237,7 +1372,7 @@
       ],
       "modid": 13555,
       "name": "Mollusc Weaponry",
-      "lastreleased": "2026-12-02 06:44:11",
+      "lastreleased": "2026-12-06 07:22:42",
       "logo": "https://moddbcdn.vintagestory.at/MM480x480_2734423d71aa4901471f87c44a622485.png"
     },
     {
@@ -1255,7 +1390,7 @@
       ],
       "modid": 13541,
       "name": "Alegacy quest for Mira Server",
-      "lastreleased": "2026-11-28 13:55:22",
+      "lastreleased": "2026-12-06 22:07:47",
       "logo": null
     },
     {
@@ -1273,7 +1408,7 @@
       ],
       "modid": 13510,
       "name": "Earth Village tweak for Mira Server",
-      "lastreleased": "2026-11-27 19:21:13",
+      "lastreleased": "2026-12-06 22:08:39",
       "logo": null
     },
     {
@@ -1363,7 +1498,7 @@
       ],
       "modid": 13245,
       "name": "Hamlet (Villagers & Villages)",
-      "lastreleased": "2026-12-01 03:21:46",
+      "lastreleased": "2026-12-07 02:42:13",
       "logo": "https://moddbcdn.vintagestory.at/2026-11-06_21-12-16_be6adb447fb138dc4a9066cfb7126b5a.png"
     },
     {
@@ -1417,7 +1552,7 @@
       ],
       "modid": 12991,
       "name": "Vintage GMOs:Crops",
-      "lastreleased": "2026-11-23 02:01:41",
+      "lastreleased": "2026-12-07 02:21:07",
       "logo": "https://moddbcdn.vintagestory.at/Vintage_GMOs_Crop_Ge_b762e2f03fe08f0f7fbc3cd74c22d163.png"
     },
     {
@@ -1534,8 +1669,8 @@
       ],
       "modid": 12831,
       "name": "Jonas Robots",
-      "lastreleased": "2026-11-24 00:16:07",
-      "logo": "https://moddbcdn.vintagestory.at/jonasrobots_logo_480_8c9245fbcf4e23b7e6f27ed329e931c0.png"
+      "lastreleased": "2026-12-07 01:39:22",
+      "logo": "https://moddbcdn.vintagestory.at/jonasrobots_logo_480_aeddafdaf607ea30c04b96dfbe374ca2.png"
     },
     {
       "modidstrs": [
@@ -1624,7 +1759,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-05 18:04:07",
+      "lastreleased": "2026-12-06 15:38:51",
       "logo": null
     },
     {
@@ -1635,6 +1770,15 @@
       "name": "火箭（Fire Arrows）",
       "lastreleased": "2026-11-27 09:17:30",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "threadwork"
+      ],
+      "modid": 12653,
+      "name": "Threadworks",
+      "lastreleased": "2026-12-06 10:11:02",
+      "logo": "https://moddbcdn.vintagestory.at/threadworks_30d650ed92140d21912b4ffcb322fea3.png"
     },
     {
       "modidstrs": [
@@ -1728,6 +1872,16 @@
     },
     {
       "modidstrs": [
+        "garbagecollector",
+        "ramgarbagecollector"
+      ],
+      "modid": 12356,
+      "name": "Ram/particles Cleaner Collector",
+      "lastreleased": "2026-12-06 19:02:47",
+      "logo": "https://moddbcdn.vintagestory.at/8+sin+t%C3%ADtulo_202610_234d431d7a826579776c594d6bc4505c.png"
+    },
+    {
+      "modidstrs": [
         "saguaro"
       ],
       "modid": 12339,
@@ -1795,7 +1949,7 @@
       ],
       "modid": 12135,
       "name": "Food Preservation & Display",
-      "lastreleased": "2026-11-26 21:07:25",
+      "lastreleased": "2026-12-07 02:59:50",
       "logo": "https://moddbcdn.vintagestory.at/moddbextthumbnail_e2909799d0c37920cfe26a9fe42b4b83.png"
     },
     {
@@ -1804,7 +1958,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-05 22:21:27",
+      "lastreleased": "2026-12-06 22:03:52",
       "logo": null
     },
     {
@@ -1932,6 +2086,15 @@
       "name": "RFMechanics",
       "lastreleased": "2026-12-02 23:59:12",
       "logo": "https://moddbcdn.vintagestory.at/Why-Cant-I-Hold-All-_5e9c71b671773d76654738850bf0e822.png"
+    },
+    {
+      "modidstrs": [
+        "alternativeblockoutline"
+      ],
+      "modid": 11563,
+      "name": "Alternative Block Outline",
+      "lastreleased": "2026-12-06 11:24:59",
+      "logo": "https://moddbcdn.vintagestory.at/abo_medium_a001524e14040d0661761b7edc2002b1.png"
     },
     {
       "modidstrs": [
@@ -2083,7 +2246,7 @@
       ],
       "modid": 10706,
       "name": "Solaria's Solace Server Tweaks",
-      "lastreleased": "2026-12-05 09:33:27",
+      "lastreleased": "2026-12-07 02:06:47",
       "logo": null
     },
     {
@@ -2092,7 +2255,7 @@
       ],
       "modid": 10677,
       "name": "The Revived Lands [PATCHES]",
-      "lastreleased": "2026-12-05 15:51:09",
+      "lastreleased": "2026-12-06 15:18:49",
       "logo": "https://moddbcdn.vintagestory.at/ModLogo_c2c9edb9e0dbec9b55153f7b2388f8d3.png"
     },
     {
@@ -2101,7 +2264,7 @@
       ],
       "modid": 10633,
       "name": "Timewood Tree",
-      "lastreleased": "2026-11-26 21:56:26",
+      "lastreleased": "2026-12-06 10:37:51",
       "logo": "https://moddbcdn.vintagestory.at/output-onlinepngtool_31f508c1812db4bf963afe49a9e5a254.png"
     },
     {
@@ -2110,7 +2273,7 @@
       ],
       "modid": 10613,
       "name": "Bow Patch",
-      "lastreleased": "2026-12-03 17:05:35",
+      "lastreleased": "2026-12-06 16:40:31",
       "logo": "https://moddbcdn.vintagestory.at/BowFix_6e8192f1832baec44ef130afdb005ae7.png"
     },
     {
@@ -2128,7 +2291,7 @@
       ],
       "modid": 10491,
       "name": "TaborServers",
-      "lastreleased": "2026-12-05 21:11:43",
+      "lastreleased": "2026-12-06 14:38:15",
       "logo": null
     },
     {
@@ -2178,6 +2341,15 @@
     },
     {
       "modidstrs": [
+        "serverkits"
+      ],
+      "modid": 10285,
+      "name": "ServerKits",
+      "lastreleased": "2026-12-06 12:51:14",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "seraphatelier",
         "seraphgirls"
       ],
@@ -2185,6 +2357,15 @@
       "name": "Seraph Atelier - Player Model Lib",
       "lastreleased": "2026-11-22 17:15:34",
       "logo": "https://moddbcdn.vintagestory.at/seraphgirlscover_3a477bfabe056aeb6b8ba51315649976.png"
+    },
+    {
+      "modidstrs": [
+        "enhancedlightningvisuals"
+      ],
+      "modid": 10271,
+      "name": "Enhanced Lightning Visuals",
+      "lastreleased": "2026-12-06 12:41:03",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -2435,12 +2616,30 @@
     },
     {
       "modidstrs": [
+        "vanvarcompat122"
+      ],
+      "modid": 9014,
+      "name": "Vanilla Variants Compatibility",
+      "lastreleased": "2026-12-06 15:01:42",
+      "logo": "https://moddbcdn.vintagestory.at/thumbnail_45ef9ad5945baea3b8ebb20739c73499.png"
+    },
+    {
+      "modidstrs": [
         "passivestorms"
       ],
       "modid": 9011,
       "name": "Passive Storms",
       "lastreleased": "2026-11-24 20:58:32",
       "logo": "https://moddbcdn.vintagestory.at/2_5a1646a8fb9af9e39dc7f83d59c18cbf.png"
+    },
+    {
+      "modidstrs": [
+        "coffeeandtea"
+      ],
+      "modid": 8894,
+      "name": "Coffee and Tea",
+      "lastreleased": "2026-12-06 17:02:38",
+      "logo": "https://moddbcdn.vintagestory.at/logo_e388894ffa0538a2cff1682d05fcc714.png"
     },
     {
       "modidstrs": [
@@ -2471,6 +2670,15 @@
     },
     {
       "modidstrs": [
+        "brazilpiratefoodstroughpatch"
+      ],
+      "modid": 8751,
+      "name": "potatopatch",
+      "lastreleased": "2026-12-06 15:15:53",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "shadehouse"
       ],
       "modid": 8698,
@@ -2486,6 +2694,15 @@
       "name": "Not enough invertebrate",
       "lastreleased": "2026-12-01 15:56:13",
       "logo": "https://moddbcdn.vintagestory.at/modicon_a2f9f87f6264566da4fcbc8a565b7f5e.png"
+    },
+    {
+      "modidstrs": [
+        "gamepadcompanion"
+      ],
+      "modid": 8669,
+      "name": "GamepadCompanionVS",
+      "lastreleased": "2026-12-06 20:05:37",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -2619,7 +2836,7 @@
       ],
       "modid": 8038,
       "name": "Food Preferences",
-      "lastreleased": "2026-12-04 15:26:16",
+      "lastreleased": "2026-12-06 22:32:38",
       "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
     },
     {
