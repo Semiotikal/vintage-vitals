@@ -1,8 +1,53 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-08 10:13 UTC",
+  "last_updated": "2026-12-09 10:14 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "bonearmor"
+      ],
+      "modid": 14196,
+      "name": "1.23 bone armor parts",
+      "lastreleased": "2026-12-09 05:18:58",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "automaton"
+      ],
+      "modid": 14193,
+      "name": "TwinRouge's Automaton",
+      "lastreleased": "2026-12-09 01:15:02",
+      "logo": "https://moddbcdn.vintagestory.at/moddb_cover_808735a9dddb207118ca7499f3d02e5a.png"
+    },
+    {
+      "modidstrs": [
+        "potterwheelfork"
+      ],
+      "modid": 14190,
+      "name": "Potter's Wheel (fork)",
+      "lastreleased": "2026-12-08 21:50:25",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_46df3b7da42f526e37bc5d100f50859a.png"
+    },
+    {
+      "modidstrs": [
+        "christmasgifts"
+      ],
+      "modid": 14187,
+      "name": "Christmas gifts",
+      "lastreleased": "2026-12-08 21:05:35",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "vevu3dcompass"
+      ],
+      "modid": 14185,
+      "name": "Vevu's 3D Compass",
+      "lastreleased": "2026-12-08 19:22:07",
+      "logo": "https://moddbcdn.vintagestory.at/icon_18ffe72782848533a27f80b88216565c.png"
+    },
     {
       "modidstrs": [
         "lightcheck"
@@ -72,7 +117,7 @@
       ],
       "modid": 14146,
       "name": "Resin Tapper (Harzzapfer)",
-      "lastreleased": "2026-12-07 18:54:38",
+      "lastreleased": "2026-12-08 20:37:27",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_4283352138f089407ccbc6249d7533ef.jpg"
     },
     {
@@ -135,7 +180,7 @@
       ],
       "modid": 14124,
       "name": "VS companion",
-      "lastreleased": "2026-12-07 05:01:54",
+      "lastreleased": "2026-12-09 04:42:41",
       "logo": "https://moddbcdn.vintagestory.at/VSCompanion-cover-48_485463f853a3d36c65e50484ccd957c4.jpg"
     },
     {
@@ -189,7 +234,7 @@
       ],
       "modid": 14107,
       "name": "Morecreatures",
-      "lastreleased": "2026-12-06 14:37:53",
+      "lastreleased": "2026-12-08 19:12:34",
       "logo": null
     },
     {
@@ -317,6 +362,15 @@
       "name": "Seraph's Calendar",
       "lastreleased": "2026-12-05 06:10:24",
       "logo": "https://moddbcdn.vintagestory.at/download_af083bc49081f4caac579e8a2ca03737.png"
+    },
+    {
+      "modidstrs": [
+        "swissprospectingtool"
+      ],
+      "modid": 14039,
+      "name": "Swiss Prospecting Tool",
+      "lastreleased": "2026-12-09 02:00:34",
+      "logo": "https://moddbcdn.vintagestory.at/SPT_ModDB_Logo_480x4_5ead9b4bd0697c2cd7a37f3f0e16e472.png"
     },
     {
       "modidstrs": [
@@ -470,15 +524,6 @@
       "name": "Nails Matter",
       "lastreleased": "2026-12-03 21:49:49",
       "logo": "https://moddbcdn.vintagestory.at/nailsmatter-logo-480_752057c3211c0f60131d4e14ece11653.png"
-    },
-    {
-      "modidstrs": [
-        "xellsguns"
-      ],
-      "modid": 13990,
-      "name": "[Alpha] XellsGuns",
-      "lastreleased": "2026-12-05 22:32:58",
-      "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
     },
     {
       "modidstrs": [
@@ -785,7 +830,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-07 18:05:34",
+      "lastreleased": "2026-12-08 23:31:43",
       "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
@@ -857,7 +902,7 @@
       ],
       "modid": 13826,
       "name": "Weather & Temporal Storm Forecast",
-      "lastreleased": "2026-12-03 19:35:46",
+      "lastreleased": "2026-12-08 15:10:52",
       "logo": "https://moddbcdn.vintagestory.at/card_b961ca61295dd2bdd8aef42897f7ddbd.png"
     },
     {
@@ -1001,7 +1046,7 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-12-08 04:10:47",
+      "lastreleased": "2026-12-08 17:17:27",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320_64aa8c6868651ce60b631f3d816d780a.png"
     },
     {
@@ -1228,7 +1273,7 @@
       ],
       "modid": 13656,
       "name": "Seraph QoL",
-      "lastreleased": "2026-12-07 18:35:25",
+      "lastreleased": "2026-12-09 01:49:23",
       "logo": "https://moddbcdn.vintagestory.at/external-logo_84f3f7e541b61546d4b23760d7973abd.jpg"
     },
     {
@@ -1237,7 +1282,7 @@
       ],
       "modid": 13655,
       "name": "VS Director Fork",
-      "lastreleased": "2026-11-21 18:50:31",
+      "lastreleased": "2026-12-09 00:50:25",
       "logo": "https://moddbcdn.vintagestory.at/logo_480x480_plain_6f129a4f7fedfa5484135632f50b8e2e.png"
     },
     {
@@ -1345,7 +1390,7 @@
       ],
       "modid": 13634,
       "name": "Seraph Civilization Patches",
-      "lastreleased": "2026-12-02 11:26:09",
+      "lastreleased": "2026-12-08 16:40:39",
       "logo": null
     },
     {
@@ -1354,7 +1399,16 @@
       ],
       "modid": 13633,
       "name": "Seraph Civilization Simulation",
-      "lastreleased": "2026-11-26 15:45:45",
+      "lastreleased": "2026-12-08 17:31:33",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "vsslssmod"
+      ],
+      "modid": 13632,
+      "name": "Seraph Living Survival Simulation",
+      "lastreleased": "2026-12-08 18:24:14",
       "logo": null
     },
     {
@@ -1471,7 +1525,7 @@
       ],
       "modid": 13555,
       "name": "Mollusc Weaponry",
-      "lastreleased": "2026-12-08 06:00:15",
+      "lastreleased": "2026-12-09 00:41:31",
       "logo": "https://moddbcdn.vintagestory.at/MM480x480_2734423d71aa4901471f87c44a622485.png"
     },
     {
@@ -1552,7 +1606,7 @@
       ],
       "modid": 13404,
       "name": "Mobs Radar Redux",
-      "lastreleased": "2026-11-29 23:37:19",
+      "lastreleased": "2026-12-08 21:21:49",
       "logo": "https://moddbcdn.vintagestory.at/mobsradar-480x480-ti_b8f442b325559400e0e611f72899915f.png"
     },
     {
@@ -1624,7 +1678,7 @@
       ],
       "modid": 13042,
       "name": "Sigils",
-      "lastreleased": "2026-11-21 14:44:08",
+      "lastreleased": "2026-12-08 22:10:11",
       "logo": "https://moddbcdn.vintagestory.at/1-480x320_ceeb82f92cfb64efce9e2e66eb5ed6ee.png"
     },
     {
@@ -1858,7 +1912,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-06 15:38:51",
+      "lastreleased": "2026-12-09 00:36:11",
       "logo": null
     },
     {
@@ -1894,7 +1948,7 @@
       ],
       "modid": 12626,
       "name": "Handbook & Craft Optimizer.",
-      "lastreleased": "2026-12-05 03:09:51",
+      "lastreleased": "2026-12-09 05:49:45",
       "logo": "https://moddbcdn.vintagestory.at/10+sin+t%C3%ADtulo_20261_ee24dac1620ea000a899a9c3d7098fb3.png"
     },
     {
@@ -2048,7 +2102,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-07 22:56:04",
+      "lastreleased": "2026-12-08 22:31:49",
       "logo": null
     },
     {
@@ -2300,7 +2354,7 @@
       ],
       "modid": 10944,
       "name": "Threnkal",
-      "lastreleased": "2026-12-07 13:44:48",
+      "lastreleased": "2026-12-08 12:00:12",
       "logo": "https://moddbcdn.vintagestory.at/preview_cc24e6fc97d00e3d8591504e82872409.png"
     },
     {
@@ -2408,7 +2462,7 @@
       ],
       "modid": 10450,
       "name": "TSearch",
-      "lastreleased": "2026-11-26 00:18:55",
+      "lastreleased": "2026-12-08 14:21:31",
       "logo": "https://moddbcdn.vintagestory.at/Screenshot+2026-10-2_751e31cbeb822ead32b5da2c48650169.png"
     },
     {
@@ -2541,15 +2595,6 @@
     },
     {
       "modidstrs": [
-        "logicalnerfsdirection"
-      ],
-      "modid": 9983,
-      "name": "LogicalNerfsDirection",
-      "lastreleased": "2026-11-23 18:21:53",
-      "logo": "https://moddbcdn.vintagestory.at/logicalnerfsdirectio_f1ca80515a3a8bcc120c4a3247d06fac.png"
-    },
-    {
-      "modidstrs": [
         "linteractables"
       ],
       "modid": 9972,
@@ -2585,16 +2630,6 @@
       "name": "Secure Cooking Pots",
       "lastreleased": "2026-12-03 16:50:33",
       "logo": "https://moddbcdn.vintagestory.at/frame-7-480x320_6c58cd086a68cdd1b742e9248e3924d4.png"
-    },
-    {
-      "modidstrs": [
-        "logicalchiselnerf",
-        "logicalnerfschisel"
-      ],
-      "modid": 9776,
-      "name": "LogicalNerfsChisel",
-      "lastreleased": "2026-11-24 12:34:13",
-      "logo": "https://moddbcdn.vintagestory.at/logicalchiselnerf_538e3387709b4f73b559ef9689b079d6.png"
     },
     {
       "modidstrs": [
@@ -3453,7 +3488,7 @@
       ],
       "modid": 2796,
       "name": "Big Boards Billboards signs",
-      "lastreleased": "2026-12-07 20:59:52",
+      "lastreleased": "2026-12-08 11:40:14",
       "logo": "https://moddbcdn.vintagestory.at/BigBoard_primary+480_f4ef43b5665fc86d022573abdcd98b60.jpg"
     },
     {
