@@ -1,8 +1,71 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-09 10:14 UTC",
+  "last_updated": "2026-12-10 13:34 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "chinesefarming"
+      ],
+      "modid": 14251,
+      "name": "Chinese Farming",
+      "lastreleased": "2026-12-10 10:09:44",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "yayoingotmolds"
+      ],
+      "modid": 14241,
+      "name": "Ingot mold - Vanilla friendly",
+      "lastreleased": "2026-12-10 03:39:32",
+      "logo": "https://moddbcdn.vintagestory.at/molds_480x480_819f7b54024f74406292e15e5c8f0316.png"
+    },
+    {
+      "modidstrs": [
+        "fragmentscoffinlock"
+      ],
+      "modid": 14238,
+      "name": "Fragments Coffin Lock",
+      "lastreleased": "2026-12-10 02:25:14",
+      "logo": "https://moddbcdn.vintagestory.at/fragments_d88ab1b9b14cf49ca5fb93aeee6328f7.png"
+    },
+    {
+      "modidstrs": [
+        "cassettlements"
+      ],
+      "modid": 14213,
+      "name": "Cascadian's Settlements",
+      "lastreleased": "2026-12-09 13:55:43",
+      "logo": "https://moddbcdn.vintagestory.at/cassettlements-480x4_82cb59ced8b0d1b2b92454ed73ee70f5.png"
+    },
+    {
+      "modidstrs": [
+        "cascreatures"
+      ],
+      "modid": 14210,
+      "name": "Cascadian's Creatures",
+      "lastreleased": "2026-12-09 13:34:22",
+      "logo": "https://moddbcdn.vintagestory.at/cascreatures-480x480_ff95d482ca9ed1f16172b31df7540283.png"
+    },
+    {
+      "modidstrs": [
+        "cascollection"
+      ],
+      "modid": 14201,
+      "name": "Cascadian's Collection",
+      "lastreleased": "2026-12-09 12:21:19",
+      "logo": "https://moddbcdn.vintagestory.at/cascollection-480x48_c6c1ff315482b2c1f10a872f13ce668a.png"
+    },
+    {
+      "modidstrs": [
+        "casadmintools"
+      ],
+      "modid": 14198,
+      "name": "Cascadian's Admin Tools",
+      "lastreleased": "2026-12-09 14:05:08",
+      "logo": "https://moddbcdn.vintagestory.at/casadmintools-480x48_4ed8cc456ade9e3042ab7d0ccd42529f.png"
+    },
     {
       "modidstrs": [
         "bonearmor"
@@ -144,7 +207,7 @@
       ],
       "modid": 14134,
       "name": "VSFCivics",
-      "lastreleased": "2026-12-07 03:34:49",
+      "lastreleased": "2026-12-10 13:04:42",
       "logo": null
     },
     {
@@ -153,7 +216,7 @@
       ],
       "modid": 14133,
       "name": "VSFAdditions",
-      "lastreleased": "2026-12-07 03:33:17",
+      "lastreleased": "2026-12-10 13:05:13",
       "logo": null
     },
     {
@@ -162,7 +225,7 @@
       ],
       "modid": 14132,
       "name": "VSFTweaks",
-      "lastreleased": "2026-12-07 03:32:25",
+      "lastreleased": "2026-12-10 13:05:22",
       "logo": null
     },
     {
@@ -171,7 +234,7 @@
       ],
       "modid": 14131,
       "name": "VSFLibrary",
-      "lastreleased": "2026-12-07 03:31:13",
+      "lastreleased": "2026-12-10 13:05:44",
       "logo": null
     },
     {
@@ -207,7 +270,7 @@
       ],
       "modid": 14113,
       "name": "TwinRouge's Radial Backpacks",
-      "lastreleased": "2026-12-06 18:54:57",
+      "lastreleased": "2026-12-09 20:15:54",
       "logo": "https://moddbcdn.vintagestory.at/backpackradial-logo-_87c543da53811c3fe014743d5263c14a.png"
     },
     {
@@ -234,7 +297,7 @@
       ],
       "modid": 14107,
       "name": "Morecreatures",
-      "lastreleased": "2026-12-08 19:12:34",
+      "lastreleased": "2026-12-09 16:34:15",
       "logo": null
     },
     {
@@ -261,7 +324,7 @@
       ],
       "modid": 14097,
       "name": "Realistic greenhouse",
-      "lastreleased": "2026-12-06 13:44:11",
+      "lastreleased": "2026-12-09 15:26:51",
       "logo": "https://moddbcdn.vintagestory.at/Screenshot+2026-12-0_fb32a0a8743a0ab54632ef87b2575e35.png"
     },
     {
@@ -432,7 +495,7 @@
       ],
       "modid": 14018,
       "name": "CacheFahrenheit",
-      "lastreleased": "2026-12-03 02:38:03",
+      "lastreleased": "2026-12-09 22:51:56",
       "logo": "https://moddbcdn.vintagestory.at/modicon_77c64363519ef573c6089b9669f60095.png"
     },
     {
@@ -560,7 +623,7 @@
       ],
       "modid": 13980,
       "name": "LogicalNerfs",
-      "lastreleased": "2026-12-04 23:51:30",
+      "lastreleased": "2026-12-10 01:29:55",
       "logo": "https://moddbcdn.vintagestory.at/logicalnerfs_f1ca80515a3a8bcc120c4a3247d06fac.png"
     },
     {
@@ -614,7 +677,7 @@
       ],
       "modid": 13954,
       "name": "MathmonnierEvent Trade",
-      "lastreleased": "2026-12-08 09:58:35",
+      "lastreleased": "2026-12-09 13:36:32",
       "logo": "https://moddbcdn.vintagestory.at/Trade_243c05c7614a143977bb4edb745d2c03.png"
     },
     {
@@ -668,7 +731,7 @@
       ],
       "modid": 13935,
       "name": "MathmonnierEvent Adventure",
-      "lastreleased": "2026-12-08 10:00:15",
+      "lastreleased": "2026-12-09 13:41:08",
       "logo": "https://moddbcdn.vintagestory.at/Adventure_58efb58e36f9b0f2be55faf2ed2783b3.png"
     },
     {
@@ -677,7 +740,7 @@
       ],
       "modid": 13934,
       "name": "MathmonnierEvent Lib",
-      "lastreleased": "2026-12-05 13:27:49",
+      "lastreleased": "2026-12-09 13:44:22",
       "logo": "https://moddbcdn.vintagestory.at/Lib_993bb5286d26445892ce2821b456f1af.png"
     },
     {
@@ -830,7 +893,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-08 23:31:43",
+      "lastreleased": "2026-12-10 03:54:05",
       "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
@@ -1046,8 +1109,8 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-12-08 17:17:27",
-      "logo": "https://moddbcdn.vintagestory.at/logo-480x320_64aa8c6868651ce60b631f3d816d780a.png"
+      "lastreleased": "2026-12-10 07:29:29",
+      "logo": "https://moddbcdn.vintagestory.at/logo-480x320-new_60176eea3cc61d747ef601bb1d502ecb.png"
     },
     {
       "modidstrs": [
@@ -1273,7 +1336,7 @@
       ],
       "modid": 13656,
       "name": "Seraph QoL",
-      "lastreleased": "2026-12-09 01:49:23",
+      "lastreleased": "2026-12-09 22:21:31",
       "logo": "https://moddbcdn.vintagestory.at/external-logo_84f3f7e541b61546d4b23760d7973abd.jpg"
     },
     {
@@ -1521,6 +1584,15 @@
     },
     {
       "modidstrs": [
+        "bottlelabels"
+      ],
+      "modid": 13565,
+      "name": "Velgaro's Bottle Labels",
+      "lastreleased": "2026-12-09 20:06:05",
+      "logo": "https://moddbcdn.vintagestory.at/Velgaro%27s+Labels_58a858ce0ede1778e0baed158e26572d.png"
+    },
+    {
+      "modidstrs": [
         "molluscweaponry"
       ],
       "modid": 13555,
@@ -1641,8 +1713,8 @@
         "char2ctank"
       ],
       "modid": 13246,
-      "name": "Landships: Type95 & Grosstraktor",
-      "lastreleased": "2026-12-02 05:06:51",
+      "name": "Landships: Mark VIII, Mark IX and K-Wagen",
+      "lastreleased": "2026-12-09 21:39:57",
       "logo": "https://moddbcdn.vintagestory.at/modiconbig_7cfeafd6126bc524f56c569f83a264c5.png"
     },
     {
@@ -1912,7 +1984,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-09 00:36:11",
+      "lastreleased": "2026-12-09 20:04:25",
       "logo": null
     },
     {
@@ -2066,7 +2138,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-04 04:28:03",
+      "lastreleased": "2026-12-10 07:04:19",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -2311,6 +2383,15 @@
       "name": "Fennel Swag",
       "lastreleased": "2026-11-20 00:46:32",
       "logo": "https://moddbcdn.vintagestory.at/fennel+grain+%281%29_ea9a7671402433f1ede727941effb4f8_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "claimobservermodid"
+      ],
+      "modid": 11272,
+      "name": "Claim Observer",
+      "lastreleased": "2026-12-10 07:24:31",
+      "logo": "https://moddbcdn.vintagestory.at/ModPreview_c6480ca3deda94b69c461f7cd4ce91bf.png"
     },
     {
       "modidstrs": [
@@ -2970,7 +3051,7 @@
       ],
       "modid": 8038,
       "name": "Food Preferences",
-      "lastreleased": "2026-12-06 22:32:38",
+      "lastreleased": "2026-12-09 21:45:07",
       "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
     },
     {
@@ -3702,6 +3783,15 @@
       "name": "Plains and Valleys",
       "lastreleased": "2026-11-29 20:20:07",
       "logo": "https://moddbcdn.vintagestory.at/modicon2_e6cec0af9a0765a3c510eeaed4696b98.png"
+    },
+    {
+      "modidstrs": [
+        "roadworks"
+      ],
+      "modid": 775,
+      "name": "Bunny's Road Works",
+      "lastreleased": "2026-12-10 02:25:21",
+      "logo": null
     },
     {
       "modidstrs": [
