@@ -1,8 +1,44 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-10 13:34 UTC",
+  "last_updated": "2026-12-11 14:05 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "fabricate"
+      ],
+      "modid": 14282,
+      "name": "Fabricate!",
+      "lastreleased": "2026-12-11 05:27:37",
+      "logo": "https://moddbcdn.vintagestory.at/modicon+%281%29_75a3e9cb4b4b5c4e8642f6b41941adce.png"
+    },
+    {
+      "modidstrs": [
+        "eatwood"
+      ],
+      "modid": 14265,
+      "name": "Eat Wood",
+      "lastreleased": "2026-12-10 22:03:27",
+      "logo": "https://moddbcdn.vintagestory.at/ezgif-36a57611b2dddf_ce90f5b76ce27a1e8529208f35e3ee3b_480_320.gif"
+    },
+    {
+      "modidstrs": [
+        "laserbeesfruitpresstweaks"
+      ],
+      "modid": 14260,
+      "name": "Fruit Press Tweaks",
+      "lastreleased": "2026-12-10 17:31:14",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "barrelfix"
+      ],
+      "modid": 14258,
+      "name": "Barrel Fix",
+      "lastreleased": "2026-12-10 16:40:32",
+      "logo": "https://moddbcdn.vintagestory.at/2026-12-10_11-08-52_82f1b2f5665e4089ff6cb2f179a1c437.png"
+    },
     {
       "modidstrs": [
         "chinesefarming"
@@ -63,7 +99,7 @@
       ],
       "modid": 14198,
       "name": "Cascadian's Admin Tools",
-      "lastreleased": "2026-12-09 14:05:08",
+      "lastreleased": "2026-12-11 12:01:38",
       "logo": "https://moddbcdn.vintagestory.at/casadmintools-480x48_4ed8cc456ade9e3042ab7d0ccd42529f.png"
     },
     {
@@ -90,7 +126,7 @@
       ],
       "modid": 14190,
       "name": "Potter's Wheel (fork)",
-      "lastreleased": "2026-12-08 21:50:25",
+      "lastreleased": "2026-12-10 17:00:46",
       "logo": "https://moddbcdn.vintagestory.at/modicon_46df3b7da42f526e37bc5d100f50859a.png"
     },
     {
@@ -207,7 +243,7 @@
       ],
       "modid": 14134,
       "name": "VSFCivics",
-      "lastreleased": "2026-12-10 13:04:42",
+      "lastreleased": "2026-12-11 05:02:00",
       "logo": null
     },
     {
@@ -216,7 +252,7 @@
       ],
       "modid": 14133,
       "name": "VSFAdditions",
-      "lastreleased": "2026-12-10 13:05:13",
+      "lastreleased": "2026-12-11 05:02:14",
       "logo": null
     },
     {
@@ -522,7 +558,7 @@
       ],
       "modid": 14012,
       "name": "Hedgerow",
-      "lastreleased": "2026-12-05 15:12:11",
+      "lastreleased": "2026-12-11 12:45:24",
       "logo": "https://moddbcdn.vintagestory.at/modicon_480_7096898c3852288a55ee953cb9cee5eb.png"
     },
     {
@@ -794,7 +830,7 @@
       ],
       "modid": 13918,
       "name": "Inventory Organizer",
-      "lastreleased": "2026-12-05 20:09:32",
+      "lastreleased": "2026-12-10 18:26:52",
       "logo": "https://moddbcdn.vintagestory.at/io2_logo_distinct_93580aade3bd7c2f8026eb52841a4912.png"
     },
     {
@@ -893,7 +929,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-10 03:54:05",
+      "lastreleased": "2026-12-10 22:58:08",
       "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
@@ -1109,7 +1145,7 @@
       ],
       "modid": 13756,
       "name": "BetterMods",
-      "lastreleased": "2026-12-10 07:29:29",
+      "lastreleased": "2026-12-11 07:19:34",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x320-new_60176eea3cc61d747ef601bb1d502ecb.png"
     },
     {
@@ -1282,7 +1318,7 @@
       ],
       "modid": 13672,
       "name": "Livestock Tweaks for Mira Server",
-      "lastreleased": "2026-12-07 22:56:15",
+      "lastreleased": "2026-12-11 11:46:29",
       "logo": null
     },
     {
@@ -1345,8 +1381,8 @@
       ],
       "modid": 13655,
       "name": "VS Director Fork",
-      "lastreleased": "2026-12-09 00:50:25",
-      "logo": "https://moddbcdn.vintagestory.at/logo_480x480_plain_6f129a4f7fedfa5484135632f50b8e2e.png"
+      "lastreleased": "2026-12-11 04:07:39",
+      "logo": "https://moddbcdn.vintagestory.at/moddb_logo_480x320_d1ef5a594dfdb2336b08286b398fc266.png"
     },
     {
       "modidstrs": [
@@ -1399,7 +1435,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-06 11:06:10",
+      "lastreleased": "2026-12-10 13:57:01",
       "logo": null
     },
     {
@@ -1426,7 +1462,7 @@
       ],
       "modid": 13637,
       "name": "Innovations Tester for Miraserver",
-      "lastreleased": "2026-12-06 15:40:55",
+      "lastreleased": "2026-12-10 14:24:04",
       "logo": null
     },
     {
@@ -1471,7 +1507,7 @@
       ],
       "modid": 13632,
       "name": "Seraph Living Survival Simulation",
-      "lastreleased": "2026-12-08 18:24:14",
+      "lastreleased": "2026-12-11 10:23:02",
       "logo": null
     },
     {
@@ -1548,6 +1584,15 @@
     },
     {
       "modidstrs": [
+        "steamboat"
+      ],
+      "modid": 13585,
+      "name": "Steamwright",
+      "lastreleased": "2026-12-11 02:44:41",
+      "logo": "https://moddbcdn.vintagestory.at/Rainy+Titanic+Paddle_21272d3c44a38d1e5b3a7b42fd71cd91.png"
+    },
+    {
+      "modidstrs": [
         "teapotsdwarvenarsenal"
       ],
       "modid": 13575,
@@ -1578,8 +1623,8 @@
         "skillcapes"
       ],
       "modid": 13568,
-      "name": "Skillscapes.BETA 6.7.34 (levels)",
-      "lastreleased": "2026-12-08 10:07:14",
+      "name": "Skillscapes.BETA 6.7.74 (levels)",
+      "lastreleased": "2026-12-10 13:40:58",
       "logo": "https://moddbcdn.vintagestory.at/capes_480x480_all_1b4e064d1abfdf6dd0707b734079adf8_480_320.jpg"
     },
     {
@@ -1701,12 +1746,30 @@
     },
     {
       "modidstrs": [
+        "tailoringforallforked"
+      ],
+      "modid": 13260,
+      "name": "Tailoring for All (Forked)",
+      "lastreleased": "2026-12-11 08:02:25",
+      "logo": "https://moddbcdn.vintagestory.at/thumbn_4025b7ddf6854_f8052e37d235241764da3687326837c3.png"
+    },
+    {
+      "modidstrs": [
         "lamellarplus"
       ],
       "modid": 13259,
       "name": "LamellarPlus",
       "lastreleased": "2026-11-20 06:11:22",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "aegisvoice"
+      ],
+      "modid": 13247,
+      "name": "Aegis Voice",
+      "lastreleased": "2026-12-10 19:48:56",
+      "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
       "modidstrs": [
@@ -1813,7 +1876,7 @@
       ],
       "modid": 12925,
       "name": "After Dusk",
-      "lastreleased": "2026-11-29 10:35:44",
+      "lastreleased": "2026-12-10 20:21:50",
       "logo": "https://moddbcdn.vintagestory.at/AfterDusk480_c9f82434dcfd0119f14b868eeee14819.png"
     },
     {
@@ -1984,7 +2047,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-09 20:04:25",
+      "lastreleased": "2026-12-10 16:53:04",
       "logo": null
     },
     {
@@ -2056,7 +2119,7 @@
       ],
       "modid": 12577,
       "name": "kris-bronze-additions",
-      "lastreleased": "2026-11-20 06:39:36",
+      "lastreleased": "2026-12-10 17:03:15",
       "logo": "https://moddbcdn.vintagestory.at/Untitled2222_0d0e7debc4fe13e442c0e7b21e7769c2.png"
     },
     {
@@ -2138,7 +2201,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-10 07:04:19",
+      "lastreleased": "2026-12-10 19:49:22",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -2174,7 +2237,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-08 22:31:49",
+      "lastreleased": "2026-12-11 12:51:19",
       "logo": null
     },
     {
@@ -2228,7 +2291,7 @@
       ],
       "modid": 11951,
       "name": "kris-copper-additions",
-      "lastreleased": "2026-11-20 06:38:51",
+      "lastreleased": "2026-12-10 17:02:04",
       "logo": "https://moddbcdn.vintagestory.at/2026-10-09_11-06-48_7a1e74d22392a302da733b1929dc2431.png"
     },
     {
@@ -2296,6 +2359,15 @@
     },
     {
       "modidstrs": [
+        "sundered"
+      ],
+      "modid": 11618,
+      "name": "The Sundered",
+      "lastreleased": "2026-12-10 17:05:20",
+      "logo": "https://moddbcdn.vintagestory.at/Sundered_3accc9dc82e4677645624b9a32a4dc5d.png"
+    },
+    {
+      "modidstrs": [
         "alternativeblockoutline"
       ],
       "modid": 11563,
@@ -2328,6 +2400,15 @@
       "modid": 11455,
       "name": "Milking and Shearing AOE",
       "lastreleased": "2026-11-21 05:32:00",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "candcseason2patch"
+      ],
+      "modid": 11428,
+      "name": "Crown & Coalition Chapter 2",
+      "lastreleased": "2026-12-11 05:07:53",
       "logo": null
     },
     {
@@ -2736,7 +2817,7 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-12-05 14:52:42",
+      "lastreleased": "2026-12-11 07:42:09",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_f023fe92b0497f723e65076e0f52e850.png"
     },
     {
@@ -3051,7 +3132,7 @@
       ],
       "modid": 8038,
       "name": "Food Preferences",
-      "lastreleased": "2026-12-09 21:45:07",
+      "lastreleased": "2026-12-11 06:14:20",
       "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
     },
     {
@@ -3366,6 +3447,16 @@
     },
     {
       "modidstrs": [
+        "nobedsleep",
+        "nosleep"
+      ],
+      "modid": 5738,
+      "name": "Bunny's No Sleep",
+      "lastreleased": "2026-12-10 19:58:19",
+      "logo": "https://moddbcdn.vintagestory.at/VintageStoryIcon2_d66258caad6e157f8dce92234f06bb09.png"
+    },
+    {
+      "modidstrs": [
         "footprints"
       ],
       "modid": 5625,
@@ -3426,6 +3517,15 @@
       "name": "Might&magic Fantasy server patches",
       "lastreleased": "2026-12-05 17:50:52",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "claimnavigator"
+      ],
+      "modid": 4661,
+      "name": "Claim Navigator",
+      "lastreleased": "2026-12-10 19:43:42",
+      "logo": "https://moddbcdn.vintagestory.at/logo_stack_480x480_72bda3a201cb01d2d5e6c012fd00ca6f.png"
     },
     {
       "modidstrs": [
@@ -3783,6 +3883,15 @@
       "name": "Plains and Valleys",
       "lastreleased": "2026-11-29 20:20:07",
       "logo": "https://moddbcdn.vintagestory.at/modicon2_e6cec0af9a0765a3c510eeaed4696b98.png"
+    },
+    {
+      "modidstrs": [
+        "calendar"
+      ],
+      "modid": 778,
+      "name": "Bunny's Calendar",
+      "lastreleased": "2026-12-11 03:00:23",
+      "logo": "https://moddbcdn.vintagestory.at/smallerscreenshot_6437c2ff66b39b60d125ee7f2b3cc664.png"
     },
     {
       "modidstrs": [
