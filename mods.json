@@ -1,8 +1,53 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-13 12:13 UTC",
+  "last_updated": "2026-12-14 13:00 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "vsfmetallurgy"
+      ],
+      "modid": 14393,
+      "name": "VSF Metallurgy ",
+      "lastreleased": "2026-12-14 06:47:23",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "shellfishsurprise"
+      ],
+      "modid": 14384,
+      "name": "Shellfish Surprise: Salt and Sands improved",
+      "lastreleased": "2026-12-14 03:24:53",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "limitedliveseventmod"
+      ],
+      "modid": 14375,
+      "name": "Health Depletion For Events",
+      "lastreleased": "2026-12-13 16:44:16",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_d6397ebeb575d4a57c92ae44f5924fcc.png"
+    },
+    {
+      "modidstrs": [
+        "littlevariety"
+      ],
+      "modid": 14372,
+      "name": "Little Variety.",
+      "lastreleased": "2026-12-14 09:42:00",
+      "logo": "https://moddbcdn.vintagestory.at/Group+422_f3911bba2bdd3be629b0d84134466cbd.png"
+    },
+    {
+      "modidstrs": [
+        "vsssgmod"
+      ],
+      "modid": 14370,
+      "name": "Seraph Survival Guide",
+      "lastreleased": "2026-12-13 12:22:21",
+      "logo": "https://moddbcdn.vintagestory.at/F47653FEAE7473CD88DD_a4b9d474e07796df10f1d7e27e61e775.png"
+    },
     {
       "modidstrs": [
         "craftwheel"
@@ -27,7 +72,7 @@
       ],
       "modid": 14330,
       "name": "TáborQuests",
-      "lastreleased": "2026-12-13 10:26:32",
+      "lastreleased": "2026-12-13 16:24:18",
       "logo": null
     },
     {
@@ -36,7 +81,7 @@
       ],
       "modid": 14326,
       "name": "Ore Processing",
-      "lastreleased": "2026-12-12 20:18:22",
+      "lastreleased": "2026-12-14 00:29:00",
       "logo": null
     },
     {
@@ -47,6 +92,15 @@
       "name": "Haversack: Inventory Manager",
       "lastreleased": "2026-12-12 18:08:38",
       "logo": "https://moddbcdn.vintagestory.at/Haversack_55627330670f2013e693fe82129c4a6d.png"
+    },
+    {
+      "modidstrs": [
+        "chinesefarming"
+      ],
+      "modid": 14317,
+      "name": "Chinese Farming",
+      "lastreleased": "2026-12-13 15:58:31",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -140,11 +194,20 @@
     },
     {
       "modidstrs": [
+        "cascvillagers"
+      ],
+      "modid": 14212,
+      "name": "Cascadian's Villagers",
+      "lastreleased": "2026-12-13 22:25:24",
+      "logo": "https://moddbcdn.vintagestory.at/cascvillagers-480x48_42fe88c77d5b0412199d9f9d639df33a.png"
+    },
+    {
+      "modidstrs": [
         "cascreatures"
       ],
       "modid": 14210,
       "name": "Cascadian's Creatures",
-      "lastreleased": "2026-12-13 10:31:07",
+      "lastreleased": "2026-12-13 21:58:27",
       "logo": "https://moddbcdn.vintagestory.at/cascreatures-480x480_ff95d482ca9ed1f16172b31df7540283.png"
     },
     {
@@ -153,7 +216,7 @@
       ],
       "modid": 14206,
       "name": "Cascadian's Constructs",
-      "lastreleased": "2026-12-12 16:06:30",
+      "lastreleased": "2026-12-14 09:58:26",
       "logo": "https://moddbcdn.vintagestory.at/casconstructs-480x48_f6aaababf08bbeea24eb8c02dfe28a04.png"
     },
     {
@@ -162,7 +225,7 @@
       ],
       "modid": 14201,
       "name": "Cascadian's Collection",
-      "lastreleased": "2026-12-13 09:15:05",
+      "lastreleased": "2026-12-14 09:58:58",
       "logo": "https://moddbcdn.vintagestory.at/cascollection-480x48_c6c1ff315482b2c1f10a872f13ce668a.png"
     },
     {
@@ -198,7 +261,7 @@
       ],
       "modid": 14190,
       "name": "Potter's Wheel (fork)",
-      "lastreleased": "2026-12-12 22:46:49",
+      "lastreleased": "2026-12-14 02:56:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_46df3b7da42f526e37bc5d100f50859a.png"
     },
     {
@@ -315,7 +378,7 @@
       ],
       "modid": 14134,
       "name": "VSFCivics",
-      "lastreleased": "2026-12-13 01:48:22",
+      "lastreleased": "2026-12-14 06:47:35",
       "logo": null
     },
     {
@@ -342,7 +405,7 @@
       ],
       "modid": 14131,
       "name": "VSFLibrary",
-      "lastreleased": "2026-12-13 00:18:39",
+      "lastreleased": "2026-12-14 06:48:10",
       "logo": null
     },
     {
@@ -397,6 +460,15 @@
       "modid": 14108,
       "name": "CZ5-Civ server patches",
       "lastreleased": "2026-12-13 11:23:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "morecreatures"
+      ],
+      "modid": 14107,
+      "name": "Morecreatures",
+      "lastreleased": "2026-12-14 04:06:04",
       "logo": null
     },
     {
@@ -767,7 +839,7 @@
       ],
       "modid": 13964,
       "name": "TaborAddon",
-      "lastreleased": "2026-12-13 11:24:09",
+      "lastreleased": "2026-12-14 04:05:36",
       "logo": null
     },
     {
@@ -920,7 +992,7 @@
       ],
       "modid": 13915,
       "name": "Shader Bridge",
-      "lastreleased": "2026-12-08 01:12:32",
+      "lastreleased": "2026-12-14 04:40:09",
       "logo": "https://moddbcdn.vintagestory.at/ModDB_9cee842ae3f9fb3091b2ca2ed27e57b1_480_320.png"
     },
     {
@@ -1001,7 +1073,7 @@
       ],
       "modid": 13877,
       "name": "Matrix Bridge",
-      "lastreleased": "2026-12-10 22:58:08",
+      "lastreleased": "2026-12-14 00:31:25",
       "logo": "https://moddbcdn.vintagestory.at/chatboticon_4c61108f14f86a8e5385b05b6f0c7a05_480_320.jpg"
     },
     {
@@ -1222,20 +1294,11 @@
     },
     {
       "modidstrs": [
-        "obibucketspillfix"
-      ],
-      "modid": 13753,
-      "name": "BucketSpillFix",
-      "lastreleased": "2026-11-24 17:53:37",
-      "logo": null
-    },
-    {
-      "modidstrs": [
         "moarblocks"
       ],
       "modid": 13750,
       "name": "Moar Blocks",
-      "lastreleased": "2026-12-05 01:47:43",
+      "lastreleased": "2026-12-14 01:31:00",
       "logo": "https://moddbcdn.vintagestory.at/98765_91f4edd0c49f06feef743e059e83ebf2.png"
     },
     {
@@ -1280,8 +1343,17 @@
       ],
       "modid": 13716,
       "name": "handbookbookmarkbuttonfork",
-      "lastreleased": "2026-12-08 06:49:03",
+      "lastreleased": "2026-12-14 03:08:41",
       "logo": "https://moddbcdn.vintagestory.at/modicon_2015f53752233c26ce4ff258deb6163a.png"
+    },
+    {
+      "modidstrs": [
+        "vintageknuckle"
+      ],
+      "modid": 13712,
+      "name": "Vintage Knuckle",
+      "lastreleased": "2026-12-13 19:20:23",
+      "logo": "https://moddbcdn.vintagestory.at/VintageKS_11e617d2b31e1e4d3769b810b75b2b68.png"
     },
     {
       "modidstrs": [
@@ -1390,7 +1462,7 @@
       ],
       "modid": 13672,
       "name": "Livestock Tweaks for Mira Server",
-      "lastreleased": "2026-12-12 18:54:49",
+      "lastreleased": "2026-12-14 12:37:18",
       "logo": null
     },
     {
@@ -1507,7 +1579,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-12 05:34:53",
+      "lastreleased": "2026-12-14 12:37:37",
       "logo": null
     },
     {
@@ -1579,7 +1651,7 @@
       ],
       "modid": 13632,
       "name": "Seraph Living Survival Simulation",
-      "lastreleased": "2026-12-13 10:31:52",
+      "lastreleased": "2026-12-14 09:03:00",
       "logo": null
     },
     {
@@ -1804,7 +1876,7 @@
       ],
       "modid": 13328,
       "name": "Soap and Lye: Bloom and Lather Patches",
-      "lastreleased": "2026-12-05 03:27:33",
+      "lastreleased": "2026-12-14 09:01:44",
       "logo": null
     },
     {
@@ -2048,7 +2120,7 @@
       "modid": 12768,
       "name": "BuildWright Server",
       "lastreleased": "2026-12-04 05:27:40",
-      "logo": null
+      "logo": "https://moddbcdn.vintagestory.at/modicon%281%29_baee0c51f311b5ec6481889199b73623.png"
     },
     {
       "modidstrs": [
@@ -2057,7 +2129,7 @@
       "modid": 12767,
       "name": "BuildWright",
       "lastreleased": "2026-12-04 05:27:12",
-      "logo": null
+      "logo": "https://moddbcdn.vintagestory.at/modicon_9ec44e4c0f3f717db55353e7b80761a8.png"
     },
     {
       "modidstrs": [
@@ -2128,7 +2200,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-12 13:46:04",
+      "lastreleased": "2026-12-14 01:06:21",
       "logo": null
     },
     {
@@ -2300,7 +2372,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-13 07:43:44",
+      "lastreleased": "2026-12-14 08:40:46",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -2318,7 +2390,7 @@
       ],
       "modid": 12150,
       "name": "Thermal HUD",
-      "lastreleased": "2026-11-29 08:12:45",
+      "lastreleased": "2026-12-14 10:05:14",
       "logo": "https://moddbcdn.vintagestory.at/moddb-logo-image_6ba797fde4fe879141f7189952ff1f0b.png"
     },
     {
@@ -2336,7 +2408,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-12 19:11:49",
+      "lastreleased": "2026-12-14 12:37:55",
       "logo": null
     },
     {
@@ -2473,15 +2545,6 @@
       "name": "SaB Expanded: Lattes and Cappuccinos",
       "lastreleased": "2026-12-12 09:24:35",
       "logo": null
-    },
-    {
-      "modidstrs": [
-        "alternativeblockoutline"
-      ],
-      "modid": 11563,
-      "name": "Alternative Block Outline",
-      "lastreleased": "2026-12-06 11:24:59",
-      "logo": "https://moddbcdn.vintagestory.at/abo_medium_a001524e14040d0661761b7edc2002b1.png"
     },
     {
       "modidstrs": [
@@ -2651,7 +2714,7 @@
       ],
       "modid": 10780,
       "name": "Music Box Mod",
-      "lastreleased": "2026-11-28 15:51:24",
+      "lastreleased": "2026-12-14 03:06:25",
       "logo": "https://moddbcdn.vintagestory.at/modicon_b03ecdbaa59d3ef118c353a90107474a.png"
     },
     {
@@ -2723,7 +2786,7 @@
       ],
       "modid": 10453,
       "name": "The Almanac: Trades, Callings & Mastery",
-      "lastreleased": "2026-11-23 20:13:24",
+      "lastreleased": "2026-12-13 22:07:47",
       "logo": null
     },
     {
@@ -2759,7 +2822,7 @@
       ],
       "modid": 10330,
       "name": "Vintage Vampirism",
-      "lastreleased": "2026-12-13 01:24:10",
+      "lastreleased": "2026-12-14 01:27:45",
       "logo": "https://moddbcdn.vintagestory.at/vampirism-title-fang_3f9d09d6dd9a23048f0852b6e9d33615.png"
     },
     {
@@ -3114,7 +3177,7 @@
       ],
       "modid": 8669,
       "name": "GamepadCompanionVS",
-      "lastreleased": "2026-12-06 20:05:37",
+      "lastreleased": "2026-12-13 16:45:18",
       "logo": null
     },
     {
@@ -3231,7 +3294,7 @@
       ],
       "modid": 8098,
       "name": "Auto Walk Extended",
-      "lastreleased": "2026-11-29 08:12:51",
+      "lastreleased": "2026-12-14 10:05:03",
       "logo": "https://moddbcdn.vintagestory.at/autowalkextended_d924656aa33bc451a6cc1962144e8f4c.jpg"
     },
     {
@@ -3296,6 +3359,15 @@
       "name": "CollapseStory",
       "lastreleased": "2026-12-03 17:22:19",
       "logo": "https://moddbcdn.vintagestory.at/adadad_4a08aa022af6e8600e223fdc16097482.gif"
+    },
+    {
+      "modidstrs": [
+        "miracrafttable"
+      ],
+      "modid": 7758,
+      "name": "Crafting Table (Many Mods Fork)",
+      "lastreleased": "2026-12-13 16:39:17",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_fdb39ddc0d5840e206ef30f9bcd11f66.png"
     },
     {
       "modidstrs": [
@@ -3366,7 +3438,7 @@
       ],
       "modid": 7449,
       "name": "Mad Crow Glider",
-      "lastreleased": "2026-12-12 21:37:35",
+      "lastreleased": "2026-12-14 02:53:24",
       "logo": "https://moddbcdn.vintagestory.at/modicon_751c6cf66f2726a59e150b2cdd191123.png"
     },
     {
@@ -3402,7 +3474,7 @@
       ],
       "modid": 7157,
       "name": "Hazmat Suit",
-      "lastreleased": "2026-12-12 22:04:15",
+      "lastreleased": "2026-12-14 03:03:56",
       "logo": "https://moddbcdn.vintagestory.at/modicon_59a15a422fbd3352f1db1d3251e51043.png"
     },
     {
@@ -3550,7 +3622,7 @@
       ],
       "modid": 5976,
       "name": "Bark Canoe",
-      "lastreleased": "2026-11-29 07:56:26",
+      "lastreleased": "2026-12-14 03:05:29",
       "logo": "https://moddbcdn.vintagestory.at/barkcanoe_f83ab92a55f3891fcdf8d89ec5b335ff.png"
     },
     {
@@ -3682,15 +3754,6 @@
     },
     {
       "modidstrs": [
-        "itempickuphighlighter"
-      ],
-      "modid": 4287,
-      "name": "Item Pickup Highlighter",
-      "lastreleased": "2026-12-12 08:28:51",
-      "logo": "https://moddbcdn.vintagestory.at/modicon_5139ae8fe649036d7dac2e87f2ee1774.png"
-    },
-    {
-      "modidstrs": [
         "recyclingtools"
       ],
       "modid": 4041,
@@ -3715,15 +3778,6 @@
       "name": "Insanity Lib",
       "lastreleased": "2026-11-28 09:44:52",
       "logo": "https://moddbcdn.vintagestory.at/modicon_76029d58fa7cd4a34f9206fee5f14e1b.png"
-    },
-    {
-      "modidstrs": [
-        "itempickupnotifier"
-      ],
-      "modid": 3947,
-      "name": "Item Pickup Notifier",
-      "lastreleased": "2026-11-20 23:51:25",
-      "logo": "https://moddbcdn.vintagestory.at/modicon480_548c35206f9b40e00f887cc9b232d319.png"
     },
     {
       "modidstrs": [
@@ -3886,7 +3940,7 @@
       ],
       "modid": 2282,
       "name": "Hydrate or Diedrate",
-      "lastreleased": "2026-11-28 00:47:50",
+      "lastreleased": "2026-12-13 22:49:29",
       "logo": "https://moddbcdn.vintagestory.at/hodlogo480x480_65caad9aa5f4b7e5f1b3bed810e1282e.png"
     },
     {
