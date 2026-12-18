@@ -1,15 +1,42 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-17 05:00 UTC",
+  "last_updated": "2026-12-18 04:27 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "moreraftstorage"
+      ],
+      "modid": 14544,
+      "name": "MoreRaftStorage",
+      "lastreleased": "2026-12-18 02:46:12",
+      "logo": "https://moddbcdn.vintagestory.at/moreraftstorage_dc0c1398a7bd0bea8b6885c22935f203.png"
+    },
+    {
+      "modidstrs": [
+        "handbookrebinding"
+      ],
+      "modid": 14542,
+      "name": "Handbook Rebinding",
+      "lastreleased": "2026-12-18 00:18:01",
+      "logo": "https://moddbcdn.vintagestory.at/HandbookRebinding-th_ff64051e9af425f245dbd8a6eb7ee01d.png"
+    },
+    {
+      "modidstrs": [
+        "yurisfamily"
+      ],
+      "modid": 14537,
+      "name": "Yuri's Family: Love & Survival",
+      "lastreleased": "2026-12-17 20:58:15",
+      "logo": "https://moddbcdn.vintagestory.at/yurisfamily_logo_480_8913e032364b6213141a4b3c54b1ba4b.jpg"
+    },
     {
       "modidstrs": [
         "handwork"
       ],
       "modid": 14522,
       "name": "Handwork",
-      "lastreleased": "2026-12-17 04:47:37",
+      "lastreleased": "2026-12-18 02:40:45",
       "logo": "https://moddbcdn.vintagestory.at/logo_7844d6de1f3b5bb3567e3bffbd70a77c.png"
     },
     {
@@ -36,7 +63,7 @@
       ],
       "modid": 14502,
       "name": "Vintage Story Lapse",
-      "lastreleased": "2026-12-16 23:57:37",
+      "lastreleased": "2026-12-17 12:25:14",
       "logo": "https://moddbcdn.vintagestory.at/modlogo_480x320_48fe99170da54ad0cb422ca48356c5f8.png"
     },
     {
@@ -82,7 +109,7 @@
       ],
       "modid": 14470,
       "name": "Periodite",
-      "lastreleased": "2026-12-16 06:13:53",
+      "lastreleased": "2026-12-18 03:48:46",
       "logo": null
     },
     {
@@ -118,17 +145,8 @@
       ],
       "modid": 14453,
       "name": "VSA - Performance",
-      "lastreleased": "2026-12-15 15:04:22",
+      "lastreleased": "2026-12-17 15:01:01",
       "logo": "https://moddbcdn.vintagestory.at/P3_9ad99ddb7f630693006f0fd3f3d196d5.png"
-    },
-    {
-      "modidstrs": [
-        "seraphstatushud"
-      ],
-      "modid": 14452,
-      "name": "Seraph Status HUD",
-      "lastreleased": "2026-12-16 05:11:41",
-      "logo": null
     },
     {
       "modidstrs": [
@@ -280,7 +298,7 @@
       ],
       "modid": 14391,
       "name": "Recipe Tree: Progression Map",
-      "lastreleased": "2026-12-17 01:47:03",
+      "lastreleased": "2026-12-17 09:14:16",
       "logo": "https://moddbcdn.vintagestory.at/moddb-logo_455867dd17d99191270e0b98c2afa9f4_480_320.png"
     },
     {
@@ -307,7 +325,7 @@
       ],
       "modid": 14372,
       "name": "Little Variety.",
-      "lastreleased": "2026-12-16 17:23:52",
+      "lastreleased": "2026-12-17 10:18:09",
       "logo": "https://moddbcdn.vintagestory.at/header_90be20e95ec21_f98b1ab548778cec4fa277271a6abcbd.gif"
     },
     {
@@ -775,7 +793,7 @@
       ],
       "modid": 14108,
       "name": "CZ5-Civ server patches",
-      "lastreleased": "2026-12-13 11:23:17",
+      "lastreleased": "2026-12-17 19:02:46",
       "logo": null
     },
     {
@@ -794,6 +812,15 @@
       "modid": 14106,
       "name": "Leafs Fall",
       "lastreleased": "2026-12-06 12:26:03",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "artofgrowingbreedingde"
+      ],
+      "modid": 14104,
+      "name": "Art of Growing & Breeding Addon – Deutsche Übersetzung",
+      "lastreleased": "2026-12-06 12:32:42",
       "logo": null
     },
     {
@@ -901,7 +928,7 @@
       ],
       "modid": 14058,
       "name": "Crown & Coalition Chapter 2.5 Tweaks",
-      "lastreleased": "2026-12-17 05:00:24",
+      "lastreleased": "2026-12-18 00:37:20",
       "logo": null
     },
     {
@@ -1215,6 +1242,15 @@
     },
     {
       "modidstrs": [
+        "thestonesbankingsystem"
+      ],
+      "modid": 13942,
+      "name": "The Stones Banking System",
+      "lastreleased": "2026-12-10 20:00:20",
+      "logo": "https://moddbcdn.vintagestory.at/Prunkvolles+Steinsch_51c099ab8c1fcb518f0a5ccf0a92b34f.jpg"
+    },
+    {
+      "modidstrs": [
         "rookerysync"
       ],
       "modid": 13939,
@@ -1507,7 +1543,7 @@
       ],
       "modid": 13837,
       "name": "Ricochet",
-      "lastreleased": "2026-12-16 19:59:23",
+      "lastreleased": "2026-12-18 04:21:24",
       "logo": "https://moddbcdn.vintagestory.at/ricochet_logo_1-1_e64402ed60f55acd5aaccbd921098d2e.png"
     },
     {
@@ -1842,7 +1878,7 @@
       ],
       "modid": 13675,
       "name": "Content Tester for Mira Server",
-      "lastreleased": "2026-12-06 22:09:03",
+      "lastreleased": "2026-12-17 20:16:08",
       "logo": null
     },
     {
@@ -1851,7 +1887,7 @@
       ],
       "modid": 13672,
       "name": "Livestock Tweaks for Mira Server",
-      "lastreleased": "2026-12-14 17:33:17",
+      "lastreleased": "2026-12-17 10:48:27",
       "logo": null
     },
     {
@@ -1860,7 +1896,7 @@
       ],
       "modid": 13671,
       "name": "Earth Marshlands for Miraserver",
-      "lastreleased": "2026-12-16 19:18:00",
+      "lastreleased": "2026-12-17 12:11:09",
       "logo": null
     },
     {
@@ -1968,7 +2004,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-16 15:08:59",
+      "lastreleased": "2026-12-17 17:45:28",
       "logo": null
     },
     {
@@ -2022,7 +2058,7 @@
       ],
       "modid": 13634,
       "name": "Seraph Civilization Patches",
-      "lastreleased": "2026-12-14 19:10:40",
+      "lastreleased": "2026-12-17 16:40:42",
       "logo": null
     },
     {
@@ -2040,7 +2076,7 @@
       ],
       "modid": 13632,
       "name": "Seraph Living Survival Simulation",
-      "lastreleased": "2026-12-15 18:33:55",
+      "lastreleased": "2026-12-17 05:24:17",
       "logo": null
     },
     {
@@ -2391,7 +2427,7 @@
       ],
       "modid": 13181,
       "name": "Aegis Horizons",
-      "lastreleased": "2026-11-21 20:41:31",
+      "lastreleased": "2026-12-17 20:47:17",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -2400,7 +2436,7 @@
       ],
       "modid": 13153,
       "name": "VS Director: Replay, Camera＆Animation",
-      "lastreleased": "2026-11-24 14:17:40",
+      "lastreleased": "2026-12-17 06:43:43",
       "logo": "https://moddbcdn.vintagestory.at/modicon%281%29_0d51688f563f0b632ee6c37305e18e2c.png"
     },
     {
@@ -2688,7 +2724,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-17 01:47:21",
+      "lastreleased": "2026-12-17 18:53:06",
       "logo": null
     },
     {
@@ -2838,6 +2874,15 @@
     },
     {
       "modidstrs": [
+        "practicalelectricity"
+      ],
+      "modid": 12338,
+      "name": "Practical Electricity",
+      "lastreleased": "2026-12-18 03:46:14",
+      "logo": "https://moddbcdn.vintagestory.at/2026-10-10_21-00-05_f090a6d2dd616e635e86a0f2c9a6c342.png"
+    },
+    {
+      "modidstrs": [
         "syrupandco2"
       ],
       "modid": 12284,
@@ -2923,7 +2968,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-16 17:20:53",
+      "lastreleased": "2026-12-17 21:33:01",
       "logo": null
     },
     {
@@ -2964,6 +3009,15 @@
     },
     {
       "modidstrs": [
+        "expeditionpack"
+      ],
+      "modid": 11991,
+      "name": "Expedition Pack",
+      "lastreleased": "2026-12-18 03:45:57",
+      "logo": "https://moddbcdn.vintagestory.at/Expedition+Pack+Logo_2d3e4a595a958ffa362d7d7b9513b897.png"
+    },
+    {
+      "modidstrs": [
         "nodesertpine",
         "znodesertpine"
       ],
@@ -2989,6 +3043,15 @@
       "name": "kris-copper-additions",
       "lastreleased": "2026-12-13 01:56:26",
       "logo": "https://moddbcdn.vintagestory.at/2026-10-09_11-06-48_7a1e74d22392a302da733b1929dc2431.png"
+    },
+    {
+      "modidstrs": [
+        "climateorbs"
+      ],
+      "modid": 11895,
+      "name": "ClimateOrbs",
+      "lastreleased": "2026-12-18 03:46:04",
+      "logo": "https://moddbcdn.vintagestory.at/climateorbsicon_b2e068761330c591fb030a0b777bab0d.png"
     },
     {
       "modidstrs": [
@@ -3064,15 +3127,6 @@
     },
     {
       "modidstrs": [
-        "prosequor"
-      ],
-      "modid": 11674,
-      "name": "Prosequor - Skills, Levels, Trees and Stats",
-      "lastreleased": "2026-12-16 23:12:17",
-      "logo": "https://moddbcdn.vintagestory.at/prosequor-480_ba30219a1ad4c39ad976bf54d9d58f0b.png"
-    },
-    {
-      "modidstrs": [
         "profiles"
       ],
       "modid": 11669,
@@ -3131,7 +3185,7 @@
       ],
       "modid": 11462,
       "name": "Greenleaf Compatibility Fixes",
-      "lastreleased": "2026-12-06 19:37:46",
+      "lastreleased": "2026-12-17 13:48:22",
       "logo": null
     },
     {
@@ -3167,7 +3221,7 @@
       ],
       "modid": 11428,
       "name": "Crown & Coalition Chapter 2",
-      "lastreleased": "2026-12-16 02:24:54",
+      "lastreleased": "2026-12-17 05:31:28",
       "logo": null
     },
     {
@@ -3268,6 +3322,15 @@
       "name": "Threnkal",
       "lastreleased": "2026-12-08 12:00:12",
       "logo": "https://moddbcdn.vintagestory.at/preview_cc24e6fc97d00e3d8591504e82872409.png"
+    },
+    {
+      "modidstrs": [
+        "frontierclaimsmap"
+      ],
+      "modid": 10850,
+      "name": "Eventide Claims",
+      "lastreleased": "2026-12-17 20:09:51",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -4083,7 +4146,7 @@
       ],
       "modid": 7081,
       "name": "Functional Illuminated Accesories",
-      "lastreleased": "2026-12-04 17:26:16",
+      "lastreleased": "2026-12-17 21:36:47",
       "logo": "https://moddbcdn.vintagestory.at/modicon_6ff6a6f56681be1f79b28208fe97bde4.png"
     },
     {
@@ -4274,7 +4337,7 @@
       ],
       "modid": 4916,
       "name": "BetterEr Prospecting",
-      "lastreleased": "2026-12-14 19:47:31",
+      "lastreleased": "2026-12-17 16:33:51",
       "logo": "https://moddbcdn.vintagestory.at/modicon_db9278f27244b0f0c6d45abab8a94e07.png"
     },
     {
@@ -4433,6 +4496,15 @@
     },
     {
       "modidstrs": [
+        "TemporalTechnology"
+      ],
+      "modid": 2968,
+      "name": "Temporal Technology",
+      "lastreleased": "2026-12-17 19:02:29",
+      "logo": "https://moddbcdn.vintagestory.at/TT+2025_7fabff1375d9cb2e7230dc0db3cbe241.jpg"
+    },
+    {
+      "modidstrs": [
         "specialexpandedbags"
       ],
       "modid": 2920,
@@ -4528,7 +4600,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-12-14 22:21:29",
+      "lastreleased": "2026-12-17 20:24:30",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
