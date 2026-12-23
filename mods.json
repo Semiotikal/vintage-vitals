@@ -1,8 +1,143 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-22 05:54 UTC",
+  "last_updated": "2026-12-23 05:12 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "melomtweaks"
+      ],
+      "modid": 14767,
+      "name": "melomtweaks",
+      "lastreleased": "2026-12-23 04:26:15",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "luckydrop"
+      ],
+      "modid": 14764,
+      "name": "Lucky Drop",
+      "lastreleased": "2026-12-23 02:57:50",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "nocktherinivoryarmor"
+      ],
+      "modid": 14763,
+      "name": "NocktherinIvoryArmor",
+      "lastreleased": "2026-12-23 02:12:35",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "afflictions"
+      ],
+      "modid": 14754,
+      "name": "Afflictions",
+      "lastreleased": "2026-12-22 23:01:06",
+      "logo": "https://moddbcdn.vintagestory.at/image_480x320_630176b6be48296c765f02fda063bf9c.png"
+    },
+    {
+      "modidstrs": [
+        "herbalistsattire"
+      ],
+      "modid": 14746,
+      "name": "Herbalist's Attire",
+      "lastreleased": "2026-12-22 20:06:00",
+      "logo": "https://moddbcdn.vintagestory.at/cover_herbalistsatti_cbab5c8eb9efb0fb0ad21bf57bfc63fb.png"
+    },
+    {
+      "modidstrs": [
+        "chiselrendertoggle"
+      ],
+      "modid": 14744,
+      "name": "Chisel Render Toggle",
+      "lastreleased": "2026-12-22 19:44:24",
+      "logo": "https://moddbcdn.vintagestory.at/chisel+render+toggle_344dc6b5738251c637f286df183994af.gif"
+    },
+    {
+      "modidstrs": [
+        "miraironbacteria"
+      ],
+      "modid": 14737,
+      "name": "Mira Iron Bog Bacteria Test",
+      "lastreleased": "2026-12-22 23:16:14",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "chimpanzee"
+      ],
+      "modid": 14736,
+      "name": "Playable Chimpanzee",
+      "lastreleased": "2026-12-22 17:10:19",
+      "logo": "https://moddbcdn.vintagestory.at/chimpanze-logo-foto-_19f664123d8fea1fff4e35db030dc91a_480_320.jpg"
+    },
+    {
+      "modidstrs": [
+        "zmlangpack"
+      ],
+      "modid": 14732,
+      "name": "zM LangPack",
+      "lastreleased": "2026-12-22 15:23:14",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_31745cbf2ff16ace503c0b23f946c298.png"
+    },
+    {
+      "modidstrs": [
+        "rustskypatches"
+      ],
+      "modid": 14731,
+      "name": "Rust Sky Patches",
+      "lastreleased": "2026-12-22 13:55:29",
+      "logo": "https://moddbcdn.vintagestory.at/%D0%9F%D1%80%D0%BE%D0%BC%D0%BE+Rust+Sky+_7fc1e1583b7e13ed6429074f3ac50e53.png"
+    },
+    {
+      "modidstrs": [
+        "zmroofer"
+      ],
+      "modid": 14730,
+      "name": "zM Roofer",
+      "lastreleased": "2026-12-22 12:59:13",
+      "logo": "https://moddbcdn.vintagestory.at/01_zM_Roofer_Cover_a337a07dfc8685006b913fa4ddf759bc_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "cookingrevived"
+      ],
+      "modid": 14727,
+      "name": "Cooking Revived",
+      "lastreleased": "2026-12-22 12:19:45",
+      "logo": "https://moddbcdn.vintagestory.at/cooking-revived-logo_e92caa5e3f09f50b2b43280f533a4a2a.png"
+    },
+    {
+      "modidstrs": [
+        "rustskyuk"
+      ],
+      "modid": 14726,
+      "name": "RustSkyUaTranslation",
+      "lastreleased": "2026-12-22 13:05:28",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "f7moderation"
+      ],
+      "modid": 14724,
+      "name": "F7ModerClient",
+      "lastreleased": "2026-12-22 13:04:47",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "junkdrawer"
+      ],
+      "modid": 14715,
+      "name": "Junk Drawer",
+      "lastreleased": "2026-12-22 13:40:29",
+      "logo": "https://moddbcdn.vintagestory.at/junkdrawer_logo_05413509c1f9ff9c3cca595ec39277ae.png"
+    },
     {
       "modidstrs": [
         "everwildterrain"
@@ -109,7 +244,7 @@
       ],
       "modid": 14676,
       "name": "NocktherinArmory",
-      "lastreleased": "2026-12-22 05:43:32",
+      "lastreleased": "2026-12-23 02:42:54",
       "logo": null
     },
     {
@@ -165,15 +300,6 @@
       "name": "zM Adapter",
       "lastreleased": "2026-12-20 21:33:23",
       "logo": "https://moddbcdn.vintagestory.at/modicon_70a8d5a3966de6ac41cc6c8d39ce8c45.png"
-    },
-    {
-      "modidstrs": [
-        "harshwinter"
-      ],
-      "modid": 14654,
-      "name": "Harsh Winter",
-      "lastreleased": "2026-12-22 03:22:16",
-      "logo": "https://moddbcdn.vintagestory.at/thumbnail+%281%29_c0c22552bb9f67e268eb5522681474f9.png"
     },
     {
       "modidstrs": [
@@ -240,20 +366,11 @@
     },
     {
       "modidstrs": [
-        "herbalsmokeables"
-      ],
-      "modid": 14611,
-      "name": "Herbal Infusions: Smokeables (Alpha)",
-      "lastreleased": "2026-12-21 07:49:33",
-      "logo": "https://moddbcdn.vintagestory.at/herbalinfusionssmoka_a6b1cbeed95373bc586f8e131e57a570.png"
-    },
-    {
-      "modidstrs": [
         "mapmaker"
       ],
       "modid": 14608,
       "name": "AutoMapMarker",
-      "lastreleased": "2026-12-21 20:21:36",
+      "lastreleased": "2026-12-22 20:47:02",
       "logo": "https://moddbcdn.vintagestory.at/AutoMap_a3745e83f947baf3f5ba5ac63b71182a_480_320.png"
     },
     {
@@ -273,6 +390,15 @@
       "name": "Flags & Khorugvs",
       "lastreleased": "2026-12-19 18:43:06",
       "logo": "https://moddbcdn.vintagestory.at/modicon__a9d50cb244d6bfc095fe7fcbe542ce42.png"
+    },
+    {
+      "modidstrs": [
+        "capivara"
+      ],
+      "modid": 14598,
+      "name": "Capybara — Waterfolk/Capivara-Povo das aguas",
+      "lastreleased": "2026-12-22 14:06:21",
+      "logo": "https://moddbcdn.vintagestory.at/05-sentada_f3635956d786834bce160f50b06a3c54.jpg"
     },
     {
       "modidstrs": [
@@ -497,7 +623,7 @@
       ],
       "modid": 14472,
       "name": "Seraph Survival Guide",
-      "lastreleased": "2026-12-18 08:02:30",
+      "lastreleased": "2026-12-23 03:48:36",
       "logo": null
     },
     {
@@ -533,7 +659,7 @@
       ],
       "modid": 14457,
       "name": "Cumulative Irrigation",
-      "lastreleased": "2026-12-22 01:27:20",
+      "lastreleased": "2026-12-22 12:50:25",
       "logo": "https://moddbcdn.vintagestory.at/Cumulative-Irrigatio_c3c7cd5284250aedde370386f0494125_480_320.jpg"
     },
     {
@@ -691,6 +817,15 @@
     },
     {
       "modidstrs": [
+        "ageofruincore"
+      ],
+      "modid": 14395,
+      "name": "Age of Ruin server recipe tweaks",
+      "lastreleased": "2026-12-23 05:01:32",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "vsfmetallurgy"
       ],
       "modid": 14393,
@@ -767,7 +902,7 @@
       ],
       "modid": 14330,
       "name": "TáborQuests",
-      "lastreleased": "2026-12-21 13:47:13",
+      "lastreleased": "2026-12-22 23:59:20",
       "logo": null
     },
     {
@@ -839,7 +974,7 @@
       ],
       "modid": 14282,
       "name": "Fabricate!",
-      "lastreleased": "2026-12-19 03:48:18",
+      "lastreleased": "2026-12-22 16:24:12",
       "logo": "https://moddbcdn.vintagestory.at/modicon+%281%29_75a3e9cb4b4b5c4e8642f6b41941adce.png"
     },
     {
@@ -911,7 +1046,7 @@
       ],
       "modid": 14212,
       "name": "Cascadian's Villagers",
-      "lastreleased": "2026-12-20 17:51:35",
+      "lastreleased": "2026-12-22 20:42:55",
       "logo": "https://moddbcdn.vintagestory.at/cascvillagers-480x48_42fe88c77d5b0412199d9f9d639df33a.png"
     },
     {
@@ -920,7 +1055,7 @@
       ],
       "modid": 14210,
       "name": "Cascadian's Creatures",
-      "lastreleased": "2026-12-18 05:22:19",
+      "lastreleased": "2026-12-22 20:45:09",
       "logo": "https://moddbcdn.vintagestory.at/cascreatures-480x480_ff95d482ca9ed1f16172b31df7540283.png"
     },
     {
@@ -947,7 +1082,7 @@
       ],
       "modid": 14200,
       "name": "Umfum's Odd Things",
-      "lastreleased": "2026-12-21 07:59:15",
+      "lastreleased": "2026-12-22 17:45:07",
       "logo": "https://moddbcdn.vintagestory.at/cover_oddthings_en_5fd0c51b8fa8847755f44fc89438a8ba.png"
     },
     {
@@ -956,7 +1091,7 @@
       ],
       "modid": 14198,
       "name": "Cascadian's Admin Tools",
-      "lastreleased": "2026-12-19 08:43:31",
+      "lastreleased": "2026-12-22 20:45:59",
       "logo": "https://moddbcdn.vintagestory.at/casadmintools-480x48_4ed8cc456ade9e3042ab7d0ccd42529f.png"
     },
     {
@@ -1096,15 +1231,6 @@
     },
     {
       "modidstrs": [
-        "requirementlib"
-      ],
-      "modid": 14135,
-      "name": "RequirementLib",
-      "lastreleased": "2026-12-07 03:52:05",
-      "logo": null
-    },
-    {
-      "modidstrs": [
         "claimmanagement"
       ],
       "modid": 14134,
@@ -1146,6 +1272,15 @@
       "modid": 14129,
       "name": "Survival Library",
       "lastreleased": "2026-12-16 21:16:01",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "racialheritage"
+      ],
+      "modid": 14128,
+      "name": "Racial Heritage",
+      "lastreleased": "2026-12-13 16:54:31",
       "logo": null
     },
     {
@@ -1244,7 +1379,7 @@
       ],
       "modid": 14103,
       "name": "CZ5 Translation cz/sk",
-      "lastreleased": "2026-12-06 12:23:33",
+      "lastreleased": "2026-12-22 16:11:43",
       "logo": null
     },
     {
@@ -1343,7 +1478,7 @@
       ],
       "modid": 14058,
       "name": "Crown & Coalition Chapter 2.5 Tweaks",
-      "lastreleased": "2026-12-22 04:27:46",
+      "lastreleased": "2026-12-22 08:24:02",
       "logo": null
     },
     {
@@ -1580,7 +1715,7 @@
       ],
       "modid": 13985,
       "name": "zM ClayWorks",
-      "lastreleased": "2026-12-20 08:18:55",
+      "lastreleased": "2026-12-22 13:53:33",
       "logo": "https://moddbcdn.vintagestory.at/modicon_2cc31a474b636dfd12515f60825d8eac.png"
     },
     {
@@ -2040,7 +2175,7 @@
       ],
       "modid": 13837,
       "name": "Ricochet",
-      "lastreleased": "2026-12-22 05:25:07",
+      "lastreleased": "2026-12-22 08:10:19",
       "logo": "https://moddbcdn.vintagestory.at/ricochet_logo_1-1_e64402ed60f55acd5aaccbd921098d2e.png"
     },
     {
@@ -2058,7 +2193,7 @@
       ],
       "modid": 13826,
       "name": "Weather & Temporal Storm Forecast",
-      "lastreleased": "2026-12-19 22:53:32",
+      "lastreleased": "2026-12-22 10:22:33",
       "logo": "https://moddbcdn.vintagestory.at/card_b961ca61295dd2bdd8aef42897f7ddbd.png"
     },
     {
@@ -2202,7 +2337,7 @@
       ],
       "modid": 13765,
       "name": "SI Fauna",
-      "lastreleased": "2026-12-09 16:52:45",
+      "lastreleased": "2026-12-23 03:04:02",
       "logo": null
     },
     {
@@ -2319,7 +2454,7 @@
       ],
       "modid": 13706,
       "name": "Simple Voice Chat",
-      "lastreleased": "2026-12-12 08:47:41",
+      "lastreleased": "2026-12-22 20:30:41",
       "logo": "https://moddbcdn.vintagestory.at/Snipaste_2026-10-13__58d670affaeb35cb24eefb360794bac9.png"
     },
     {
@@ -2420,7 +2555,7 @@
       ],
       "modid": 13671,
       "name": "Earth Marshlands for Miraserver",
-      "lastreleased": "2026-12-19 18:45:49",
+      "lastreleased": "2026-12-22 20:55:08",
       "logo": null
     },
     {
@@ -2528,7 +2663,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-21 13:50:00",
+      "lastreleased": "2026-12-22 23:05:06",
       "logo": null
     },
     {
@@ -2591,7 +2726,7 @@
       ],
       "modid": 13633,
       "name": "Seraph Civilization Simulation",
-      "lastreleased": "2026-12-19 13:19:08",
+      "lastreleased": "2026-12-23 04:15:26",
       "logo": null
     },
     {
@@ -2647,6 +2782,15 @@
       "name": "SkillBosses . BETA 3.5",
       "lastreleased": "2026-12-17 02:04:32",
       "logo": "https://moddbcdn.vintagestory.at/venenatis_arena_480x_3bd729be7a15036719d195ad79f2d9ee.jpg"
+    },
+    {
+      "modidstrs": [
+        "antiqueharmonycompat"
+      ],
+      "modid": 13610,
+      "name": "Compatability Pack | Antique Harmony",
+      "lastreleased": "2026-12-23 00:54:01",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%2815%29_db754bf72fac9b858bc3a1876b58ade3.png"
     },
     {
       "modidstrs": [
@@ -2870,7 +3014,7 @@
       ],
       "modid": 13331,
       "name": "Sundered Isles Cooking Expansion AND Other things Like that ",
-      "lastreleased": "2026-12-09 16:48:25",
+      "lastreleased": "2026-12-23 03:04:30",
       "logo": null
     },
     {
@@ -2992,6 +3136,15 @@
     },
     {
       "modidstrs": [
+        "riseandshine"
+      ],
+      "modid": 13123,
+      "name": "Rise And Shine",
+      "lastreleased": "2026-12-22 21:08:48",
+      "logo": "https://moddbcdn.vintagestory.at/d6a1953281b3caab5442_cc17694f18a02a4eba97acfd243c7700.jpg"
+    },
+    {
+      "modidstrs": [
         "dreadstarregalia"
       ],
       "modid": 13068,
@@ -3095,7 +3248,7 @@
       ],
       "modid": 12903,
       "name": "Cottage Industry",
-      "lastreleased": "2026-12-11 17:55:47",
+      "lastreleased": "2026-12-22 15:53:11",
       "logo": "https://moddbcdn.vintagestory.at/CandyApple_58f87ed21c1c8e001911e4f4c976f5a0_480_320.gif"
     },
     {
@@ -3194,7 +3347,7 @@
       ],
       "modid": 12811,
       "name": "VSPT: Runtime (Linux)",
-      "lastreleased": "2026-12-22 03:59:48",
+      "lastreleased": "2026-12-23 02:26:43",
       "logo": "https://moddbcdn.vintagestory.at/vspt-rtx-logo-runtim_b9b17c3d7c13264d17c75b161d3f0f30.png"
     },
     {
@@ -3293,7 +3446,7 @@
       ],
       "modid": 12678,
       "name": "Wilderlands Winter",
-      "lastreleased": "2026-12-22 00:25:31",
+      "lastreleased": "2026-12-22 19:15:04",
       "logo": "https://moddbcdn.vintagestory.at/ezgif-5700d579970a00_3dfb9002b51c1e7ce9ee193a16f99dfc.gif"
     },
     {
@@ -3302,7 +3455,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-21 16:39:28",
+      "lastreleased": "2026-12-23 00:06:58",
       "logo": null
     },
     {
@@ -3385,6 +3538,15 @@
       "name": "kris-bronze-additions",
       "lastreleased": "2026-12-13 01:56:02",
       "logo": "https://moddbcdn.vintagestory.at/Untitled2222_0d0e7debc4fe13e442c0e7b21e7769c2.png"
+    },
+    {
+      "modidstrs": [
+        "antiquehistory"
+      ],
+      "modid": 12552,
+      "name": "Antique History | Lore & Ruins",
+      "lastreleased": "2026-12-23 00:53:43",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%2811%29_f7330e76c3de9e0879c0567f2062db39.png"
     },
     {
       "modidstrs": [
@@ -3483,7 +3645,7 @@
       ],
       "modid": 12262,
       "name": "VSPT: Materials",
-      "lastreleased": "2026-12-22 04:02:33",
+      "lastreleased": "2026-12-23 02:47:52",
       "logo": "https://moddbcdn.vintagestory.at/vspt-rtx-logo-materi_39e79d465025e655495d9d137448ed20.png"
     },
     {
@@ -3492,7 +3654,7 @@
       ],
       "modid": 12261,
       "name": "VSPT: Runtime",
-      "lastreleased": "2026-12-22 03:59:54",
+      "lastreleased": "2026-12-23 02:26:28",
       "logo": "https://moddbcdn.vintagestory.at/vspt-rtx-logo-runtim_b9b17c3d7c13264d17c75b161d3f0f30.png"
     },
     {
@@ -3510,7 +3672,7 @@
       ],
       "modid": 12213,
       "name": "Aegis",
-      "lastreleased": "2026-12-20 07:03:02",
+      "lastreleased": "2026-12-22 22:12:20",
       "logo": "https://moddbcdn.vintagestory.at/328581768_2eca486471700949adabdb55bd2f4ca4.png"
     },
     {
@@ -3533,6 +3695,16 @@
     },
     {
       "modidstrs": [
+        "musicbalancer",
+        "musictrim"
+      ],
+      "modid": 12168,
+      "name": "Volume Balancer for Antique Harmony",
+      "lastreleased": "2026-12-23 00:53:32",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%286%29_629f07f8eb6cf76e569093b5f42905ae.png"
+    },
+    {
+      "modidstrs": [
         "thermalhud"
       ],
       "modid": 12150,
@@ -3546,7 +3718,7 @@
       ],
       "modid": 12135,
       "name": "Food Preservation & Display",
-      "lastreleased": "2026-12-07 02:59:50",
+      "lastreleased": "2026-12-22 21:13:32",
       "logo": "https://moddbcdn.vintagestory.at/moddbextthumbnail_e2909799d0c37920cfe26a9fe42b4b83.png"
     },
     {
@@ -3555,7 +3727,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-21 22:33:25",
+      "lastreleased": "2026-12-22 23:05:31",
       "logo": null
     },
     {
@@ -3573,7 +3745,7 @@
       ],
       "modid": 12091,
       "name": "VSPT: Path Tracing",
-      "lastreleased": "2026-12-22 04:05:53",
+      "lastreleased": "2026-12-23 02:25:48",
       "logo": "https://moddbcdn.vintagestory.at/Untitled555_efeef80f8d92f75954b6cc3c47551b57.png"
     },
     {
@@ -3709,7 +3881,7 @@
       ],
       "modid": 11710,
       "name": "Th3 Dungeons Fork",
-      "lastreleased": "2026-12-17 03:41:54",
+      "lastreleased": "2026-12-23 01:18:01",
       "logo": "https://moddbcdn.vintagestory.at/modicon_987822d62298_6f3b1aaa9f07e32a733027ddd98a0470.png"
     },
     {
@@ -3898,7 +4070,7 @@
       ],
       "modid": 11076,
       "name": "Swixy JourneyMap",
-      "lastreleased": "2026-12-20 07:11:21",
+      "lastreleased": "2026-12-22 16:42:28",
       "logo": "https://moddbcdn.vintagestory.at/modicon_dc0dab70b43ef453921aa3da4623db88_480_320.png"
     },
     {
@@ -3988,7 +4160,7 @@
       ],
       "modid": 10713,
       "name": "Lumos",
-      "lastreleased": "2026-12-19 13:50:49",
+      "lastreleased": "2026-12-22 16:42:46",
       "logo": "https://moddbcdn.vintagestory.at/Lumos_1dad5602629227b77475c20af6058a52_480_320.png"
     },
     {
@@ -3999,6 +4171,15 @@
       "name": "Solaria's Solace Server Tweaks",
       "lastreleased": "2026-12-07 02:06:47",
       "logo": null
+    },
+    {
+      "modidstrs": [
+        "antiquecylindersrealistic"
+      ],
+      "modid": 10679,
+      "name": "[addon] Realistic Cylinder Audio | Antique Tuning Cylinders",
+      "lastreleased": "2026-12-23 00:53:19",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%289%29_8fb1b1d5245733b12191baebdbc53511.png"
     },
     {
       "modidstrs": [
@@ -4024,7 +4205,7 @@
       ],
       "modid": 10613,
       "name": "Bow Patch",
-      "lastreleased": "2026-12-06 16:40:31",
+      "lastreleased": "2026-12-22 22:27:17",
       "logo": "https://moddbcdn.vintagestory.at/BowFix_6e8192f1832baec44ef130afdb005ae7.png"
     },
     {
@@ -4152,7 +4333,7 @@
       ],
       "modid": 10206,
       "name": "Vintage Aging",
-      "lastreleased": "2026-12-22 01:26:24",
+      "lastreleased": "2026-12-23 03:31:11",
       "logo": "https://moddbcdn.vintagestory.at/aging-title-seraph_60a136eb71e76d784011ec7b7bf866a9.png"
     },
     {
@@ -4188,7 +4369,7 @@
       ],
       "modid": 10107,
       "name": "VS Chinese Language Pack Updater",
-      "lastreleased": "2026-12-22 02:18:38",
+      "lastreleased": "2026-12-22 15:51:56",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_624ce3f43f3332e0fe002b87bc633f76.png"
     },
     {
@@ -4235,7 +4416,7 @@
       ],
       "modid": 9942,
       "name": "Secure Cooking Pots",
-      "lastreleased": "2026-12-03 16:50:33",
+      "lastreleased": "2026-12-22 22:26:39",
       "logo": "https://moddbcdn.vintagestory.at/frame-7-480x320_6c58cd086a68cdd1b742e9248e3924d4.png"
     },
     {
@@ -4244,7 +4425,7 @@
       ],
       "modid": 9766,
       "name": "Boat Speed Tweaks",
-      "lastreleased": "2026-12-03 15:56:27",
+      "lastreleased": "2026-12-22 22:26:23",
       "logo": "https://moddbcdn.vintagestory.at/1_3048e0ac4170e5f10e7ed8da9e4af78e.png"
     },
     {
@@ -4262,7 +4443,7 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-12-22 02:18:11",
+      "lastreleased": "2026-12-23 04:16:27",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_f023fe92b0497f723e65076e0f52e850.png"
     },
     {
@@ -4357,6 +4538,15 @@
     },
     {
       "modidstrs": [
+        "antiquecylinders"
+      ],
+      "modid": 9034,
+      "name": "Antique Tuning Cylinders",
+      "lastreleased": "2026-12-23 00:53:07",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0+%2841%29_1227d6f99606741c2a5b0c3524aaf47e.png"
+    },
+    {
+      "modidstrs": [
         "farmingrevamped"
       ],
       "modid": 9033,
@@ -4438,6 +4628,15 @@
     },
     {
       "modidstrs": [
+        "blackraspberry"
+      ],
+      "modid": 8736,
+      "name": "Everything Black Raspberries",
+      "lastreleased": "2026-12-22 21:55:01",
+      "logo": "https://moddbcdn.vintagestory.at/1_89b442f8f746330c3e4a2f6cf887ec33.png"
+    },
+    {
+      "modidstrs": [
         "shadehouse"
       ],
       "modid": 8698,
@@ -4469,7 +4668,7 @@
       ],
       "modid": 8611,
       "name": "Denied - fix",
-      "lastreleased": "2026-12-03 16:46:33",
+      "lastreleased": "2026-12-22 22:25:15",
       "logo": null
     },
     {
@@ -4534,6 +4733,15 @@
       "name": "One Claim",
       "lastreleased": "2026-12-19 21:11:05",
       "logo": "https://moddbcdn.vintagestory.at/modicon_a7dad600f55c25e0de8a4d38de16598d.png"
+    },
+    {
+      "modidstrs": [
+        "putmodidhere"
+      ],
+      "modid": 8440,
+      "name": "Add / Replace Music Template | Music pack template",
+      "lastreleased": "2026-12-23 00:52:52",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%285%29_8c54f7be5564238cb8e06bff352384c6.png"
     },
     {
       "modidstrs": [
@@ -4622,7 +4830,7 @@
       ],
       "modid": 8038,
       "name": "Food Preferences",
-      "lastreleased": "2026-12-11 06:14:20",
+      "lastreleased": "2026-12-23 01:37:29",
       "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
     },
     {
@@ -4667,7 +4875,7 @@
       ],
       "modid": 7777,
       "name": "Falling blocks spawn manager",
-      "lastreleased": "2026-12-19 15:37:31",
+      "lastreleased": "2026-12-22 16:48:18",
       "logo": "https://moddbcdn.vintagestory.at/FSM_4fc9e5889bcefff21a9cf0ec7cf480c8_480_320.png"
     },
     {
@@ -4714,6 +4922,15 @@
       "name": "AnalogMovementVS",
       "lastreleased": "2026-12-03 02:23:03",
       "logo": "https://moddbcdn.vintagestory.at/analogmovementvssmal_5a1ed5db8f61957581c62d90b4dd7389.png"
+    },
+    {
+      "modidstrs": [
+        "antiqueensemble"
+      ],
+      "modid": 7629,
+      "name": "Antique Ensemble | Player Voice Expansion",
+      "lastreleased": "2026-12-23 00:52:37",
+      "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0+%2828%29_c02b47dd1f41e2a49e795d4f1043535c.png"
     },
     {
       "modidstrs": [
@@ -4804,7 +5021,7 @@
       ],
       "modid": 7141,
       "name": "Antique Harmony | Additional/Alternative Music Soundtrack",
-      "lastreleased": "2026-12-12 00:00:29",
+      "lastreleased": "2026-12-23 00:52:19",
       "logo": "https://moddbcdn.vintagestory.at/pixil-frame-0%2823%29_b5121bfee8b3ca8bebe7846bda121d43.png"
     },
     {
@@ -4937,6 +5154,15 @@
     },
     {
       "modidstrs": [
+        "temporalityplus"
+      ],
+      "modid": 6078,
+      "name": "Temporality Plus",
+      "lastreleased": "2026-12-22 21:33:48",
+      "logo": "https://moddbcdn.vintagestory.at/fdfggjgjjk13ymkuy_d6a6f1a3e9d344fd30be08ece031f723.png"
+    },
+    {
+      "modidstrs": [
         "noindoorfog"
       ],
       "modid": 6064,
@@ -4961,6 +5187,15 @@
       "name": "World Of Fortune",
       "lastreleased": "2026-11-24 17:06:23",
       "logo": "https://moddbcdn.vintagestory.at/wof-thumb_c84a5df7e856414b013d62465273881e.png"
+    },
+    {
+      "modidstrs": [
+        "classoverhaul"
+      ],
+      "modid": 5823,
+      "name": "Class Overhaul",
+      "lastreleased": "2026-12-22 21:31:17",
+      "logo": "https://moddbcdn.vintagestory.at/klgndkrgf_5791651421d040345e81311c66e22dfe.png"
     },
     {
       "modidstrs": [
@@ -5070,6 +5305,15 @@
       "name": "Claim Navigator",
       "lastreleased": "2026-12-10 19:43:42",
       "logo": "https://moddbcdn.vintagestory.at/logo_stack_480x480_72bda3a201cb01d2d5e6c012fd00ca6f.png"
+    },
+    {
+      "modidstrs": [
+        "claimstore"
+      ],
+      "modid": 4643,
+      "name": "Claim Store",
+      "lastreleased": "2026-12-22 19:13:45",
+      "logo": "https://moddbcdn.vintagestory.at/modicon+%281%29_10a7954cb9bd8553de800e1032848def.jpg"
     },
     {
       "modidstrs": [
@@ -5204,7 +5448,7 @@
       ],
       "modid": 3193,
       "name": "ABCS REDUX [Now With Lantern and Dyed Bags!]",
-      "lastreleased": "2026-12-04 19:30:15",
+      "lastreleased": "2026-12-22 23:48:06",
       "logo": "https://moddbcdn.vintagestory.at/ABCSReduxPic_6416ad0876a7c504bf3829f126433828_480_320.png"
     },
     {
@@ -5500,6 +5744,15 @@
       "name": "Carry On",
       "lastreleased": "2026-12-20 15:38:25",
       "logo": "https://moddbcdn.vintagestory.at/CarryOnLogo_aef8a4cbdf80f8b3851b5dc3b23e1a28.png"
+    },
+    {
+      "modidstrs": [
+        "signals"
+      ],
+      "modid": 804,
+      "name": "Signals",
+      "lastreleased": "2026-12-22 22:15:28",
+      "logo": "https://moddbcdn.vintagestory.at/logo_0339696d9d15e14e9ffde2e6517e9d33.png"
     },
     {
       "modidstrs": [
