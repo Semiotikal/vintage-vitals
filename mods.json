@@ -1,15 +1,141 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-23 05:12 UTC",
+  "last_updated": "2026-12-24 05:18 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "fruitrefreshedex"
+      ],
+      "modid": 14804,
+      "name": "Fruit Refreshed Compatibility Patch",
+      "lastreleased": "2026-12-24 04:33:37",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "montgolfiere"
+      ],
+      "modid": 14801,
+      "name": "Montgolfière",
+      "lastreleased": "2026-12-24 02:14:07",
+      "logo": "https://moddbcdn.vintagestory.at/logo_41e83a692d6063e8c1469bb8597a64ed.png"
+    },
+    {
+      "modidstrs": [
+        "buriedmadness"
+      ],
+      "modid": 14796,
+      "name": "Buried Madness",
+      "lastreleased": "2026-12-24 03:39:22",
+      "logo": "https://moddbcdn.vintagestory.at/maddnes_a17af44a27b92e16f9cef76f3ae1128e.webp"
+    },
+    {
+      "modidstrs": [
+        "woodturning"
+      ],
+      "modid": 14795,
+      "name": "Wood Turning",
+      "lastreleased": "2026-12-24 00:08:38",
+      "logo": "https://moddbcdn.vintagestory.at/preview_25e7cdc9e58e1206b3f75515471770ad_480_320.webp"
+    },
+    {
+      "modidstrs": [
+        "chiselclothing"
+      ],
+      "modid": 14794,
+      "name": "Chiselable Clothing",
+      "lastreleased": "2026-12-24 04:05:34",
+      "logo": "https://moddbcdn.vintagestory.at/preview_fba31694312dfcc77d02d4524ac66798_480_320.webp"
+    },
+    {
+      "modidstrs": [
+        "inlaying"
+      ],
+      "modid": 14793,
+      "name": "Inlaying ",
+      "lastreleased": "2026-12-24 03:11:01",
+      "logo": "https://moddbcdn.vintagestory.at/preview_d3a012e77f53cb74ea41d4ea39e916ad.webp"
+    },
+    {
+      "modidstrs": [
+        "alloysteels"
+      ],
+      "modid": 14792,
+      "name": "Materials Science Part 1",
+      "lastreleased": "2026-12-24 03:39:57",
+      "logo": "https://moddbcdn.vintagestory.at/preview3_ea7e0bff3fa97d46453ac6387f209d72.webp"
+    },
+    {
+      "modidstrs": [
+        "ediblelead"
+      ],
+      "modid": 14791,
+      "name": "Edible Lead",
+      "lastreleased": "2026-12-23 19:54:38",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "ogshelf"
+      ],
+      "modid": 14789,
+      "name": "OG Shelf",
+      "lastreleased": "2026-12-23 18:59:54",
+      "logo": "https://moddbcdn.vintagestory.at/ogshelf-logo_68f5f70dcce2d85239e5f4c0472c4c37.png"
+    },
+    {
+      "modidstrs": [
+        "spawnonmount"
+      ],
+      "modid": 14786,
+      "name": "Set Spawn on Mounts",
+      "lastreleased": "2026-12-23 16:58:58",
+      "logo": "https://moddbcdn.vintagestory.at/1_1191670dbae3cdee53cc47e0b106ce71.png"
+    },
+    {
+      "modidstrs": [
+        "faelingsrebalancedv1"
+      ],
+      "modid": 14783,
+      "name": "Faeling rebalance for TheSurvivalists",
+      "lastreleased": "2026-12-23 15:47:12",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "wayfarerspyglass"
+      ],
+      "modid": 14772,
+      "name": "Spy Glass ",
+      "lastreleased": "2026-12-24 02:11:16",
+      "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_c84a386d7a0e3da44eb933f9d93b2fba.png"
+    },
+    {
+      "modidstrs": [
+        "craftingreach"
+      ],
+      "modid": 14771,
+      "name": "PinCraft",
+      "lastreleased": "2026-12-24 02:16:25",
+      "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_b44c61187bcd4e4fce73b62541612a40.png"
+    },
+    {
+      "modidstrs": [
+        "lanternpackscase"
+      ],
+      "modid": 14770,
+      "name": "Lantern Packs Inventory System",
+      "lastreleased": "2026-12-24 02:17:04",
+      "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_0d600e27ba2f461657aee266941d7a13.png"
+    },
     {
       "modidstrs": [
         "melomtweaks"
       ],
       "modid": 14767,
       "name": "melomtweaks",
-      "lastreleased": "2026-12-23 04:26:15",
+      "lastreleased": "2026-12-23 16:24:07",
       "logo": null
     },
     {
@@ -36,8 +162,26 @@
       ],
       "modid": 14754,
       "name": "Afflictions",
-      "lastreleased": "2026-12-22 23:01:06",
+      "lastreleased": "2026-12-23 21:04:44",
       "logo": "https://moddbcdn.vintagestory.at/image_480x320_630176b6be48296c765f02fda063bf9c.png"
+    },
+    {
+      "modidstrs": [
+        "devastationplus"
+      ],
+      "modid": 14752,
+      "name": "Devastation Plus",
+      "lastreleased": "2026-12-23 05:23:45",
+      "logo": "https://moddbcdn.vintagestory.at/liscense_dc696d878730680111814ed796f45e41.png"
+    },
+    {
+      "modidstrs": [
+        "lanternpacks"
+      ],
+      "modid": 14751,
+      "name": "Lantern Packs",
+      "lastreleased": "2026-12-24 01:55:18",
+      "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_8ba4480f0ca92490507eed1bc0dbead9.png"
     },
     {
       "modidstrs": [
@@ -45,7 +189,7 @@
       ],
       "modid": 14746,
       "name": "Herbalist's Attire",
-      "lastreleased": "2026-12-22 20:06:00",
+      "lastreleased": "2026-12-23 08:35:17",
       "logo": "https://moddbcdn.vintagestory.at/cover_herbalistsatti_cbab5c8eb9efb0fb0ad21bf57bfc63fb.png"
     },
     {
@@ -63,7 +207,7 @@
       ],
       "modid": 14737,
       "name": "Mira Iron Bog Bacteria Test",
-      "lastreleased": "2026-12-22 23:16:14",
+      "lastreleased": "2026-12-23 15:39:21",
       "logo": null
     },
     {
@@ -91,7 +235,7 @@
       "modid": 14731,
       "name": "Rust Sky Patches",
       "lastreleased": "2026-12-22 13:55:29",
-      "logo": "https://moddbcdn.vintagestory.at/%D0%9F%D1%80%D0%BE%D0%BC%D0%BE+Rust+Sky+_7fc1e1583b7e13ed6429074f3ac50e53.png"
+      "logo": "https://moddbcdn.vintagestory.at/Rust+Sky+Logo_64f51dee925df8d49fadc6c5f0794a90.jpg"
     },
     {
       "modidstrs": [
@@ -225,7 +369,7 @@
       ],
       "modid": 14683,
       "name": "Mira's Pain Management Test",
-      "lastreleased": "2026-12-21 21:29:53",
+      "lastreleased": "2026-12-23 18:15:42",
       "logo": null
     },
     {
@@ -366,6 +510,15 @@
     },
     {
       "modidstrs": [
+        "herbalmedicinals"
+      ],
+      "modid": 14609,
+      "name": "Herbal Infusions: Medicinals (Alpha)",
+      "lastreleased": "2026-12-24 04:59:53",
+      "logo": "https://moddbcdn.vintagestory.at/herbalinfusionsmedic_fb1d33061673e6f6983eaef79ffe25f5.png"
+    },
+    {
+      "modidstrs": [
         "mapmaker"
       ],
       "modid": 14608,
@@ -415,7 +568,7 @@
       ],
       "modid": 14575,
       "name": "ACA and IWW oak bark compat",
-      "lastreleased": "2026-12-19 05:10:22",
+      "lastreleased": "2026-12-23 07:05:00",
       "logo": null
     },
     {
@@ -435,6 +588,15 @@
       "name": "World Paint",
       "lastreleased": "2026-12-19 07:05:56",
       "logo": "https://moddbcdn.vintagestory.at/564546_1b772feb344041add3d07811896f9f44.jpg"
+    },
+    {
+      "modidstrs": [
+        "expandedfoodsoilcompat"
+      ],
+      "modid": 14570,
+      "name": "Expanded Foods x Vanilla Oil Compats",
+      "lastreleased": "2026-12-23 07:05:22",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -623,7 +785,7 @@
       ],
       "modid": 14472,
       "name": "Seraph Survival Guide",
-      "lastreleased": "2026-12-23 03:48:36",
+      "lastreleased": "2026-12-23 18:07:25",
       "logo": null
     },
     {
@@ -830,7 +992,7 @@
       ],
       "modid": 14393,
       "name": "VSF Metallurgy ",
-      "lastreleased": "2026-12-14 06:47:23",
+      "lastreleased": "2026-12-23 18:07:47",
       "logo": null
     },
     {
@@ -841,6 +1003,15 @@
       "name": "Recipe Tree: Progression Map",
       "lastreleased": "2026-12-17 09:14:16",
       "logo": "https://moddbcdn.vintagestory.at/moddb-logo_455867dd17d99191270e0b98c2afa9f4_480_320.png"
+    },
+    {
+      "modidstrs": [
+        "juglabels"
+      ],
+      "modid": 14387,
+      "name": "Jug Labels",
+      "lastreleased": "2026-12-23 20:22:53",
+      "logo": "https://moddbcdn.vintagestory.at/jl_logo2_8df5228d9a97ae73925dbb3343cd2120.png"
     },
     {
       "modidstrs": [
@@ -911,7 +1082,7 @@
       ],
       "modid": 14324,
       "name": "ELK Cart Rust Sky",
-      "lastreleased": "2026-12-14 14:05:19",
+      "lastreleased": "2026-12-23 13:44:56",
       "logo": "https://moddbcdn.vintagestory.at/logo-480x480_a53a1a9b7ad58e92f123408f50d25b77.png"
     },
     {
@@ -1064,7 +1235,7 @@
       ],
       "modid": 14206,
       "name": "Cascadian's Constructs",
-      "lastreleased": "2026-12-20 16:29:44",
+      "lastreleased": "2026-12-24 03:51:26",
       "logo": "https://moddbcdn.vintagestory.at/casconstructs-480x48_f6aaababf08bbeea24eb8c02dfe28a04.png"
     },
     {
@@ -1082,7 +1253,7 @@
       ],
       "modid": 14200,
       "name": "Umfum's Odd Things",
-      "lastreleased": "2026-12-22 17:45:07",
+      "lastreleased": "2026-12-23 15:53:05",
       "logo": "https://moddbcdn.vintagestory.at/cover_oddthings_en_5fd0c51b8fa8847755f44fc89438a8ba.png"
     },
     {
@@ -1235,7 +1406,7 @@
       ],
       "modid": 14134,
       "name": "VSFCivics",
-      "lastreleased": "2026-12-14 15:19:08",
+      "lastreleased": "2026-12-23 09:15:21",
       "logo": null
     },
     {
@@ -1262,7 +1433,7 @@
       ],
       "modid": 14131,
       "name": "VSFLibrary",
-      "lastreleased": "2026-12-14 13:12:02",
+      "lastreleased": "2026-12-23 09:15:49",
       "logo": null
     },
     {
@@ -1478,7 +1649,7 @@
       ],
       "modid": 14058,
       "name": "Crown & Coalition Chapter 2.5 Tweaks",
-      "lastreleased": "2026-12-22 08:24:02",
+      "lastreleased": "2026-12-23 21:33:18",
       "logo": null
     },
     {
@@ -1555,21 +1726,12 @@
     },
     {
       "modidstrs": [
-        "cataclysm"
-      ],
-      "modid": 14025,
-      "name": "Cataclysm",
-      "lastreleased": "2026-12-03 08:52:42",
-      "logo": null
-    },
-    {
-      "modidstrs": [
         "applevarieties",
         "purpleapples"
       ],
       "modid": 14024,
       "name": "Purple Apples +",
-      "lastreleased": "2026-12-14 23:04:21",
+      "lastreleased": "2026-12-24 03:36:20",
       "logo": "https://moddbcdn.vintagestory.at/icon_eaf4d6ec9ce4f1a14a8a0c4bb9e427a9_480_320.png"
     },
     {
@@ -1614,7 +1776,7 @@
       ],
       "modid": 14012,
       "name": "Hedgerow",
-      "lastreleased": "2026-12-11 12:45:24",
+      "lastreleased": "2026-12-23 20:23:28",
       "logo": "https://moddbcdn.vintagestory.at/modicon_480_7096898c3852288a55ee953cb9cee5eb.png"
     },
     {
@@ -1823,16 +1985,17 @@
       ],
       "modid": 13942,
       "name": "The Stones Banking System",
-      "lastreleased": "2026-12-21 10:40:49",
+      "lastreleased": "2026-12-23 23:06:59",
       "logo": "https://moddbcdn.vintagestory.at/Prunkvolles+Steinsch_51c099ab8c1fcb518f0a5ccf0a92b34f.jpg"
     },
     {
       "modidstrs": [
+        "mirawildbirds",
         "rookerysync"
       ],
       "modid": 13939,
       "name": "Bird Sync for Mira's Server",
-      "lastreleased": "2026-12-06 11:07:40",
+      "lastreleased": "2026-12-24 00:14:06",
       "logo": null
     },
     {
@@ -2175,7 +2338,7 @@
       ],
       "modid": 13837,
       "name": "Ricochet",
-      "lastreleased": "2026-12-22 08:10:19",
+      "lastreleased": "2026-12-24 04:28:32",
       "logo": "https://moddbcdn.vintagestory.at/ricochet_logo_1-1_e64402ed60f55acd5aaccbd921098d2e.png"
     },
     {
@@ -2185,6 +2348,15 @@
       "modid": 13835,
       "name": "Helve Hammer Stencils",
       "lastreleased": "2026-11-26 21:58:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "cantowable"
+      ],
+      "modid": 13832,
+      "name": "C&N Towable",
+      "lastreleased": "2026-12-23 15:16:51",
       "logo": null
     },
     {
@@ -2555,7 +2727,7 @@
       ],
       "modid": 13671,
       "name": "Earth Marshlands for Miraserver",
-      "lastreleased": "2026-12-22 20:55:08",
+      "lastreleased": "2026-12-23 16:20:55",
       "logo": null
     },
     {
@@ -2632,6 +2804,15 @@
     },
     {
       "modidstrs": [
+        "cancarts"
+      ],
+      "modid": 13645,
+      "name": "C&N Carts",
+      "lastreleased": "2026-12-23 15:17:34",
+      "logo": "https://moddbcdn.vintagestory.at/carts_28f6f0095e0ec7fc7d2c1ef44155da05.png"
+    },
+    {
+      "modidstrs": [
         "cookui"
       ],
       "modid": 13644,
@@ -2663,7 +2844,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-22 23:05:06",
+      "lastreleased": "2026-12-24 00:45:09",
       "logo": null
     },
     {
@@ -2933,7 +3114,7 @@
       ],
       "modid": 13517,
       "name": "LOADOUTS",
-      "lastreleased": "2026-11-27 19:29:04",
+      "lastreleased": "2026-12-24 00:12:24",
       "logo": null
     },
     {
@@ -2987,7 +3168,7 @@
       ],
       "modid": 13440,
       "name": "Teapot's Giant Scorpion",
-      "lastreleased": "2026-12-02 11:43:48",
+      "lastreleased": "2026-12-23 18:54:38",
       "logo": "https://moddbcdn.vintagestory.at/GiantScorpion_ModPag_a23e035fc8866a707529e75d49a85a41.png"
     },
     {
@@ -3167,7 +3348,7 @@
       ],
       "modid": 13042,
       "name": "Sigils",
-      "lastreleased": "2026-12-12 04:32:17",
+      "lastreleased": "2026-12-24 02:35:02",
       "logo": "https://moddbcdn.vintagestory.at/1-480x320_ceeb82f92cfb64efce9e2e66eb5ed6ee.png"
     },
     {
@@ -3248,7 +3429,7 @@
       ],
       "modid": 12903,
       "name": "Cottage Industry",
-      "lastreleased": "2026-12-22 15:53:11",
+      "lastreleased": "2026-12-23 20:30:51",
       "logo": "https://moddbcdn.vintagestory.at/CandyApple_58f87ed21c1c8e001911e4f4c976f5a0_480_320.gif"
     },
     {
@@ -3329,7 +3510,7 @@
       ],
       "modid": 12850,
       "name": "Eventide Compatibility",
-      "lastreleased": "2026-12-21 08:07:08",
+      "lastreleased": "2026-12-23 09:00:47",
       "logo": null
     },
     {
@@ -3383,7 +3564,7 @@
       ],
       "modid": 12761,
       "name": "Ardyn Leveling",
-      "lastreleased": "2026-12-21 01:08:23",
+      "lastreleased": "2026-12-23 22:20:22",
       "logo": "https://moddbcdn.vintagestory.at/06_ArdynWorkshop_Log_7bcd0530aa969de08852ec98460220d6.png"
     },
     {
@@ -3455,7 +3636,7 @@
       ],
       "modid": 12676,
       "name": "Evenfall Server Patches",
-      "lastreleased": "2026-12-23 00:06:58",
+      "lastreleased": "2026-12-23 22:35:40",
       "logo": null
     },
     {
@@ -3663,7 +3844,7 @@
       ],
       "modid": 12226,
       "name": "Transparent Chisel Patch",
-      "lastreleased": "2026-11-20 02:12:22",
+      "lastreleased": "2026-12-24 02:00:36",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0b0429ef8d083e477a476f420a18228c.png"
     },
     {
@@ -3727,7 +3908,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-22 23:05:31",
+      "lastreleased": "2026-12-24 00:44:50",
       "logo": null
     },
     {
@@ -3850,12 +4031,13 @@
     },
     {
       "modidstrs": [
+        "getagrip",
         "toolwright"
       ],
       "modid": 11724,
       "name": "GetAGrip ",
-      "lastreleased": "2026-12-20 01:56:57",
-      "logo": "https://moddbcdn.vintagestory.at/preview_372f937304def77c2dd6798df736ef66.png"
+      "lastreleased": "2026-12-23 14:52:07",
+      "logo": "https://moddbcdn.vintagestory.at/image%281%29_dc4ddfcded3b3ebea40e19dd8c4e0431.png"
     },
     {
       "modidstrs": [
@@ -3881,7 +4063,7 @@
       ],
       "modid": 11710,
       "name": "Th3 Dungeons Fork",
-      "lastreleased": "2026-12-23 01:18:01",
+      "lastreleased": "2026-12-23 08:01:41",
       "logo": "https://moddbcdn.vintagestory.at/modicon_987822d62298_6f3b1aaa9f07e32a733027ddd98a0470.png"
     },
     {
@@ -3953,7 +4135,7 @@
       ],
       "modid": 11476,
       "name": "Crown & Coalition Server Tweaks",
-      "lastreleased": "2026-12-21 21:39:56",
+      "lastreleased": "2026-12-23 21:38:39",
       "logo": null
     },
     {
@@ -3998,7 +4180,7 @@
       ],
       "modid": 11428,
       "name": "Crown & Coalition Chapter 2",
-      "lastreleased": "2026-12-22 03:46:48",
+      "lastreleased": "2026-12-23 21:39:16",
       "logo": null
     },
     {
@@ -4115,7 +4297,7 @@
       ],
       "modid": 10850,
       "name": "Eventide Claims",
-      "lastreleased": "2026-12-21 07:42:07",
+      "lastreleased": "2026-12-23 08:45:25",
       "logo": null
     },
     {
@@ -4333,7 +4515,7 @@
       ],
       "modid": 10206,
       "name": "Vintage Aging",
-      "lastreleased": "2026-12-23 03:31:11",
+      "lastreleased": "2026-12-24 00:10:32",
       "logo": "https://moddbcdn.vintagestory.at/aging-title-seraph_60a136eb71e76d784011ec7b7bf866a9.png"
     },
     {
@@ -4369,7 +4551,7 @@
       ],
       "modid": 10107,
       "name": "VS Chinese Language Pack Updater",
-      "lastreleased": "2026-12-22 15:51:56",
+      "lastreleased": "2026-12-23 13:45:41",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_624ce3f43f3332e0fe002b87bc633f76.png"
     },
     {
@@ -4443,7 +4625,7 @@
       ],
       "modid": 9660,
       "name": "Vintage Story Chinese Language Pack",
-      "lastreleased": "2026-12-23 04:16:27",
+      "lastreleased": "2026-12-23 20:10:06",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_f023fe92b0497f723e65076e0f52e850.png"
     },
     {
@@ -4466,6 +4648,15 @@
     },
     {
       "modidstrs": [
+        "sicm"
+      ],
+      "modid": 9583,
+      "name": "Sundered Isles Custom Models",
+      "lastreleased": "2026-12-23 16:53:32",
+      "logo": "https://moddbcdn.vintagestory.at/modb_a9e88fbe3ea38dcbe6b2eedd7f94da2e.png"
+    },
+    {
+      "modidstrs": [
         "vintagecanvas"
       ],
       "modid": 9406,
@@ -4479,7 +4670,7 @@
       ],
       "modid": 9235,
       "name": "Chisel Leaf",
-      "lastreleased": "2026-11-20 04:23:10",
+      "lastreleased": "2026-12-24 02:00:52",
       "logo": "https://moddbcdn.vintagestory.at/2026-05-31_15-40-10_8bb0637c00a5efb794a71347238e9107.png"
     },
     {
@@ -4488,7 +4679,7 @@
       ],
       "modid": 9221,
       "name": "Player Corpse (Azu Modded)",
-      "lastreleased": "2026-11-20 05:26:21",
+      "lastreleased": "2026-12-24 02:00:23",
       "logo": "https://moddbcdn.vintagestory.at/2026-05-31_09-50-58_52240697967b51c8c4df74338d84db32.png"
     },
     {
@@ -4571,6 +4762,15 @@
       "name": "Passive Storms",
       "lastreleased": "2026-11-24 20:58:32",
       "logo": "https://moddbcdn.vintagestory.at/2_5a1646a8fb9af9e39dc7f83d59c18cbf.png"
+    },
+    {
+      "modidstrs": [
+        "launchergoauth"
+      ],
+      "modid": 8964,
+      "name": "LauncherGo Auth",
+      "lastreleased": "2026-12-24 05:07:15",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -4830,7 +5030,7 @@
       ],
       "modid": 8038,
       "name": "Food Preferences",
-      "lastreleased": "2026-12-23 01:37:29",
+      "lastreleased": "2026-12-23 07:59:43",
       "logo": "https://moddbcdn.vintagestory.at/food+preferences+new_0097495549f200ae10bc90fec097e3e4.png"
     },
     {
@@ -5104,7 +5304,7 @@
       ],
       "modid": 6554,
       "name": "Freedom Units [The Reupload]",
-      "lastreleased": "2026-12-14 23:26:03",
+      "lastreleased": "2026-12-24 01:45:26",
       "logo": "https://moddbcdn.vintagestory.at/FreedomUnits_b1524128980194aa6fafcd54e720782f.png"
     },
     {
@@ -5113,7 +5313,7 @@
       ],
       "modid": 6518,
       "name": "Lunchbox",
-      "lastreleased": "2026-11-20 04:52:52",
+      "lastreleased": "2026-12-24 02:01:07",
       "logo": "https://moddbcdn.vintagestory.at/moddbimage_b83da2c0e79bb812f07c48ecd1955808.png"
     },
     {
@@ -5131,7 +5331,7 @@
       ],
       "modid": 6190,
       "name": "topgsmod",
-      "lastreleased": "2026-12-21 09:43:14",
+      "lastreleased": "2026-12-24 04:41:30",
       "logo": "https://moddbcdn.vintagestory.at/topg_modpack_moddb_l_e46630be775ee925f255ab21764b57c1.png"
     },
     {
@@ -5158,7 +5358,7 @@
       ],
       "modid": 6078,
       "name": "Temporality Plus",
-      "lastreleased": "2026-12-22 21:33:48",
+      "lastreleased": "2026-12-23 08:00:51",
       "logo": "https://moddbcdn.vintagestory.at/fdfggjgjjk13ymkuy_d6a6f1a3e9d344fd30be08ece031f723.png"
     },
     {
@@ -5249,7 +5449,7 @@
       ],
       "modid": 4916,
       "name": "BetterEr Prospecting",
-      "lastreleased": "2026-12-21 17:31:33",
+      "lastreleased": "2026-12-23 14:37:58",
       "logo": "https://moddbcdn.vintagestory.at/modicon_db9278f27244b0f0c6d45abab8a94e07.png"
     },
     {
@@ -5366,7 +5566,7 @@
       ],
       "modid": 4041,
       "name": "RecyclingTools",
-      "lastreleased": "2026-12-15 23:10:58",
+      "lastreleased": "2026-12-23 16:41:59",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0502db1c2e4a24e988b8cf3c5d86d0bd.png"
     },
     {
@@ -5377,6 +5577,15 @@
       "name": "Diverse Diets",
       "lastreleased": "2026-11-29 20:19:36",
       "logo": "https://moddbcdn.vintagestory.at/modicon_41e5899490829ba9b265887e4d258ad3.png"
+    },
+    {
+      "modidstrs": [
+        "scrollrackable"
+      ],
+      "modid": 3999,
+      "name": "Display Container Versatility",
+      "lastreleased": "2026-12-23 21:42:57",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_2ec48d1a76172215d44006b4f655477b.png"
     },
     {
       "modidstrs": [
@@ -5393,7 +5602,7 @@
       ],
       "modid": 3910,
       "name": "Player Model lib",
-      "lastreleased": "2026-12-19 20:13:05",
+      "lastreleased": "2026-12-23 15:47:03",
       "logo": "https://moddbcdn.vintagestory.at/moddb-thumbnail_f2f0bdb496df5dec07d70e497e500e0a.png"
     },
     {
@@ -5607,6 +5816,15 @@
     },
     {
       "modidstrs": [
+        "caneconomy"
+      ],
+      "modid": 2080,
+      "name": "C&N Economy",
+      "lastreleased": "2026-12-23 13:11:33",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "th3dungeontopentrance"
       ],
       "modid": 2018,
@@ -5742,7 +5960,7 @@
       ],
       "modid": 890,
       "name": "Carry On",
-      "lastreleased": "2026-12-20 15:38:25",
+      "lastreleased": "2026-12-23 05:35:47",
       "logo": "https://moddbcdn.vintagestory.at/CarryOnLogo_aef8a4cbdf80f8b3851b5dc3b23e1a28.png"
     },
     {
@@ -5783,6 +6001,15 @@
     },
     {
       "modidstrs": [
+        "bunnyserverutilities"
+      ],
+      "modid": 768,
+      "name": "Bunny's Server Utility",
+      "lastreleased": "2026-12-23 21:29:48",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "extrajuice"
       ],
       "modid": 765,
@@ -5801,12 +6028,40 @@
     },
     {
       "modidstrs": [
+        "cantrader",
+        "vendor"
+      ],
+      "modid": 669,
+      "name": "C&N Trader",
+      "lastreleased": "2026-12-23 09:10:17",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "claims"
+      ],
+      "modid": 589,
+      "name": "C&N Claims",
+      "lastreleased": "2026-12-23 21:12:52",
+      "logo": "https://moddbcdn.vintagestory.at/claims_24a1145d0d2de06a3cf5366e65fb0587.png"
+    },
+    {
+      "modidstrs": [
         "limestonespeles"
       ],
       "modid": 474,
       "name": "Limestone Speleothems v1.1.0",
       "lastreleased": "2026-11-30 22:38:44",
       "logo": "https://moddbcdn.vintagestory.at/VSLimestoneSpeleothe_19a82ef6907801350a27e54272f42e23.png"
+    },
+    {
+      "modidstrs": [
+        "blacksmithname"
+      ],
+      "modid": 460,
+      "name": "Blacksmith name",
+      "lastreleased": "2026-12-23 14:08:18",
+      "logo": "https://moddbcdn.vintagestory.at/420320bs_61cd489c93fae72194ce71778a42fd86.png"
     },
     {
       "modidstrs": [
