@@ -1,8 +1,107 @@
 {
   "app_version": "v1.0.0-alpha",
   "version": "1.23.x",
-  "last_updated": "2026-12-27 04:49 UTC",
+  "last_updated": "2026-12-28 05:15 UTC",
   "mods": [
+    {
+      "modidstrs": [
+        "restorativelocket"
+      ],
+      "modid": 14975,
+      "name": "Restorative Locket",
+      "lastreleased": "2026-12-28 04:54:44",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "climatechoices"
+      ],
+      "modid": 14972,
+      "name": "Flanders' Server Tweaks",
+      "lastreleased": "2026-12-28 03:54:29",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "spotifycontrols"
+      ],
+      "modid": 14961,
+      "name": "Spotify Inventory Menu",
+      "lastreleased": "2026-12-27 20:21:17",
+      "logo": "https://moddbcdn.vintagestory.at/preview_f83c09490ff5f966680e9f0848c003c3_480_320.webp"
+    },
+    {
+      "modidstrs": [
+        "hideore"
+      ],
+      "modid": 14952,
+      "name": "Hide Ore",
+      "lastreleased": "2026-12-27 18:10:44",
+      "logo": "https://moddbcdn.vintagestory.at/Whats_That_Block_8a64e51022ddf8b2baf67305803bd4e2.png"
+    },
+    {
+      "modidstrs": [
+        "rapidsreach"
+      ],
+      "modid": 14950,
+      "name": "Rapids Reach",
+      "lastreleased": "2026-12-27 17:49:18",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "woodensluice"
+      ],
+      "modid": 14948,
+      "name": "Wooden Sluice",
+      "lastreleased": "2026-12-27 16:35:56",
+      "logo": "https://moddbcdn.vintagestory.at/__Download+Wooden+Sl_8330782f4f446fcbcdc9153f4bd5c634.png"
+    },
+    {
+      "modidstrs": [
+        "vsffixes"
+      ],
+      "modid": 14947,
+      "name": "VSFFixes",
+      "lastreleased": "2026-12-28 05:13:15",
+      "logo": null
+    },
+    {
+      "modidstrs": [
+        "echoesoldworldhair"
+      ],
+      "modid": 14946,
+      "name": "EOW - Hair and Beards",
+      "lastreleased": "2026-12-27 13:54:36",
+      "logo": "https://moddbcdn.vintagestory.at/hair_d726d32fc556bd4a57df8f5a03d3b4bf.png"
+    },
+    {
+      "modidstrs": [
+        "vintagepaws"
+      ],
+      "modid": 14944,
+      "name": "Vintage Paws",
+      "lastreleased": "2026-12-27 06:05:27",
+      "logo": "https://moddbcdn.vintagestory.at/cover+480x320_8ee6e3dbdc594700dda33002d2afb1ea.png"
+    },
+    {
+      "modidstrs": [
+        "adamsfullbright"
+      ],
+      "modid": 14943,
+      "name": "Adam's Full bright",
+      "lastreleased": "2026-12-27 05:56:59",
+      "logo": "https://moddbcdn.vintagestory.at/adams-full-bright_18ade4a7447f8b5e903a713ef995e49e.png"
+    },
+    {
+      "modidstrs": [
+        "keeperpassage"
+      ],
+      "modid": 14940,
+      "name": "Keeper's Passage",
+      "lastreleased": "2026-12-27 21:11:56",
+      "logo": null
+    },
     {
       "modidstrs": [
         "venomslumber"
@@ -18,7 +117,7 @@
       ],
       "modid": 14934,
       "name": "Keeper Guide",
-      "lastreleased": "2026-12-27 01:47:39",
+      "lastreleased": "2026-12-27 21:37:24",
       "logo": null
     },
     {
@@ -27,7 +126,7 @@
       ],
       "modid": 14933,
       "name": "Keeper Clans",
-      "lastreleased": "2026-12-27 01:48:05",
+      "lastreleased": "2026-12-27 21:15:02",
       "logo": null
     },
     {
@@ -45,7 +144,7 @@
       ],
       "modid": 14920,
       "name": "Seraph Achievements",
-      "lastreleased": "2026-12-26 19:42:46",
+      "lastreleased": "2026-12-27 09:20:32",
       "logo": null
     },
     {
@@ -54,7 +153,7 @@
       ],
       "modid": 14917,
       "name": "WinterTide",
-      "lastreleased": "2026-12-27 03:00:35",
+      "lastreleased": "2026-12-27 21:49:29",
       "logo": "https://moddbcdn.vintagestory.at/WintertideIcon_b669ae7346879a8cc057f668b72fbc98.png"
     },
     {
@@ -63,7 +162,7 @@
       ],
       "modid": 14909,
       "name": "Deutsches Erbe",
-      "lastreleased": "2026-12-26 16:44:15",
+      "lastreleased": "2026-12-27 21:31:21",
       "logo": "https://moddbcdn.vintagestory.at/Deutsches+Erbe+Logo_5439d70939f46d2cc0806d8b47a395de.png"
     },
     {
@@ -99,7 +198,7 @@
       ],
       "modid": 14889,
       "name": "EOW - Outfit Stand",
-      "lastreleased": "2026-12-26 09:23:06",
+      "lastreleased": "2026-12-27 13:46:30",
       "logo": "https://moddbcdn.vintagestory.at/stand_d85e48479c697b39f87901344872e739.png"
     },
     {
@@ -144,8 +243,8 @@
       ],
       "modid": 14872,
       "name": "Draconic Covenant",
-      "lastreleased": "2026-12-26 18:58:37",
-      "logo": "https://moddbcdn.vintagestory.at/resized-Logo+fantasy_7df0e20af67854b1a33f75b6f033639b_480_320.jpg"
+      "lastreleased": "2026-12-28 02:04:02",
+      "logo": "https://moddbcdn.vintagestory.at/Draconic-Covenant-Pa_01030c3514dade43d5aca2ed23d2ed1a.png"
     },
     {
       "modidstrs": [
@@ -171,8 +270,8 @@
       ],
       "modid": 14852,
       "name": "Rendered Fatty Candles",
-      "lastreleased": "2026-12-25 03:58:12",
-      "logo": "https://moddbcdn.vintagestory.at/thumbnail_9bb953ba9d5f4c9935ec2021a4cb20cd.png"
+      "lastreleased": "2026-12-28 00:36:41",
+      "logo": "https://moddbcdn.vintagestory.at/thumbnail_0c674f3accd3eded9205c64757f2bda2.png"
     },
     {
       "modidstrs": [
@@ -338,15 +437,6 @@
     },
     {
       "modidstrs": [
-        "buriedmadness"
-      ],
-      "modid": 14796,
-      "name": "Buried Madness",
-      "lastreleased": "2026-12-24 03:39:22",
-      "logo": "https://moddbcdn.vintagestory.at/maddnes_a17af44a27b92e16f9cef76f3ae1128e.webp"
-    },
-    {
-      "modidstrs": [
         "woodturning"
       ],
       "modid": 14795,
@@ -424,7 +514,7 @@
       ],
       "modid": 14772,
       "name": "Spy Glass ",
-      "lastreleased": "2026-12-26 04:19:01",
+      "lastreleased": "2026-12-28 02:45:54",
       "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_77efe753eab7fee774fc3a4fb62f2bc8.png"
     },
     {
@@ -433,7 +523,7 @@
       ],
       "modid": 14771,
       "name": "PinCraft",
-      "lastreleased": "2026-12-26 04:18:30",
+      "lastreleased": "2026-12-28 02:45:20",
       "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_5e896eae586546966c6ce1485070f556.png"
     },
     {
@@ -442,7 +532,7 @@
       ],
       "modid": 14770,
       "name": "Lantern Packs Inventory System",
-      "lastreleased": "2026-12-26 04:17:14",
+      "lastreleased": "2026-12-28 02:44:45",
       "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_bbec936ba28f61b15dd5dbb4321c2a86.png"
     },
     {
@@ -496,7 +586,7 @@
       ],
       "modid": 14751,
       "name": "Lantern Packs",
-      "lastreleased": "2026-12-26 04:16:21",
+      "lastreleased": "2026-12-28 02:43:47",
       "logo": "https://moddbcdn.vintagestory.at/Logo+480x480_1c7c8fb6bb5451c4e25de7024b5f0dbe.png"
     },
     {
@@ -523,7 +613,7 @@
       ],
       "modid": 14737,
       "name": "Mira Iron Bog Bacteria Test",
-      "lastreleased": "2026-12-24 13:44:05",
+      "lastreleased": "2026-12-27 15:08:37",
       "logo": null
     },
     {
@@ -613,8 +703,18 @@
       ],
       "modid": 14712,
       "name": "Everwild Terrain",
-      "lastreleased": "2026-12-26 17:18:09",
+      "lastreleased": "2026-12-28 03:21:21",
       "logo": "https://moddbcdn.vintagestory.at/Everwild-Logo-480x32_d26c82d69dab553df8aad05a2bfc5cd9.jpg"
+    },
+    {
+      "modidstrs": [
+        "miracompanion",
+        "miraoutlawcompat"
+      ],
+      "modid": 14707,
+      "name": "Mira Companion test",
+      "lastreleased": "2026-12-27 15:45:48",
+      "logo": null
     },
     {
       "modidstrs": [
@@ -622,7 +722,7 @@
       ],
       "modid": 14698,
       "name": "SurvQuest",
-      "lastreleased": "2026-12-26 21:32:23",
+      "lastreleased": "2026-12-27 13:51:24",
       "logo": "https://moddbcdn.vintagestory.at/sq_8cf4eb4be3bbb557f5489827c504dfe7.jpg"
     },
     {
@@ -704,7 +804,7 @@
       ],
       "modid": 14683,
       "name": "Mira's Pain Management Test",
-      "lastreleased": "2026-12-26 22:56:22",
+      "lastreleased": "2026-12-27 23:36:02",
       "logo": null
     },
     {
@@ -770,6 +870,15 @@
       "name": "Underwater Ruins",
       "lastreleased": "2026-12-21 18:20:07",
       "logo": "https://moddbcdn.vintagestory.at/1_e140961ebb50ec2c46d2699df61220c0.png"
+    },
+    {
+      "modidstrs": [
+        "butcheringcutthefat"
+      ],
+      "modid": 14665,
+      "name": "Butchering - Cut the Fat Compat",
+      "lastreleased": "2026-12-28 00:42:43",
+      "logo": "https://moddbcdn.vintagestory.at/thumbnail_783e7e750275a8a20b98843e717ca627.png"
     },
     {
       "modidstrs": [
@@ -984,7 +1093,7 @@
       ],
       "modid": 14559,
       "name": "Map Sync",
-      "lastreleased": "2026-12-27 00:19:54",
+      "lastreleased": "2026-12-28 03:34:56",
       "logo": null
     },
     {
@@ -1056,7 +1165,7 @@
       ],
       "modid": 14537,
       "name": "Yuri's Family: Love & Survival",
-      "lastreleased": "2026-12-21 17:16:36",
+      "lastreleased": "2026-12-28 02:54:26",
       "logo": "https://moddbcdn.vintagestory.at/yurisfamily_logo_480_8913e032364b6213141a4b3c54b1ba4b.jpg"
     },
     {
@@ -1368,6 +1477,15 @@
     },
     {
       "modidstrs": [
+        "vsatlas"
+      ],
+      "modid": 14376,
+      "name": "VS Atlas",
+      "lastreleased": "2026-12-28 04:58:09",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "limitedliveseventmod"
       ],
       "modid": 14375,
@@ -1561,7 +1679,7 @@
       ],
       "modid": 14212,
       "name": "Cascadian's Villagers",
-      "lastreleased": "2026-12-26 22:36:11",
+      "lastreleased": "2026-12-27 21:21:37",
       "logo": "https://moddbcdn.vintagestory.at/cascvillagers-480x48_7f16a815ad199e6221387f4bd973a2e6.png"
     },
     {
@@ -1571,7 +1689,7 @@
       "modid": 14210,
       "name": "Cascadian's Creatures",
       "lastreleased": "2026-12-22 20:45:09",
-      "logo": "https://moddbcdn.vintagestory.at/cascreatures-480x480_ff95d482ca9ed1f16172b31df7540283.png"
+      "logo": "https://moddbcdn.vintagestory.at/cascreatures-480x480_c0478fa2370dcb0478ebdb754c8d5566.png"
     },
     {
       "modidstrs": [
@@ -1580,7 +1698,7 @@
       "modid": 14206,
       "name": "Cascadian's Constructs",
       "lastreleased": "2026-12-26 22:41:21",
-      "logo": "https://moddbcdn.vintagestory.at/casconstructs-480x48_f6aaababf08bbeea24eb8c02dfe28a04.png"
+      "logo": "https://moddbcdn.vintagestory.at/casconstructs-480x48_cf6e59216a61792080d3c73af12f2214.png"
     },
     {
       "modidstrs": [
@@ -1589,7 +1707,7 @@
       "modid": 14201,
       "name": "Cascadian's Collection",
       "lastreleased": "2026-12-24 15:28:13",
-      "logo": "https://moddbcdn.vintagestory.at/cascollection-480x48_c6c1ff315482b2c1f10a872f13ce668a.png"
+      "logo": "https://moddbcdn.vintagestory.at/cascollection-480x48_705ce8e686a7dabba96c5779328fb9e2.png"
     },
     {
       "modidstrs": [
@@ -1607,7 +1725,7 @@
       "modid": 14198,
       "name": "Cascadian's Admin Tools",
       "lastreleased": "2026-12-26 22:42:41",
-      "logo": "https://moddbcdn.vintagestory.at/casadmintools-480x48_4ed8cc456ade9e3042ab7d0ccd42529f.png"
+      "logo": "https://moddbcdn.vintagestory.at/casadmintools-480x48_bc16b08bf0a07a8b06e5745e8f12ebbf.png"
     },
     {
       "modidstrs": [
@@ -1750,7 +1868,7 @@
       ],
       "modid": 14134,
       "name": "VSFCivics",
-      "lastreleased": "2026-12-26 19:26:27",
+      "lastreleased": "2026-12-27 07:56:16",
       "logo": null
     },
     {
@@ -1984,7 +2102,7 @@
       ],
       "modid": 14058,
       "name": "Crown & Coalition Chapter 2.5 Tweaks",
-      "lastreleased": "2026-12-27 02:50:02",
+      "lastreleased": "2026-12-27 08:45:20",
       "logo": null
     },
     {
@@ -2179,15 +2297,6 @@
     },
     {
       "modidstrs": [
-        "xellsguns"
-      ],
-      "modid": 13990,
-      "name": "[Alpha] XellsGuns",
-      "lastreleased": "2026-12-18 12:12:26",
-      "logo": "https://moddbcdn.vintagestory.at/Thumb_c9bd9a4fe099ca77d3e8a452a91948dc.png"
-    },
-    {
-      "modidstrs": [
         "zmconquestiwcompat"
       ],
       "modid": 13987,
@@ -2293,7 +2402,7 @@
       ],
       "modid": 13954,
       "name": "MathmonnierEvent Trade",
-      "lastreleased": "2026-12-26 09:38:02",
+      "lastreleased": "2026-12-27 22:46:32",
       "logo": "https://moddbcdn.vintagestory.at/Trade_243c05c7614a143977bb4edb745d2c03.png"
     },
     {
@@ -2330,7 +2439,7 @@
       ],
       "modid": 13939,
       "name": "Bird Sync for Mira's Server",
-      "lastreleased": "2026-12-27 00:12:18",
+      "lastreleased": "2026-12-27 23:52:54",
       "logo": null
     },
     {
@@ -2357,7 +2466,7 @@
       ],
       "modid": 13936,
       "name": "MathmonnierEvent Blocks",
-      "lastreleased": "2026-12-26 09:37:24",
+      "lastreleased": "2026-12-27 22:46:55",
       "logo": "https://moddbcdn.vintagestory.at/Blocks_e295d9453b099a3477e696009aef5494.png"
     },
     {
@@ -2366,7 +2475,7 @@
       ],
       "modid": 13935,
       "name": "MathmonnierEvent Adventure",
-      "lastreleased": "2026-12-26 09:37:07",
+      "lastreleased": "2026-12-27 22:46:16",
       "logo": "https://moddbcdn.vintagestory.at/Adventure_58efb58e36f9b0f2be55faf2ed2783b3.png"
     },
     {
@@ -2375,7 +2484,7 @@
       ],
       "modid": 13934,
       "name": "MathmonnierEvent Lib",
-      "lastreleased": "2026-12-26 09:36:36",
+      "lastreleased": "2026-12-27 22:45:58",
       "logo": "https://moddbcdn.vintagestory.at/Lib_993bb5286d26445892ce2821b456f1af.png"
     },
     {
@@ -2385,7 +2494,7 @@
       ],
       "modid": 13931,
       "name": "zM Radio",
-      "lastreleased": "2026-12-25 14:36:20",
+      "lastreleased": "2026-12-27 19:34:44",
       "logo": "https://moddbcdn.vintagestory.at/zM_Radio_480_413310a77147c22b6b36e97d03fe78bb.png"
     },
     {
@@ -2606,6 +2715,15 @@
     },
     {
       "modidstrs": [
+        "dem"
+      ],
+      "modid": 13871,
+      "name": "DEM Quest Pack",
+      "lastreleased": "2026-12-28 02:56:02",
+      "logo": null
+    },
+    {
+      "modidstrs": [
         "sicustomizations"
       ],
       "modid": 13867,
@@ -2673,7 +2791,7 @@
       ],
       "modid": 13837,
       "name": "Ricochet",
-      "lastreleased": "2026-12-26 14:09:02",
+      "lastreleased": "2026-12-27 23:18:48",
       "logo": "https://moddbcdn.vintagestory.at/ricochet_logo_1-1_e64402ed60f55acd5aaccbd921098d2e.png"
     },
     {
@@ -2700,7 +2818,7 @@
       ],
       "modid": 13826,
       "name": "Weather & Temporal Storm Forecast",
-      "lastreleased": "2026-12-22 10:22:33",
+      "lastreleased": "2026-12-27 09:20:17",
       "logo": "https://moddbcdn.vintagestory.at/card_b961ca61295dd2bdd8aef42897f7ddbd.png"
     },
     {
@@ -2885,15 +3003,6 @@
     },
     {
       "modidstrs": [
-        "simplyfirearmscore"
-      ],
-      "modid": 13749,
-      "name": "SimplyFirearmsCore",
-      "lastreleased": "2026-12-24 08:16:30",
-      "logo": null
-    },
-    {
-      "modidstrs": [
         "lenslessfarming"
       ],
       "modid": 13738,
@@ -3017,16 +3126,7 @@
       ],
       "modid": 13680,
       "name": "No Stilt Houses",
-      "lastreleased": "2026-11-21 17:07:58",
-      "logo": null
-    },
-    {
-      "modidstrs": [
-        "notreehouses"
-      ],
-      "modid": 13679,
-      "name": "No Tree Houses",
-      "lastreleased": "2026-11-21 16:57:44",
+      "lastreleased": "2026-12-28 01:03:46",
       "logo": null
     },
     {
@@ -3044,7 +3144,7 @@
       ],
       "modid": 13675,
       "name": "Content Tester for Mira Server",
-      "lastreleased": "2026-12-26 17:03:43",
+      "lastreleased": "2026-12-27 23:35:34",
       "logo": null
     },
     {
@@ -3179,7 +3279,7 @@
       ],
       "modid": 13640,
       "name": "Mira's Food Tastes",
-      "lastreleased": "2026-12-26 22:54:34",
+      "lastreleased": "2026-12-27 23:36:20",
       "logo": null
     },
     {
@@ -3233,7 +3333,7 @@
       ],
       "modid": 13634,
       "name": "Seraph Civilization Patches",
-      "lastreleased": "2026-12-25 20:18:10",
+      "lastreleased": "2026-12-27 21:59:50",
       "logo": null
     },
     {
@@ -3251,7 +3351,7 @@
       ],
       "modid": 13632,
       "name": "Seraph Living Survival Simulation",
-      "lastreleased": "2026-12-27 03:18:07",
+      "lastreleased": "2026-12-27 22:46:20",
       "logo": null
     },
     {
@@ -3352,15 +3452,6 @@
       "name": "Lil Radio",
       "lastreleased": "2026-11-29 00:01:17",
       "logo": "https://moddbcdn.vintagestory.at/radios_480x480_0c55583403b781e2f09bb11a1b741e9a.png"
-    },
-    {
-      "modidstrs": [
-        "steamboat"
-      ],
-      "modid": 13585,
-      "name": "Steamwright",
-      "lastreleased": "2026-12-11 02:44:41",
-      "logo": "https://moddbcdn.vintagestory.at/Rainy+Titanic+Paddle_21272d3c44a38d1e5b3a7b42fd71cd91.png"
     },
     {
       "modidstrs": [
@@ -3619,8 +3710,8 @@
         "char2ctank"
       ],
       "modid": 13246,
-      "name": "Landships: Mark VIII, Mark IX and K-Wagen",
-      "lastreleased": "2026-12-09 21:39:57",
+      "name": "Landships: Multi-turret Terrors Update",
+      "lastreleased": "2026-12-27 22:48:16",
       "logo": "https://moddbcdn.vintagestory.at/modiconbig_7cfeafd6126bc524f56c569f83a264c5.png"
     },
     {
@@ -3836,7 +3927,7 @@
       ],
       "modid": 12878,
       "name": "Complex Grafting",
-      "lastreleased": "2026-12-19 22:50:27",
+      "lastreleased": "2026-12-28 00:54:42",
       "logo": "https://moddbcdn.vintagestory.at/modicon_be25999ee6571b7b9b526fa559ffcbba_480_320.png"
     },
     {
@@ -3899,7 +3990,7 @@
       ],
       "modid": 12761,
       "name": "Ardyn Leveling",
-      "lastreleased": "2026-12-27 04:24:47",
+      "lastreleased": "2026-12-28 04:10:46",
       "logo": "https://moddbcdn.vintagestory.at/06_ArdynWorkshop_Log_7bcd0530aa969de08852ec98460220d6.png"
     },
     {
@@ -4221,11 +4312,20 @@
     },
     {
       "modidstrs": [
+        "projectglobe"
+      ],
+      "modid": 12167,
+      "name": "Project Globe",
+      "lastreleased": "2026-12-27 23:12:47",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_5985eeae52b2f8fe523cce383afa0204.png"
+    },
+    {
+      "modidstrs": [
         "thermalhud"
       ],
       "modid": 12150,
       "name": "Thermal HUD",
-      "lastreleased": "2026-12-19 13:28:05",
+      "lastreleased": "2026-12-27 10:19:59",
       "logo": "https://moddbcdn.vintagestory.at/moddb-logo-image_6ba797fde4fe879141f7189952ff1f0b.png"
     },
     {
@@ -4243,7 +4343,7 @@
       ],
       "modid": 12127,
       "name": "Serverfixes for Miraserver",
-      "lastreleased": "2026-12-26 23:54:34",
+      "lastreleased": "2026-12-27 23:53:20",
       "logo": null
     },
     {
@@ -4252,7 +4352,7 @@
       ],
       "modid": 12113,
       "name": "GhostChunks",
-      "lastreleased": "2026-12-19 03:52:29",
+      "lastreleased": "2026-12-27 05:30:02",
       "logo": "https://moddbcdn.vintagestory.at/ExternalPreview_46ff573fb97a2084874d4ad02259beeb.png"
     },
     {
@@ -4307,7 +4407,7 @@
       ],
       "modid": 11969,
       "name": "Sirayne's Fantasy Structures",
-      "lastreleased": "2026-12-26 07:27:12",
+      "lastreleased": "2026-12-27 22:07:58",
       "logo": "https://moddbcdn.vintagestory.at/Group+393_a81d14b8ce327bceb30f47414b754914.png"
     },
     {
@@ -4569,7 +4669,7 @@
       ],
       "modid": 11296,
       "name": "Blood Fennel Compatibility",
-      "lastreleased": "2026-11-20 00:52:10",
+      "lastreleased": "2026-12-27 07:21:47",
       "logo": null
     },
     {
@@ -4578,7 +4678,7 @@
       ],
       "modid": 11294,
       "name": "Fennel Swag",
-      "lastreleased": "2026-11-20 00:46:32",
+      "lastreleased": "2026-12-27 06:15:48",
       "logo": "https://moddbcdn.vintagestory.at/fennel+grain+%281%29_ea9a7671402433f1ede727941effb4f8_480_320.png"
     },
     {
@@ -4596,7 +4696,7 @@
       ],
       "modid": 11217,
       "name": "Astra Extera",
-      "lastreleased": "2026-12-26 23:08:04",
+      "lastreleased": "2026-12-28 04:39:27",
       "logo": "https://moddbcdn.vintagestory.at/astra_extera_e16f4f699b7e3bc16bde3d61dc2fc774.png"
     },
     {
@@ -4632,7 +4732,7 @@
       ],
       "modid": 10959,
       "name": "More Blood Thingies!",
-      "lastreleased": "2026-12-05 23:19:39",
+      "lastreleased": "2026-12-27 07:22:46",
       "logo": null
     },
     {
@@ -4763,6 +4863,15 @@
     },
     {
       "modidstrs": [
+        "gliderrevampdrathon"
+      ],
+      "modid": 10567,
+      "name": "Glider Revamp (Drathon's Fork)",
+      "lastreleased": "2026-12-27 21:57:34",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_8a53573d673a968bb27838e69059d87c.png"
+    },
+    {
+      "modidstrs": [
         "taborservers"
       ],
       "modid": 10491,
@@ -4859,7 +4968,7 @@
       ],
       "modid": 10228,
       "name": "Better Pyrolysis",
-      "lastreleased": "2026-12-27 01:45:36",
+      "lastreleased": "2026-12-27 11:49:13",
       "logo": "https://moddbcdn.vintagestory.at/coke-480x480_871ed093d129ea6116f8210574e74ade_480_320.png"
     },
     {
@@ -4906,6 +5015,15 @@
       "name": "VS Chinese Language Pack Updater",
       "lastreleased": "2026-12-25 19:29:36",
       "logo": "https://moddbcdn.vintagestory.at/gamelogo-vintagestor_624ce3f43f3332e0fe002b87bc633f76.png"
+    },
+    {
+      "modidstrs": [
+        "wingworks"
+      ],
+      "modid": 9998,
+      "name": "Wingworks",
+      "lastreleased": "2026-12-27 22:07:58",
+      "logo": "https://moddbcdn.vintagestory.at/modicon_a3632aded89690bb81379bb721bdd5dc.png"
     },
     {
       "modidstrs": [
@@ -5032,7 +5150,7 @@
       ],
       "modid": 9406,
       "name": "Vintage Canvas",
-      "lastreleased": "2026-12-20 12:30:35",
+      "lastreleased": "2026-12-27 21:52:10",
       "logo": "https://moddbcdn.vintagestory.at/Thumbnail_v2_b2b62d603f5e8d5ccd5db78912e93350.png"
     },
     {
@@ -5221,7 +5339,7 @@
       ],
       "modid": 8706,
       "name": "AstraTerra",
-      "lastreleased": "2026-12-26 22:50:18",
+      "lastreleased": "2026-12-28 04:26:05",
       "logo": "https://moddbcdn.vintagestory.at/modicon_793612daa2d448d5205ea0f3a394508f.png"
     },
     {
@@ -5334,6 +5452,17 @@
     },
     {
       "modidstrs": [
+        "morewaypointicons",
+        "mwi",
+        "waypointsnextgen"
+      ],
+      "modid": 8373,
+      "name": "Waypoints NextGen",
+      "lastreleased": "2026-12-28 01:53:52",
+      "logo": "https://moddbcdn.vintagestory.at/logo_59b52d897662ac901fe8275e8e876d38.gif"
+    },
+    {
+      "modidstrs": [
         "caeloria"
       ],
       "modid": 8328,
@@ -5374,7 +5503,7 @@
       ],
       "modid": 8185,
       "name": "AutoСhisel",
-      "lastreleased": "2026-12-26 19:33:56",
+      "lastreleased": "2026-12-27 08:06:50",
       "logo": "https://moddbcdn.vintagestory.at/icon_90607340fa3d9b257fbfd34d642185ae.png"
     },
     {
@@ -5383,7 +5512,7 @@
       ],
       "modid": 8146,
       "name": "KCs Dragon Player",
-      "lastreleased": "2026-11-28 05:09:47",
+      "lastreleased": "2026-12-28 04:40:57",
       "logo": "https://moddbcdn.vintagestory.at/moddbicon-kcsdragons_2e1bb83e585ea93658e1586bc326c803.png"
     },
     {
@@ -5410,7 +5539,7 @@
       ],
       "modid": 8098,
       "name": "Auto Walk Extended",
-      "lastreleased": "2026-12-19 13:28:09",
+      "lastreleased": "2026-12-27 10:20:07",
       "logo": "https://moddbcdn.vintagestory.at/autowalkextended_d924656aa33bc451a6cc1962144e8f4c.jpg"
     },
     {
@@ -5982,7 +6111,7 @@
       ],
       "modid": 4041,
       "name": "RecyclingTools",
-      "lastreleased": "2026-12-26 16:17:05",
+      "lastreleased": "2026-12-27 11:13:46",
       "logo": "https://moddbcdn.vintagestory.at/modicon_0502db1c2e4a24e988b8cf3c5d86d0bd.png"
     },
     {
@@ -6018,7 +6147,7 @@
       ],
       "modid": 3910,
       "name": "Player Model lib",
-      "lastreleased": "2026-12-23 15:47:03",
+      "lastreleased": "2026-12-27 22:03:59",
       "logo": "https://moddbcdn.vintagestory.at/moddb-thumbnail_f2f0bdb496df5dec07d70e497e500e0a.png"
     },
     {
@@ -6209,7 +6338,7 @@
       ],
       "modid": 2455,
       "name": "Eternal Seraph: Patch",
-      "lastreleased": "2026-12-26 21:47:27",
+      "lastreleased": "2026-12-28 04:17:09",
       "logo": "https://moddbcdn.vintagestory.at/patch1_7ba614b8d4526012bda2f18d3bd0fca6.png"
     },
     {
@@ -6386,7 +6515,7 @@
       "modid": 890,
       "name": "Carry On",
       "lastreleased": "2026-12-23 05:35:47",
-      "logo": "https://moddbcdn.vintagestory.at/CarryOnLogo_aef8a4cbdf80f8b3851b5dc3b23e1a28.png"
+      "logo": "https://moddbcdn.vintagestory.at/CarryOn-480x320_a087fb9ec557be8d93d30360c9aee3d7.png"
     },
     {
       "modidstrs": [
@@ -6403,7 +6532,7 @@
       ],
       "modid": 792,
       "name": "BetterRuins",
-      "lastreleased": "2026-12-12 18:26:33",
+      "lastreleased": "2026-12-27 16:35:25",
       "logo": "https://moddbcdn.vintagestory.at/BetterRuinsmoddbicon_021a6a8838be7058c2ab618ce0097224_480_320.png"
     },
     {
@@ -6512,7 +6641,7 @@
       ],
       "modid": 175,
       "name": "Alchemy",
-      "lastreleased": "2026-12-02 15:01:56",
+      "lastreleased": "2026-12-27 05:05:11",
       "logo": "https://moddbcdn.vintagestory.at/The_Alchemy_mod_logo_2873c5c666ad117a13ef58a1d15433f2.png"
     },
     {
